@@ -1,0 +1,1925 @@
+{
+ "q": 4,
+ "T": 29,
+ "rmax": 6,
+ "group_order": 5760,
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "encoding": "a set is a 64-bit mask, bit 16 z + 4 x + y for the point (x, y, z); F_4 coded 0, 1, a = 2, a + 1 = 3 with a^2 = a + 1",
+ "todo": [],
+ "finished": [
+  {
+   "r": 1,
+   "S0": [
+    0
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 1,
+   "pruned": 1,
+   "leaves": 0,
+   "leaf_min": null,
+   "complete": true,
+   "hist": {},
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 0.0,
+   "orbit_size": 16,
+   "new_sets": 0
+  },
+  {
+   "r": 2,
+   "S0": [
+    0,
+    1
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 639,
+   "pruned": 320,
+   "leaves": 0,
+   "leaf_min": null,
+   "complete": true,
+   "hist": {},
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 0.01,
+   "orbit_size": 120,
+   "new_sets": 0
+  },
+  {
+   "r": 3,
+   "S0": [
+    0,
+    1,
+    2
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 20902,
+   "pruned": 11160,
+   "leaves": 0,
+   "leaf_min": null,
+   "complete": true,
+   "hist": {},
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 0.59,
+   "orbit_size": 80,
+   "new_sets": 0
+  },
+  {
+   "r": 3,
+   "S0": [
+    0,
+    1,
+    4
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 15389,
+   "pruned": 6731,
+   "leaves": 128,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 128
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 0.82,
+   "orbit_size": 480,
+   "new_sets": 0
+  },
+  {
+   "r": 4,
+   "S0": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 304277,
+   "pruned": 0,
+   "leaves": 5184,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 576,
+    "29": 2016,
+    "30": 1764,
+    "31": 816,
+    "32": 12
+   },
+   "leaves_below_T": 576,
+   "sets_found": 576,
+   "seconds": 24.92,
+   "orbit_size": 20,
+   "new_sets": 576
+  },
+  {
+   "r": 4,
+   "S0": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 142868,
+   "pruned": 30249,
+   "leaves": 638,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 258,
+    "30": 284,
+    "31": 93,
+    "32": 3
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 8.23,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 4,
+   "S0": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 579292,
+   "pruned": 0,
+   "leaves": 54519,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 21,
+    "29": 10656,
+    "30": 31920,
+    "31": 11880,
+    "32": 42
+   },
+   "leaves_below_T": 21,
+   "sets_found": 1155,
+   "seconds": 40.63,
+   "orbit_size": 120,
+   "new_sets": 1155
+  },
+  {
+   "r": 4,
+   "S0": [
+    0,
+    1,
+    4,
+    6
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 256169,
+   "pruned": 26966,
+   "leaves": 13012,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 288,
+    "29": 3780,
+    "30": 6544,
+    "31": 2388,
+    "32": 12
+   },
+   "leaves_below_T": 288,
+   "sets_found": 153,
+   "seconds": 21.02,
+   "orbit_size": 720,
+   "new_sets": 153
+  },
+  {
+   "r": 5,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 561256,
+   "pruned": 105,
+   "leaves": 1917,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 972,
+    "30": 945
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 41.96,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 5,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 1561853,
+   "pruned": 15224,
+   "leaves": 100431,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 507,
+    "29": 14076,
+    "30": 53448,
+    "31": 32370,
+    "32": 30
+   },
+   "leaves_below_T": 507,
+   "sets_found": 282,
+   "seconds": 122.04,
+   "orbit_size": 1440,
+   "new_sets": 282
+  },
+  {
+   "r": 5,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 542461,
+   "pruned": 40569,
+   "leaves": 3408,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 336,
+    "30": 1512,
+    "31": 1560
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 46.95,
+   "orbit_size": 1440,
+   "new_sets": 0
+  },
+  {
+   "r": 5,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 1021510,
+   "pruned": 59339,
+   "leaves": 32268,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 114,
+    "29": 4878,
+    "30": 21132,
+    "31": 6144
+   },
+   "leaves_below_T": 114,
+   "sets_found": 60,
+   "seconds": 86.54,
+   "orbit_size": 960,
+   "new_sets": 60
+  },
+  {
+   "r": 5,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9
+   ],
+   "prefix": [],
+   "T": 29,
+   "nodes": 1658544,
+   "pruned": 108902,
+   "leaves": 71808,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 2688,
+    "29": 20736,
+    "30": 37248,
+    "31": 11136
+   },
+   "leaves_below_T": 2688,
+   "sets_found": 900,
+   "seconds": 138.28,
+   "orbit_size": 288,
+   "new_sets": 900
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 513083,
+   "pruned": 0,
+   "leaves": 41190,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 472,
+    "29": 4634,
+    "30": 18672,
+    "31": 17200,
+    "32": 212
+   },
+   "leaves_below_T": 472,
+   "sets_found": 114,
+   "seconds": 65.14,
+   "orbit_size": 360,
+   "new_sets": 114
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 585254,
+   "pruned": 0,
+   "leaves": 55986,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 944,
+    "29": 8674,
+    "30": 25968,
+    "31": 20190,
+    "32": 210
+   },
+   "leaves_below_T": 944,
+   "sets_found": 274,
+   "seconds": 86.75,
+   "orbit_size": 360,
+   "new_sets": 273
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 520971,
+   "pruned": 0,
+   "leaves": 46350,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 606,
+    "29": 5682,
+    "30": 21309,
+    "31": 18537,
+    "32": 216
+   },
+   "leaves_below_T": 606,
+   "sets_found": 192,
+   "seconds": 59.67,
+   "orbit_size": 360,
+   "new_sets": 191
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 524165,
+   "pruned": 0,
+   "leaves": 46350,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 606,
+    "29": 5682,
+    "30": 21309,
+    "31": 18537,
+    "32": 216
+   },
+   "leaves_below_T": 606,
+   "sets_found": 192,
+   "seconds": 61.77,
+   "orbit_size": 360,
+   "new_sets": 191
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 726664,
+   "pruned": 0,
+   "leaves": 75366,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 1086,
+    "29": 9267,
+    "30": 35445,
+    "31": 28741,
+    "32": 827
+   },
+   "leaves_below_T": 1086,
+   "sets_found": 226,
+   "seconds": 83.14,
+   "orbit_size": 360,
+   "new_sets": 226
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 727588,
+   "pruned": 0,
+   "leaves": 75366,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 1086,
+    "29": 9267,
+    "30": 35445,
+    "31": 28741,
+    "32": 827
+   },
+   "leaves_below_T": 1086,
+   "sets_found": 226,
+   "seconds": 89.96,
+   "orbit_size": 360,
+   "new_sets": 226
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 192484,
+   "pruned": 22,
+   "leaves": 4448,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 344,
+    "30": 1910,
+    "31": 2188,
+    "32": 6
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 28.28,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 204021,
+   "pruned": 11,
+   "leaves": 5639,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 766,
+    "30": 2640,
+    "31": 2230,
+    "32": 3
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 26.59,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 205969,
+   "pruned": 11,
+   "leaves": 5639,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 766,
+    "30": 2640,
+    "31": 2230,
+    "32": 3
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 26.05,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 207879,
+   "pruned": 27,
+   "leaves": 5994,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 656,
+    "30": 2990,
+    "31": 2346,
+    "32": 2
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 28.74,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 217783,
+   "pruned": 280,
+   "leaves": 5622,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 696,
+    "30": 2536,
+    "31": 2388,
+    "32": 2
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 28.05,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 217208,
+   "pruned": 285,
+   "leaves": 5622,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 696,
+    "30": 2536,
+    "31": 2388,
+    "32": 2
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 29.16,
+   "orbit_size": 960,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 583774,
+   "pruned": 121,
+   "leaves": 32490,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 24,
+    "29": 2204,
+    "30": 16464,
+    "31": 13564,
+    "32": 234
+   },
+   "leaves_below_T": 24,
+   "sets_found": 12,
+   "seconds": 57.47,
+   "orbit_size": 480,
+   "new_sets": 12
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 655753,
+   "pruned": 365,
+   "leaves": 36370,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 12,
+    "29": 1902,
+    "30": 16917,
+    "31": 17280,
+    "32": 259
+   },
+   "leaves_below_T": 12,
+   "sets_found": 6,
+   "seconds": 52.82,
+   "orbit_size": 480,
+   "new_sets": 3
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 654854,
+   "pruned": 229,
+   "leaves": 36370,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 12,
+    "29": 1902,
+    "30": 16917,
+    "31": 17280,
+    "32": 259
+   },
+   "leaves_below_T": 12,
+   "sets_found": 6,
+   "seconds": 47.81,
+   "orbit_size": 480,
+   "new_sets": 3
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 777911,
+   "pruned": 163,
+   "leaves": 54732,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 4052,
+    "30": 28542,
+    "31": 21852,
+    "32": 286
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 53.94,
+   "orbit_size": 480,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 780653,
+   "pruned": 296,
+   "leaves": 60875,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 48,
+    "29": 3982,
+    "30": 30336,
+    "31": 26056,
+    "32": 453
+   },
+   "leaves_below_T": 48,
+   "sets_found": 18,
+   "seconds": 59.36,
+   "orbit_size": 480,
+   "new_sets": 18
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 776310,
+   "pruned": 333,
+   "leaves": 60875,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 48,
+    "29": 3982,
+    "30": 30336,
+    "31": 26056,
+    "32": 453
+   },
+   "leaves_below_T": 48,
+   "sets_found": 18,
+   "seconds": 65.98,
+   "orbit_size": 480,
+   "new_sets": 18
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 436640,
+   "pruned": 6449,
+   "leaves": 14167,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 26,
+    "29": 2054,
+    "30": 6898,
+    "31": 5137,
+    "32": 52
+   },
+   "leaves_below_T": 26,
+   "sets_found": 10,
+   "seconds": 30.95,
+   "orbit_size": 2880,
+   "new_sets": 10
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 552670,
+   "pruned": 10845,
+   "leaves": 29753,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 110,
+    "29": 4522,
+    "30": 14505,
+    "31": 10549,
+    "32": 67
+   },
+   "leaves_below_T": 110,
+   "sets_found": 42,
+   "seconds": 44.34,
+   "orbit_size": 2880,
+   "new_sets": 41
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 469373,
+   "pruned": 10306,
+   "leaves": 25400,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 136,
+    "29": 4013,
+    "30": 13119,
+    "31": 8082,
+    "32": 50
+   },
+   "leaves_below_T": 136,
+   "sets_found": 50,
+   "seconds": 41.57,
+   "orbit_size": 2880,
+   "new_sets": 49
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 543826,
+   "pruned": 11489,
+   "leaves": 24585,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 56,
+    "29": 3481,
+    "30": 11602,
+    "31": 9376,
+    "32": 70
+   },
+   "leaves_below_T": 56,
+   "sets_found": 22,
+   "seconds": 44.74,
+   "orbit_size": 2880,
+   "new_sets": 22
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 559164,
+   "pruned": 8372,
+   "leaves": 22557,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 72,
+    "29": 3594,
+    "30": 11094,
+    "31": 7691,
+    "32": 106
+   },
+   "leaves_below_T": 72,
+   "sets_found": 31,
+   "seconds": 55.81,
+   "orbit_size": 2880,
+   "new_sets": 31
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 445327,
+   "pruned": 11358,
+   "leaves": 14878,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 86,
+    "29": 1794,
+    "30": 7264,
+    "31": 5689,
+    "32": 45
+   },
+   "leaves_below_T": 86,
+   "sets_found": 39,
+   "seconds": 46.4,
+   "orbit_size": 2880,
+   "new_sets": 39
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 350307,
+   "pruned": 5612,
+   "leaves": 4723,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 58,
+    "30": 2017,
+    "31": 2606,
+    "32": 42
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 37.72,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 405086,
+   "pruned": 4226,
+   "leaves": 8437,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 268,
+    "30": 3644,
+    "31": 4486,
+    "32": 39
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 50.35,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 332908,
+   "pruned": 7501,
+   "leaves": 4295,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 155,
+    "30": 2169,
+    "31": 1957,
+    "32": 14
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 42.03,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 397857,
+   "pruned": 5268,
+   "leaves": 9149,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 436,
+    "30": 4231,
+    "31": 4442,
+    "32": 40
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 44.16,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 471929,
+   "pruned": 6411,
+   "leaves": 10806,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 300,
+    "30": 4635,
+    "31": 5819,
+    "32": 52
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 54.85,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 330936,
+   "pruned": 5234,
+   "leaves": 5022,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 133,
+    "30": 2087,
+    "31": 2764,
+    "32": 38
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 34.15,
+   "orbit_size": 2880,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 202018,
+   "pruned": 13625,
+   "leaves": 2650,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 548,
+    "31": 2094,
+    "32": 8
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 23.67,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 220804,
+   "pruned": 12420,
+   "leaves": 4352,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 980,
+    "31": 3352,
+    "32": 20
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 26.11,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 211879,
+   "pruned": 16513,
+   "leaves": 4167,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 906,
+    "31": 3241,
+    "32": 20
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 21.56,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 211998,
+   "pruned": 17296,
+   "leaves": 4167,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 906,
+    "31": 3241,
+    "32": 20
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 23.99,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 221171,
+   "pruned": 11078,
+   "leaves": 4352,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 980,
+    "31": 3352,
+    "32": 20
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 30.65,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    15
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 185617,
+   "pruned": 10758,
+   "leaves": 2104,
+   "leaf_min": 30,
+   "complete": true,
+   "hist": {
+    "30": 480,
+    "31": 1616,
+    "32": 8
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 15.42,
+   "orbit_size": 240,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 490237,
+   "pruned": 29346,
+   "leaves": 32826,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 198,
+    "29": 7032,
+    "30": 19572,
+    "31": 6024
+   },
+   "leaves_below_T": 198,
+   "sets_found": 68,
+   "seconds": 54.94,
+   "orbit_size": 160,
+   "new_sets": 68
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 753727,
+   "pruned": 39678,
+   "leaves": 92715,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 810,
+    "29": 19740,
+    "30": 56775,
+    "31": 15390
+   },
+   "leaves_below_T": 810,
+   "sets_found": 204,
+   "seconds": 72.76,
+   "orbit_size": 160,
+   "new_sets": 194
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 746961,
+   "pruned": 38582,
+   "leaves": 92715,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 810,
+    "29": 19740,
+    "30": 56775,
+    "31": 15390
+   },
+   "leaves_below_T": 810,
+   "sets_found": 204,
+   "seconds": 73.59,
+   "orbit_size": 160,
+   "new_sets": 194
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 569874,
+   "pruned": 43677,
+   "leaves": 51040,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 402,
+    "29": 10896,
+    "30": 31082,
+    "31": 8660
+   },
+   "leaves_below_T": 402,
+   "sets_found": 126,
+   "seconds": 76.56,
+   "orbit_size": 160,
+   "new_sets": 126
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 572668,
+   "pruned": 43062,
+   "leaves": 51040,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 402,
+    "29": 10896,
+    "30": 31082,
+    "31": 8660
+   },
+   "leaves_below_T": 402,
+   "sets_found": 126,
+   "seconds": 84.13,
+   "orbit_size": 160,
+   "new_sets": 126
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 572494,
+   "pruned": 43683,
+   "leaves": 51040,
+   "leaf_min": 28,
+   "complete": true,
+   "hist": {
+    "28": 402,
+    "29": 10896,
+    "30": 31082,
+    "31": 8660
+   },
+   "leaves_below_T": 402,
+   "sets_found": 126,
+   "seconds": 80.95,
+   "orbit_size": 160,
+   "new_sets": 126
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    0
+   ],
+   "T": 29,
+   "nodes": 936719,
+   "pruned": 73620,
+   "leaves": 32668,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 760,
+    "30": 14408,
+    "31": 17436,
+    "32": 64
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 119.44,
+   "orbit_size": 48,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    1
+   ],
+   "T": 29,
+   "nodes": 1678894,
+   "pruned": 85711,
+   "leaves": 74900,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 1848,
+    "30": 33048,
+    "31": 39860,
+    "32": 144
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 209.92,
+   "orbit_size": 48,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    2
+   ],
+   "T": 29,
+   "nodes": 918544,
+   "pruned": 69777,
+   "leaves": 34668,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 788,
+    "30": 15016,
+    "31": 18796,
+    "32": 68
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 84.78,
+   "orbit_size": 48,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    3
+   ],
+   "T": 29,
+   "nodes": 924323,
+   "pruned": 68099,
+   "leaves": 34668,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 788,
+    "30": 15016,
+    "31": 18796,
+    "32": 68
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 70.27,
+   "orbit_size": 48,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    4
+   ],
+   "T": 29,
+   "nodes": 911659,
+   "pruned": 67879,
+   "leaves": 34668,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 788,
+    "30": 15016,
+    "31": 18796,
+    "32": 68
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 62.81,
+   "orbit_size": 48,
+   "new_sets": 0
+  },
+  {
+   "r": 6,
+   "S0": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    10
+   ],
+   "prefix": [
+    5
+   ],
+   "T": 29,
+   "nodes": 917524,
+   "pruned": 70497,
+   "leaves": 34668,
+   "leaf_min": 29,
+   "complete": true,
+   "hist": {
+    "29": 788,
+    "30": 15016,
+    "31": 18796,
+    "32": 68
+   },
+   "leaves_below_T": 0,
+   "sets_found": 0,
+   "seconds": 55.46,
+   "orbit_size": 48,
+   "new_sets": 0
+  }
+ ],
+ "sessions": [
+  {
+   "label": "c-run-1",
+   "started": "2026-11-28T13:39:53Z",
+   "finished_items": 12,
+   "splits": 0,
+   "seconds": 419.9
+  },
+  {
+   "label": "c-run-2",
+   "started": "2026-11-28T13:47:01Z",
+   "finished_items": 1,
+   "splits": 0,
+   "seconds": 420.2
+  },
+  {
+   "label": "c-run-3",
+   "started": "2026-11-28T16:28:44Z",
+   "finished_items": 5,
+   "splits": 1,
+   "seconds": 400.1
+  },
+  {
+   "label": "c-run-4",
+   "started": "2026-11-28T16:35:29Z",
+   "finished_items": 9,
+   "splits": 2,
+   "seconds": 400.5
+  },
+  {
+   "label": "c-run-5",
+   "started": "2026-11-28T17:53:39Z",
+   "finished_items": 9,
+   "splits": 1,
+   "seconds": 450.3
+  },
+  {
+   "label": "c-run-6",
+   "started": "2026-11-28T18:01:15Z",
+   "finished_items": 12,
+   "splits": 2,
+   "seconds": 450.2
+  },
+  {
+   "label": "c-run-7",
+   "started": "2026-11-28T20:16:57Z",
+   "finished_items": 6,
+   "splits": 1,
+   "seconds": 450.4
+  },
+  {
+   "label": "c-run-8",
+   "started": "2026-11-28T20:24:33Z",
+   "finished_items": 3,
+   "splits": 1,
+   "seconds": 450.2
+  },
+  {
+   "label": "c-run-9",
+   "started": "2026-11-28T21:30:11Z",
+   "finished_items": 4,
+   "splits": 0,
+   "seconds": 274.2
+  },
+  {
+   "label": "c-run-10",
+   "started": "2026-11-28T21:39:10Z",
+   "finished_items": 0,
+   "splits": 0,
+   "seconds": 0.0
+  }
+ ],
+ "complete": true,
+ "n_sets": 5427,
+ "leaf_min": 28,
+ "leaf_values": {
+  "28": 12648,
+  "29": 228758,
+  "30": 889662,
+  "31": 614949,
+  "32": 5760
+ },
+ "nodes": 32280619
+}
