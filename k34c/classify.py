@@ -25,7 +25,12 @@ Why this finds every 28-point Kakeya set (see PLAN.md for the full argument):
 * K contains the union of the forced points and one line per horizontal direction, which has
   at least the leaf's optimal value 28 points, so K is exactly one of the optimal placements
   listed at that leaf.
-Phase 2 (a later run) sorts the listed sets into classes under the full 3-D group."""
+Phase 2 (canon.py) sorts the listed sets into classes under the full 3-D group.
+
+Change of 2026-11-28 (session c-run-3 on): queue() can split an item into its r sub-items by
+the first choice of the search before running it (presplit), so a session cut loses at most
+one small sub-item. The sub-items with prefixes [0], ..., [r - 1] cover the item's tree exactly
+(indep.Search restricts depth d to prefix[d] and nothing else)."""
 import itertools
 import json
 import os
@@ -192,10 +197,12 @@ def _dump(obj, path, indent=None):
     os.replace(path + ".tmp", path)
 
 
-def queue(out_dir, budget, label, item_cap=300.0, q=4, T=29):
+def queue(out_dir, budget, label, item_cap=300.0, q=4, T=29, presplit=()):
     """Resumable: out_dir/enum-q4-T29.json (progress) and out_dir/sets-q4-T29.json (every
     distinct set found by finished items). Sets of an item are added only when the item finishes,
-    and the sets file is written before the progress file, so a cut never loses or half-adds."""
+    and the sets file is written before the progress file, so a cut never loses or half-adds.
+    Items whose r is in presplit and which have no prefix yet are replaced by their r sub-items
+    before running."""
     os.makedirs(out_dir, exist_ok=True)
     path, spath = paths(out_dir, q, T)
     P = indep.Plane(q)
@@ -236,6 +243,11 @@ def queue(out_dir, budget, label, item_cap=300.0, q=4, T=29):
         if left < 5:
             break
         it = st["todo"][0]
+        if it["r"] in presplit and not it["prefix"]:
+            st["todo"] = [dict(it, prefix=[i]) for i in range(it["r"])] + st["todo"][1:]
+            sess["splits"] += 1
+            save(False)
+            continue
         cap = min(item_cap, left)
         s = EnumSearch(P, it["S0"], T, prefix=it["prefix"], deadline=time.time() + cap)
         a = time.time()
