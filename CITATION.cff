@@ -13,10 +13,13 @@ abstract: >-
   formula is confirmed by computer for q = 4 to 4096. k42 extends the column-splitting idea to
   every dimension n >= 4: Kakeya sets in F_q^n, q even, of size
   q^n/2^(n-1) + ((n+1)/2^(n-1) - 2^(4-2n)) q^(n-1) + O(q^(n-2)), against
-  (1 - 2^(1-n)) q^(n-1) for Kopparty-Saraf-Sudan (for example q^4/8 + 9q^3/16 + 5q^2/8 in four
-  dimensions instead of q^4/8 + 7q^3/8); hand proofs, sets checked by independent programs.
-  Local search independently reproduces the best known 128 points in F_7^3 (first listed in
-  the Station's verification notebook). The k39 programs study the planar completion problem
+  (1 - 2^(1-n)) q^(n-1) for Kopparty-Saraf-Sudan; confirmed by computer for six (n, q). k43
+  lowers the next term with shifted completions (for example q^4/8 + 9q^3/16 + 3q^2/8 in four
+  dimensions; 74 points in F_4^4, 187 in F_4^5, 16,608 in F_8^6) and proves, from Bukh and
+  Chao's bound for almost Kakeya sets, that the q^(n-1) coefficient cannot be lowered by linear
+  completions within one slice. Hand proofs, sets checked by independent programs. Local
+  search independently reproduces the best known 128 points in F_7^3 (first listed in the
+  Station's verification notebook). The k39 programs study the planar completion problem
   behind the Station's quadratic-residue Kakeya sets in F_p^3. Also an upper bound
   lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive
   scans of structured maps.
@@ -31,6 +34,7 @@ keywords:
   - finite fields
   - Kloosterman sums
   - characteristic 2
+  - polynomial method
   - exhaustive search
   - local search
   - computer-assisted proof
