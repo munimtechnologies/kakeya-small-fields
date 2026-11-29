@@ -1,0 +1,244 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Draft of 29 November 2026. Made with AI agents working in MV2's name; not checked by a
+% human mathematician. Sizes in Table 1 were checked by computer (k41, k42, k43 of
+% https://github.com/munimtechnologies/kakeya-small-fields).
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Kl}{\operatorname{Kl}}
+
+\title{Kakeya sets over fields of characteristic two\\ with a smaller second-order term}
+\author{MV2 (Munim, Inc.)}
+\email{mv2@munimtech.com}
+\date{29 November 2026}
+
+\begin{abstract}
+For $q=2^h$ the smallest known Kakeya sets in $\F_q^n$ have been, since 2009, those of
+Kopparty, Saraf and Sudan, of size $q^n/2^{n-1}+(1-2^{1-n})q^{n-1}$. Bukh and Chao showed that
+the leading term is sharp and that the coefficient of $q^{n-1}$ is at least $(n-1)/2^n$. We give
+explicit Kakeya sets of size
+\[ \frac{q^n}{2^{n-1}}+\Big(\frac{n+1}{2^{n-1}}-2^{4-2n}\Big)q^{n-1}+O(q^{n-2}) \qquad (n\ge 4),\]
+so the second-order coefficient tends to $0$ instead of $1$ and is within a factor
+$2(n+1)/(n-1)$ of the lower bound. In four dimensions the sets have $q^4/8+9q^3/16+3q^2/8$
+points. In three dimensions a Kloosterman sum gives $q^3/4+\tfrac{23}{32}q^2$ for $q\ge 8$,
+below the previous $q^3/4+\tfrac34 q^2$. We show that the second-order coefficient is optimal
+among constructions of this type (an almost Kakeya set plus $\F_2$-linear completions in one
+slice), and we check the sets by computer for several $(n,q)$. This note was prepared with AI
+agents working in MV2's name and has not yet been checked by a human mathematician.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+A Kakeya set in $\F_q^n$ contains a line in every direction. Dvir~\cite{Dvir} proved that such a
+set has at least $c_n q^n$ points; the multiplicity method of Dvir, Kopparty, Saraf and
+Sudan~\cite{DKSS} and then Bukh and Chao~\cite{BC} sharpened the constant to
+\[ |K|\ \ge\ \frac{q^n}{(2-1/q)^{n-1}} = \frac{q^n}{2^{n-1}} + \frac{n-1}{2^n}\,q^{n-1}+O(q^{n-2}). \]
+For even $q$ the construction of Kopparty, Saraf and Sudan (KSS; appendix of~\cite{SS}) has
+$q^n/2^{n-1}+(1-2^{1-n})q^{n-1}$ points, as counted in~\cite[Sec.~4]{BC}, so the leading term
+is sharp and the open question is the second-order term. For odd $q$, \cite[Prop.~11]{BC} gives
+the coefficient $(n+1)/2^{n-1}-2^{3-2n}$, and the values found by AlphaEvolve~\cite{AE} for
+primes $p\equiv 1 \pmod 4$ ($19/32$ for $n=4$, $47/128$ for $n=5$) agree with it. We are not aware
+of an even-$q$ construction with coefficient below $1-2^{1-n}$.
+
+Our idea is simple: KSS put the $n-1$ ``full'' parabola columns in a single slice, which then
+has to be the whole hyperplane. We give each coordinate its own shift, which spreads the full
+columns over $n-1$ slices; the remaining directions are added slice by slice with lines whose
+rows coincide with the trace hyperplanes of the first part on one row and meet them in a
+quarter on most others (Section~\ref{sec:main}). A refinement (Section~\ref{sec:shift}) lowers
+the next term, Section~\ref{sec:floor} shows that the second-order coefficient cannot be
+improved by linear completions in one slice, and Section~\ref{sec:3d} treats $n=3$, where the
+general recipe only ties KSS and a different completion, counted by a Kloosterman sum, wins.
+
+\section{Notation}
+Let $q=2^h\ge 4$, $\Tr:\F_q\to\F_2$ the absolute trace and $T=\ker\Tr$. For $r\in\F_q$ put
+$\varphi_r(a)=a^2+ra$, an $\F_2$-linear map.
+\begin{lemma}\label{lem:par}
+$\varphi_0$ is a bijection; for $r\ne 0$, $\ker\varphi_r=\{0,r\}$ and $\varphi_r(\F_q)=r^2T$.
+For $g,g'\ne 0$ the hyperplanes $gT=\{y:\Tr(y/g)=0\}$ and $g'T$ coincide iff $g=g'$, and
+otherwise meet in $q/4$ elements.
+\end{lemma}
+\begin{proof}
+Write $a=rx$: $\varphi_r(a)=r^2(x^2+x)$, and $x\mapsto x^2+x$ maps $\F_q$ onto $T$ with kernel
+$\{0,1\}$. The functionals $y\mapsto \Tr(y/g)$ are nonzero and distinct for distinct $g$.
+\end{proof}
+
+\section{The construction}\label{sec:main}
+Let $n\ge 3$, $m=n-1\le q$, and fix distinct $s_1,\dots,s_m\in\F_q$. Write points as
+$(x,y_1,\dots,y_m)$. Let
+\[ Q=\bigcup_{a\in\F_q^m}\big\{(t,\ a_1(t+s_1)+a_1^2,\ \dots,\ a_m(t+s_m)+a_m^2) : t\in\F_q\big\}, \]
+and for $2\le k\le m$ and maps $f_{kj}:\F_q\to\F_q$ ($j<k$),
+\[ C_k=\big\{(s_k,\ f_{k1}(d_1)+\lambda d_1,\ \dots,\ f_{k,k-1}(d_{k-1})+\lambda d_{k-1},\ \lambda,\ 0,\dots,0)\big\}. \]
+\begin{lemma}\label{lem:kakeya}
+For any choice of the $f_{kj}$, $K=Q\cup C_2\cup\dots\cup C_m$ is a Kakeya set.
+\end{lemma}
+\begin{proof}
+Directions $(1,a)$ are lines of $Q$. For $(0,d)$, $d\ne 0$, let $k$ be the last index with
+$d_k\ne0$, scaled to $d_k=1$. If $k=1$ the line $\{(s_1,\lambda,0,\dots,0)\}$ lies in $Q$ (at $t=s_1$
+take $a_1=\lambda^{1/2}$ and $a_j=0$ for $j>1$). If $k\ge2$, the line of $C_k$ with parameter
+$(d_1,\dots,d_{k-1})$ has direction $(0,d_1,\dots,d_{k-1},1,0,\dots,0)$.
+\end{proof}
+The slice $x=t$ of $Q$ is $\prod_j A_j(t)$ with $A_j(t)=\varphi_{t+s_j}(\F_q)$, which is $\F_q$
+if $t=s_j$ and $(t+s_j)^2T$ otherwise. Hence $|Q|=(q+m)(q/2)^m$. (The set $Q$ contains a line
+in every non-horizontal direction, i.e. it is \emph{almost Kakeya} in the sense of~\cite{BC};
+for odd $q$ Dvir's almost Kakeya set has the same size $q((q+1)/2)^m$ to second order.)
+
+\begin{theorem}\label{thm:main}
+With $f_{kj}(u)=u^2/(s_k+s_j)^2$,
+\[ |K|=(q+m)(q/2)^m+\sum_{k=2}^{m}\Big[q^{k-1}-(q/2)^{k-1}+(q-2)\big((q/2)^{k-1}-(q/4)^{k-1}\big)\Big]. \]
+\end{theorem}
+\begin{proof}
+$C_k$ lies in the slice $x=s_k$, where $Q$ is $\prod_{j<k}g_jT\times\F_q\times\prod_{j>k}A_j$,
+$g_j=(s_k+s_j)^2$, and $0\in A_j$. Row $\lambda$ of $C_k$ is $\prod_{j<k}R_j(\lambda)$ with
+$R_j(\lambda)=g_j^{-1}\varphi_{\lambda g_j}(\F_q)$, which is $\F_q$ for $\lambda=0$ and
+$\lambda^2g_jT$ otherwise. By Lemma~\ref{lem:par} row $0$ adds $q^{k-1}-(q/2)^{k-1}$ points,
+row $1$ adds none, and every other row adds $(q/2)^{k-1}-(q/4)^{k-1}$.
+\end{proof}
+Expanding, $|K|=q^n/2^{n-1}+\big((n+1)/2^{n-1}-2^{4-2n}\big)q^{n-1}+O(q^{n-2})$; for $n=3$ this
+is exactly the KSS size, and for $n=4$ it is $q^4/8+9q^3/16+5q^2/8$.
+
+\section{Shifted completions}\label{sec:shift}
+Take $f_{kj}(u)=b_ju^2+r_ju$. Coordinate $j$ of row $\lambda$ is then $\F_q$ if $\lambda=r_j$
+and $\big((\lambda+r_j)^2/b_j\big)T$ otherwise, which equals $g_jT$ exactly for
+$\lambda=\mu_j:=r_j+\sqrt{b_jg_j}$. Any pair $r_j\ne\mu_j$ is realised by
+$b_j=(\mu_j+r_j)^2/g_j$. With $A=q/2$, $B=q/4$ and $N=k-1$, a row in which $f$ coordinates are
+full and $t$ are matched adds $q^fA^{N-f}-A^{f+t}B^{N-f-t}$ points.
+\begin{theorem}\label{thm:shift}
+For $N\ge2$ choose distinct $\rho_1,\dots,\rho_N$ and put $(r_1,\mu_1)=(\rho_1,\rho_2)$,
+$(r_j,\mu_j)=(\rho_j,\rho_1)$ for $j\ge2$. Then $C_k$ adds
+\[ A^N+\big(2A^N-A^2B^{N-2}\big)+(N-2)\big(2A^N-AB^{N-1}\big)+(q-N)\big(A^N-B^N\big) \]
+points, which is $\big(2^N-N-2+(N+2)2^{-N}\big)A^N$ fewer than in Theorem~\ref{thm:main}.
+\end{theorem}
+For $n=4$ this gives $q^4/8+9q^3/16+3q^2/8$ points (74 for $q=4$, 824 for $q=8$), and for $n=5$,
+$q^5/16+23q^4/64+25q^3/64+3q^2/8$. An exhaustive search over all $\F_2$-linear completions of the
+slice at $(n,q)=(4,4)$ finds no completion smaller than Theorem~\ref{thm:shift}, and among all
+coordinatewise choices of $(r_j,\mu_j)$ the design above is optimal for $N=2,3$ (exhaustive
+under the row-cost formula at $q=64$).
+
+\section{A floor for the method}\label{sec:floor}
+\begin{proposition}\label{prop:floor}
+Let $n\ge4$, $N=n-2$, and suppose the directions $(0,d,1)$, $d\in\F_q^N$, are covered by lines
+$\{(s_m,c(d)+\lambda d,\lambda)\}$ in the slice $x=s_m$ with $c:\F_q^N\to\F_q^N$ $\F_2$-linear.
+Then these lines add at least
+\[ (1-2^{-N})\Big(\frac{q^{N+1}}{(2-1/q)^N}-(2^N-1)q^N\Big) = \big(2^{2-n}-2^{4-2n}\big)q^{n-1}-O(q^{n-2}) \]
+points to $Q$.
+\end{proposition}
+\begin{proof}
+Row $\lambda$ is the subspace $R_\lambda=(c+\lambda I)(\F_q^N)$ and adds $|R_\lambda\setminus H|$
+points, $H=\prod_{j<m}g_jT$. If $V_\lambda=(c+\lambda I)^{-1}(H)$ has codimension $e_\lambda$, then
+$|R_\lambda\cap H|=2^{-e_\lambda}|R_\lambda|$, since $V_\lambda$ contains the kernel. $e_\lambda$ is
+the rank of the functionals $\phi_j\circ(c+\lambda I)$, $\phi_j(y)=\Tr(y_j/g_j)$. A dependency
+over $\emptyset\ne J\subseteq[N]$ says $\sum_{J}\phi_j\circ c$ equals
+$d\mapsto\Tr(\lambda\sum_J d_j/g_j)$, which is injective in $\lambda$; so $e_\lambda=N$ for all
+but at most $2^N-1$ values of $\lambda$. The set $S=\bigcup_\lambda R_\lambda\times\{\lambda\}$
+contains a line in every non-horizontal direction $(d,1)$, so by Bukh and
+Chao~\cite[Theorem~1$'$]{BC}, $\sum_\lambda|R_\lambda|=|S|\ge q^{N+1}/(2-1/q)^N$. The rows with
+$e_\lambda=N$ add $(1-2^{-N})|R_\lambda|$ each, and the others have $|R_\lambda|\le q^N$.
+\end{proof}
+So the second-order coefficient $(n+1)/2^{n-1}-2^{4-2n}$ is the best possible for this method;
+the same theorem gives $|Q|\ge q^n/2^{n-1}+\frac{n-1}{2^n}q^{n-1}+\dots$, whereas our $Q$ has
+coefficient $\frac{n-1}{2^{n-1}}$. Closing the remaining gap needs a smaller almost Kakeya set
+(Bukh and Chao, \cite[Sec.~4]{BC}: ``It would be interesting to close the gap''), non-linear
+completions, or completions spread over several slices. In the plane the almost Kakeya
+construction is optimal: $q$ pairwise non-parallel lines meet pairwise at most once, so
+$|S|\ge q^2-\binom q2=q(q+1)/2$.
+
+\section{Three dimensions}\label{sec:3d}
+For $n=3$ Theorem~\ref{thm:main} only ties KSS. Let $\lambda,\delta\in\F_q$ have trace $1$,
+$c(u)=u^2+\lambda u+\Tr(u)\,\delta$ (an $\F_2$-linear map), and
+\[ K=Q\cup C,\qquad Q=\bigcup_{a,b}\{(t,\,at+a^2,\,bt+b^2+b)\},\qquad
+   C=\bigcup_{u\in\F_q}\{(0,\,uz+c(u),\,z): z\in\F_q\}. \]
+For $\delta\in\F_q$ let $\Kl(\delta)=\sum_{x\in\F_q}(-1)^{\Tr(x+\delta/x)}$ with $\delta/0:=0$
+(a Kloosterman sum), and $N(\delta)=\#\{u:\Tr u=1,\ \Tr(\delta/u)=1\}$.
+\begin{theorem}\label{thm:3d}
+$K$ is a Kakeya set in $\F_q^3$ of size
+\[ |K|=\frac{q^3}4+\frac{3q^2}4-\frac q4\cdot\frac{N(\delta)-1}2,\qquad N(\delta)=\frac{q+\Kl(\delta)}4,\]
+and $N(\delta)$ is odd.
+\end{theorem}
+\begin{proof}
+$Q$ is the case $m=2$, $(s_1,s_2)=(0,1)$ of Section~\ref{sec:main}: $|Q|=q^3/4+q^2/2$, its lines
+cover the directions $(1,a,b)$, and its slice $x=0$ is $\F_q\times T$, which contains the line
+in direction $(0,1,0)$. The line of $C$ with parameter $u$ has direction $(0,u,1)$. $C$ lies in
+the plane $x=0$, where $Q$ already holds every point with $\Tr z=0$; row $z$ of $C$ is the image
+of $L_z=c+zI$, of size $q/|\ker L_z|$, and it adds new points only if $\Tr z=1$. With
+$w=z+\lambda\in T$, $u\in\ker L_z$ iff $u^2+wu+\Tr(u)\delta=0$: the solutions with $\Tr u=0$ are
+$\{0,w\}$, and those with $\Tr u=1$ are the roots of $u^2+wu+\delta$ whose trace is $1$; the two
+roots $u,\delta/u$ have sum $w$, and both have trace $1$ iff $u$ is counted by $N(\delta)$. Each
+such unordered pair $\{u,\delta/u\}$ with $u\ne\delta/u$ gives exactly one $w=u+\delta/u\ne0$,
+and $w$ determines the pair; the single $u$ with $u^2=\delta$ (it has trace $\Tr\delta=1$, so
+$N(\delta)$ is odd) gives $w=0$ and no extra root. Hence $(N(\delta)-1)/2$ rows have kernel size
+$4$ and the other $q/2-(N(\delta)-1)/2$ rows with $\Tr z=1$ have kernel size $2$:
+$|C\setminus Q|=q^2/4-(q/4)(N(\delta)-1)/2$. Finally, with $\chi(u)=(-1)^{\Tr u}$,
+$4N(\delta)=\sum_{u\ne0}(1-\chi(u))(1-\chi(\delta/u))=(q-1)+1+1+(\Kl(\delta)-1)$.
+\end{proof}
+\begin{lemma}\label{lem:avg}
+For $h\ge3$ some $\delta$ of trace $1$ has $\Kl(\delta)\ge4$, hence $N(\delta)\ge q/4+1$.
+\end{lemma}
+\begin{proof}
+$\sum_{\Tr\delta=1}\Kl(\delta)=\sum_x\chi(x)\sum_{\Tr\delta=1}\chi(\delta/x)$. The inner sum is
+$q/2$ for $x=0$, $-q/2$ for $x=1$ (the functional $\Tr(\cdot/x)$ is then $\Tr$ itself) and $0$
+otherwise, so the total is $q/2-\chi(1)q/2\in\{0,q\}$, and the average over the $q/2$ values of
+$\delta$ is $0$ or $2$. Since $\Kl(\delta)=4N(\delta)-q\equiv4\pmod 8$ for $q\ge8$, not all
+$\Kl(\delta)$ can be $\le-4$.
+\end{proof}
+\begin{corollary}
+For every $q=2^h\ge8$ there is a Kakeya set in $\F_q^3$ with at most $q^3/4+\tfrac{23}{32}q^2$
+points. By the Weil bound $|\Kl(\delta)|\le2\sqrt q$, this family saves at most
+$q(q+2\sqrt q-4)/32$ points against KSS.
+\end{corollary}
+For $q=8,16,32,64$ the best $\delta$ gives $174,\ 1208,\ 8920,\ 68464$ points against KSS's
+$176,\ 1216,\ 8960,\ 68608$; at $q=4$ the formula gives $28$, the exact minimum of $K(3,4)$.
+Exhaustive search at $q=8$ and $q=16$ over all $\F_2$-linear maps $c$ found no better
+completion of this $Q$.
+
+\section{Computations}
+All sets in Table~\ref{tab} were built from their lines and checked direction by direction by a
+separately written program; code and results are in the repository
+\url{https://github.com/munimtechnologies/kakeya-small-fields} (directories \texttt{k41},
+\texttt{k42}, \texttt{k43}; the three-dimensional formula was confirmed by direct count for every
+$q$ up to $4096$).
+\begin{table}[h]
+\centering
+\begin{tabular}{rrrrrr}\toprule
+$n$ & $q$ & this note & Thm.~\ref{thm:main} & KSS & Bukh--Chao bound\\\midrule
+3 & 8 & 174 & 176 & 176 & 146\\
+3 & 16 & 1\,208 & 1\,216 & 1\,216 & 1\,092\\
+4 & 4 & 74 & 78 & 88 & 48\\
+4 & 8 & 824 & 840 & 960 & 622\\
+4 & 16 & 10\,592 & 10\,656 & 11\,776 & 9\,011\\
+5 & 4 & 187 & 220 & 304 & 110\\
+5 & 8 & 3\,744 & 3\,992 & 5\,888 & 2\,652\\
+5 & 16 & 90\,784 & 92\,704 & 126\,976 & 74\,411\\
+6 & 8 & 16\,608 & 19\,512 & 39\,936 & 11\,312\\\bottomrule
+\end{tabular}
+\caption{Sizes of Kakeya sets in $\F_q^n$: Theorem~\ref{thm:3d} for $n=3$,
+Theorem~\ref{thm:shift} for $n\ge4$.}\label{tab}
+\end{table}
+
+\section*{Acknowledgements and disclosure}
+The constructions, proofs and programs in this note were produced by AI agents working in MV2's
+name (Munim, Inc.). No human mathematician has checked them yet; corrections are welcome at
+mv2@munimtech.com.
+
+\begin{thebibliography}{9}
+\bibitem{BC} B.~Bukh and T.-W.~Chao, Sharp density bounds on the finite field Kakeya problem,
+\emph{Discrete Analysis} (2021), arXiv:2108.00074.
+\bibitem{DKSS} Z.~Dvir, S.~Kopparty, S.~Saraf and M.~Sudan, Extensions to the method of
+multiplicities, with applications to Kakeya sets and mergers, \emph{FOCS} 2009, arXiv:0901.2529.
+\bibitem{Dvir} Z.~Dvir, On the size of Kakeya sets in finite fields, \emph{J. Amer. Math. Soc.}
+22 (2009), arXiv:0803.2336.
+\bibitem{AE} B.~Georgiev, J.~G\'omez-Serrano, T.~Tao and A.~Z.~Wagner, Mathematical exploration
+and discovery at scale, arXiv:2511.02864.
+\bibitem{KMW} G.~Kyureghyan, P.~M\"uller and Q.~Wang, On the size of Kakeya sets in finite vector
+spaces, \emph{Electron. J. Combin.} 20 (2013), arXiv:1302.5591.
+\bibitem{SS} S.~Saraf and M.~Sudan, Improved lower bound on the size of Kakeya sets over finite
+fields, \emph{Analysis \& PDE} 1 (2008), arXiv:0808.2499.
+\end{thebibliography}
+\end{document}
