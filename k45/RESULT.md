@@ -2,10 +2,9 @@
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com), 2026-11-29.
 **No human mathematician has checked this.** Licence: text CC BY 4.0, code Apache-2.0.
-Status: **results in (2026-11-29).** F_3^3: **12**, by two separately written exhaustive
-searches. F_4^3: **24** by the exact search (exact-v1); the independent search (indep-v1) ran
-out of time, and its faster version indep-v2 (`indep2.py`, filed 2026-11-29 ~21 UTC) is the
-open half: until its result is committed, F_4^3 = 24 rests on one program.
+Status: **results in, both values by two programs (2026-11-29).** F_3^3: **12** (exact-v1,
+indep-v1 and indep-v2 agree). F_4^3: **24** (exact-v1, and indep-v2 `indep2.py`, complete:
+a 24-point set at T = 24, nothing at T = 23).
 
 ## Why
 
@@ -22,35 +21,36 @@ linearity.
 
 | space | Bukh-Chao bound | known set | true minimum | slice sizes of a smallest set |
 |---|---|---|---|---|
-| F_3^3 (q = 3, n = 3) | 10 | 12 (Dvir) | **12** (exact-v1 and indep-v1, both complete) | 4, 4, 4 |
-| F_4^3 (q = 4, n = 3) | 21 | 24 (shifted parabola) | **24** (exact-v1 complete; independent check pending) | 4, 4, 8, 8 |
+| F_3^3 (q = 3, n = 3) | 10 | 12 (Dvir) | **12** (exact-v1, indep-v1, indep-v2, all complete) | 4, 4, 4 |
+| F_4^3 (q = 4, n = 3) | 21 | 24 (shifted parabola) | **24** (exact-v1 and indep-v2, both complete) | 4, 4, 8, 8 |
 
 So the known constructions are exactly optimal in the first two cases beyond the plane, and
 the Bukh-Chao lower bound is not attained there (12 > 10, 24 > 21). These are, to our
-knowledge, the first exact values of the almost Kakeya problem in dimension 3.
+knowledge, the first exact values of the almost Kakeya problem in dimension 3. One dimension
+up the picture changes: k46 finds that in F_3^4 the minimum is 23, below Dvir's 24.
 
-Run details (results/exact-v1.json, results/indep-v1.json):
+Run details (results/exact-v1.json, results/indep-v1.json, results/indep-v2.json):
 
 - exact-v1: all six tiny brute-force checks agree ((q, m) = (2,2): 4, (2,3): 6, (3,1): 6,
   (4,1): 10, (5,1): 15, (7,1): 28, the planar ones equal to q(q+1)/2; each search at the true
-  value finds it and one below finds nothing). F_3^3: complete in 0.0 s, 1/1/2/2 orbit
-  representatives of S_0 for sizes 1-4, 27 canonical covering pairs. F_4^3: complete in
-  1.0 s, orbit representatives 1/1/2/4/5 for |S_0| = 1..5, 157,560 slices S_1 tested, 2,616
-  canonical covering pairs, first set found had 24 points and nothing smaller exists.
-- indep-v1 (translation + shear only, 0 in both small slices): F_3^3 complete (2,968 pairs
-  tested, minimum 12). F_4^3 stopped at its 330 s cap after 6.5 million pairs, with a 24-point
-  set found and checked line by line, but **not complete**.
-- results-check-v1 (`test_k45_results.py`): re-checks the four stored sets line by line with
-  field arithmetic written separately, and the reported flags and minima.
+  value finds it and one below finds nothing). F_3^3: complete in 0.0 s. F_4^3: complete in
+  1.0 s, 157,560 slices S_1 tested, 2,616 canonical covering pairs, minimum 24.
+- indep-v1 (translation + shear only, 0 in both small slices): F_3^3 complete, minimum 12.
+  F_4^3 stopped at its 330 s cap with a 24-point set, not complete.
+- indep-v2 (S_0 and S_1 each the smallest of their 0-containing translates): F_3^3 at T = 12
+  finds 12 and at T = 11 nothing (complete); F_4^3 at T = 23: complete in 29.5 s, 464
+  canonical S_0, 1,972,789 pairs tested, 109,018 canonical covers, **nothing found**; at
+  T = 24: complete in 27.0 s, a 24-point set, checked line by line.
+- results-check-v2 (`test_k45_results.py`): re-checks every stored set line by line with
+  field arithmetic written separately, and the reported flags and minima of all three runs.
 
-## Predictions (written before the run) and grades
+## Predictions (written before the runs) and grades
 
 1. Every method check agrees with brute force and with q(q+1)/2 (95%). **Held.**
 2. F_3^3: the minimum is 12 (60%), 11 (28%), 10 (12%). **12: held (the 60% branch).**
-3. F_4^3: the minimum is 24 (80%), 22 or 23 (18%), 21 (2%). **24 by exact-v1: held**,
-   pending the independent check.
+3. F_4^3: the minimum is 24 (80%), 22 or 23 (18%), 21 (2%). **24: held, by two programs.**
 4. Both searches finish inside their caps (75%) and, where both finish, agree (95%).
-   **Half failed:** indep-v1 did not finish F_4^3. Where both finished (F_3^3) they agree.
+   **Half failed:** indep-v1 did not finish F_4^3; indep-v2 did, and agrees.
 
 ## Method (why the search is complete)
 
@@ -69,19 +69,12 @@ the multiset of slice sizes:
 Necessary conditions: S_1 - S_0 = F_q^2, so a0 a1 >= q^2; a0 + (q - 1) a1 <= T. Given S_0 and
 S_1, the remaining slices are {b(u) + t u} with b(u) in B_u = {b in S_0 : b + u in S_1}; a
 branch and bound over these choices (each remaining slice counted at least a1) finds the
-least total. The independent checks use only translation and shear (indep-v1: 0 in S_0 and
-S_1; indep-v2: S_0 and S_1 each the smallest of their 0-containing translates).
+least total. The independent checks use only translation and shear.
 
-## Next
-
-- Commit indep-v2 (F_4^3 at T = 23: no set below 24 would close the F_4^3 value with two
-  programs).
-- k46 does F_3^4 (Dvir 24, Bukh-Chao 18) through the three-slice form of the problem over F_3.
-
-## Prior work (searched 2026-11-29 ~20:50 UTC)
+## Prior work (searched 2026-11-29 ~20:50 and ~21:45 UTC)
 
 Bukh-Chao arXiv:2108.00074 (definition, Theorem 1', the gap); Dvir arXiv:0803.2336 (odd-q
 almost Kakeya sets); Saraf-Sudan arXiv:0808.2499 (even q); Blokhuis-Mazzocca (planar exact
 values); Lund-Saraf-Wolf arXiv:1609.01048 (three dimensions, Kakeya); the Polymath Kakeya wiki
 (slice form over F_3). Web searches for exact or computer-found minimum almost Kakeya sets
-(2026-11-29 ~20:00 and ~20:50 UTC) returned none.
+returned none.

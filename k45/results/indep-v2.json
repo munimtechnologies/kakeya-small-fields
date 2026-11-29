@@ -1,0 +1,258 @@
+{
+ "label": "indep-v2",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "runs": {
+  "q3_T12": {
+   "q": 3,
+   "T": 12,
+   "complete": true,
+   "s0_canonical": 31,
+   "tested": 1344,
+   "covers": 292,
+   "canonical_covers": 90,
+   "fill_calls": 81,
+   "found_sequence": [
+    12
+   ],
+   "seconds": 0.0,
+   "best_found": 12,
+   "literal_size": 12,
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ],
+   "minimum": 12
+  },
+  "q3_T11": {
+   "q": 3,
+   "T": 11,
+   "complete": true,
+   "s0_canonical": 17,
+   "tested": 1008,
+   "covers": 252,
+   "canonical_covers": 80,
+   "fill_calls": 80,
+   "found_sequence": [],
+   "seconds": 0.0,
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^3 with at most 11 points",
+   "minimum": null
+  },
+  "q4_T23": {
+   "q": 4,
+   "T": 23,
+   "complete": true,
+   "s0_canonical": 464,
+   "tested": 1972789,
+   "covers": 557858,
+   "canonical_covers": 109018,
+   "fill_calls": 109018,
+   "found_sequence": [],
+   "seconds": 29.5,
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_4^3 with at most 23 points",
+   "minimum": null
+  },
+  "q4_T24": {
+   "q": 4,
+   "T": 24,
+   "complete": true,
+   "s0_canonical": 464,
+   "tested": 2147964,
+   "covers": 557858,
+   "canonical_covers": 109018,
+   "fill_calls": 109018,
+   "found_sequence": [
+    24
+   ],
+   "seconds": 27.0,
+   "best_found": 24,
+   "literal_size": 24,
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     3
+    ],
+    [
+     2,
+     3,
+     0
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     2,
+     3,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     2
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     3,
+     2,
+     0
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     0
+    ],
+    [
+     3,
+     3,
+     2
+    ]
+   ],
+   "minimum": 24
+  }
+ },
+ "errors": {},
+ "seconds_total": 56.6
+}
