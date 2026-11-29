@@ -2,9 +2,38 @@
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com), 2026-11-29.
 The theorem and proof below are hand arguments that **no human mathematician has checked
-yet**; run hdim-v1 (`test_k42_hdim.py`) builds the sets literally from their lines and checks
+yet**; run hdim-v1 (`test_k42_hdim.py`) built the sets literally from their lines and checked
 them with an independently written checker (`kcheckn.py`). Licence: text CC BY 4.0, code
-Apache-2.0. Status: **filed, results pending** (results go to `k42/results/` in a later run).
+Apache-2.0. Status: **results in** (`results/hdim-v1.json`, `results/linsearch-v1.json`,
+re-checked by `test_k42_results.py` with separate code). Follow-up: `k43/` (smaller lower-order
+terms, and a proof that the q^(n-1) coefficient below is optimal for this method).
+
+## Results (2026-11-29)
+
+**hdim-v1:** all six sets are Kakeya (every one of the (q^n - 1)/(q - 1) directions has a full
+line) and every size equals the formula. The largest check, (n, q) = (6, 8), took 14 s.
+
+| n | q | ours (built = formula) | KSS | Bukh-Chao lower bound |
+|---|---|------|-----|------------------------|
+| 4 | 4 | 78 | 88 | 48 |
+| 4 | 8 | 840 | 960 | 622 |
+| 4 | 16 | 10,656 | 11,776 | 9,011 |
+| 5 | 4 | 220 | 304 | 110 |
+| 5 | 8 | 3,992 | 5,888 | 2,652 |
+| 6 | 8 | 19,512 | 39,936 | 11,312 |
+
+**linsearch-v1:** the product completion C_3 is *not* the best F_2-linear completion of the
+slice x = s_3 in F_q^4. Exhaustive over all 65,536 linear maps at q = 4: best 14 new points
+(36 maps) against 18; local search at q = 8 (6,703 restarts, 150 s): best 104 against 120. The
+resulting sets, 74 points in F_4^4 and 824 in F_8^4, were built and checked (Kakeya, all 85 and
+585 directions). The 74-point set is stored in the results file. k43 explains these numbers:
+give each coordinate's parabola map a linear term, so the full rows of different coordinates
+fall on different values of lam.
+
+**Predictions, graded.** (1) All six sets Kakeya with sizes 78, 220, 840, 3992, 10656, 19512:
+**right**. (2) The (6, 8) check finishes inside the budget (about 70% confident): **right**
+(14 s). Our working expectation that k42's completion was the best linear one turned out
+wrong (linsearch-v1 above).
 
 ## Background
 
@@ -44,15 +73,6 @@ The q^(n-1) coefficient drops from 1 - 2^(1-n) (which tends to 1) to (n+1)/2^(n-
 within a factor 2(n+1)/(n-1) of the Bukh-Chao lower bound (n-1)/2^n, and slightly below the
 best odd-q value we know (Bukh-Chao Prop. 11, (n+1)/2^(n-1) - 2^(3-2n)).
 
-| n | q | ours | KSS | Bukh-Chao lower bound |
-|---|---|------|-----|------------------------|
-| 4 | 4 | 78 | 88 | 48 |
-| 4 | 8 | 840 | 960 | 622 |
-| 4 | 16 | 10,656 | 11,776 | 9,011 |
-| 5 | 4 | 220 | 304 | 110 |
-| 5 | 8 | 3,992 | 5,888 | 2,652 |
-| 6 | 8 | 19,512 | 39,936 | 11,312 |
-
 ## Proof
 
 1. **Parabola maps.** For r in F the map phi_r(a) = a^2 + r a is F_2-linear. phi_0 is a
@@ -88,17 +108,6 @@ different slices, which makes Q the even-q analogue of Dvir's almost Kakeya set;
 remaining directions are then added slice by slice with lines whose rows coincide with the
 hyperplanes of Q on one row and meet them in a quarter on the others. In dimension 3 the same
 split is the k40/k41 construction.
-
-## What the run checks
-
-hdim-v1: builds K literally from its lines (`hdim.py`) for (n, q) = (4, 4), (5, 4), (4, 8),
-(5, 8), (4, 16), (6, 8), records the size against the formula, and checks all
-(q^n - 1)/(q - 1) directions with `kcheckn.py` (independent field code, packed points).
-
-## Predictions (written before the run)
-
-1. All six sets are Kakeya and their sizes equal the formula (78, 220, 840, 3992, 10656, 19512).
-2. The (6, 8) check finishes inside the time budget (about 70% confident).
 
 ## Prior work (searched 2026-11-29)
 

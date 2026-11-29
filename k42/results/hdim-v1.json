@@ -1,0 +1,733 @@
+{
+ "label": "hdim-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "construction": "shifted parabola lines (t, a_j (t + s_j) + a_j^2) with distinct shifts s_j = 0, 1, ..., n - 2, plus in each slice x = s_k (k >= 2) the lines (s_k, d_j^2/(s_k + s_j)^2 + lam d_j (j < k), lam, 0, ..., 0)",
+ "second_order": {
+  "3": {
+   "ours": 0.75,
+   "kss": 0.75,
+   "bukh_chao_lb": 0.25
+  },
+  "4": {
+   "ours": 0.5625,
+   "kss": 0.875,
+   "bukh_chao_lb": 0.1875
+  },
+  "5": {
+   "ours": 0.359375,
+   "kss": 0.9375,
+   "bukh_chao_lb": 0.125
+  },
+  "6": {
+   "ours": 0.21484375,
+   "kss": 0.96875,
+   "bukh_chao_lb": 0.078125
+  },
+  "7": {
+   "ours": 0.1240234375,
+   "kss": 0.984375,
+   "bukh_chao_lb": 0.046875
+  },
+  "8": {
+   "ours": 0.070068359375,
+   "kss": 0.9921875,
+   "bukh_chao_lb": 0.02734375
+  },
+  "9": {
+   "ours": 0.03900146484375,
+   "kss": 0.99609375,
+   "bukh_chao_lb": 0.015625
+  },
+  "10": {
+   "ours": 0.0214691162109375,
+   "kss": 0.998046875,
+   "bukh_chao_lb": 0.0087890625
+  }
+ },
+ "cases": {
+  "n4_q4": {
+   "n": 4,
+   "q": 4,
+   "kss": 88,
+   "bukh_chao": 48,
+   "formula": 78,
+   "q_formula": 56,
+   "ck_formula": {
+    "2": 4,
+    "3": 18
+   },
+   "size": 78,
+   "parts": {
+    "Q": 56,
+    "C2": 4,
+    "C3": 18,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 10,
+   "ratio_to_kss": 0.886364,
+   "ratio_to_bukh_chao": 1.625,
+   "build_seconds": 0.0,
+   "check": {
+    "kakeya": true,
+    "size": 78,
+    "directions": 85,
+    "directions_expected": 85,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 0.0
+   },
+   "points": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     3
+    ],
+    [
+     0,
+     2,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     3
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     3
+    ],
+    [
+     0,
+     3,
+     1,
+     0
+    ],
+    [
+     0,
+     3,
+     1,
+     3
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     0,
+     3,
+     0
+    ],
+    [
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     0
+    ],
+    [
+     1,
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     0
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     0,
+     3
+    ],
+    [
+     2,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     2
+    ],
+    [
+     2,
+     0,
+     2,
+     3
+    ],
+    [
+     2,
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     3
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     3
+    ],
+    [
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     1,
+     3,
+     0
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     2,
+     1,
+     0
+    ],
+    [
+     2,
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     3,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    [
+     2,
+     3,
+     0,
+     2
+    ],
+    [
+     2,
+     3,
+     0,
+     3
+    ],
+    [
+     2,
+     3,
+     1,
+     0
+    ],
+    [
+     2,
+     3,
+     2,
+     0
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     2,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     3,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     0,
+     3,
+     1
+    ],
+    [
+     3,
+     2,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     3,
+     0
+    ],
+    [
+     3,
+     2,
+     3,
+     1
+    ]
+   ],
+   "seconds": 0.0
+  },
+  "n5_q4": {
+   "n": 5,
+   "q": 4,
+   "kss": 304,
+   "bukh_chao": 110,
+   "formula": 220,
+   "q_formula": 128,
+   "ck_formula": {
+    "2": 4,
+    "3": 18,
+    "4": 70
+   },
+   "size": 220,
+   "parts": {
+    "Q": 128,
+    "C2": 4,
+    "C3": 18,
+    "C4": 70,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 84,
+   "ratio_to_kss": 0.723684,
+   "ratio_to_bukh_chao": 2.0,
+   "build_seconds": 0.01,
+   "check": {
+    "kakeya": true,
+    "size": 220,
+    "directions": 341,
+    "directions_expected": 341,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 0.01
+   },
+   "seconds": 0.01
+  },
+  "n4_q8": {
+   "n": 4,
+   "q": 8,
+   "kss": 960,
+   "bukh_chao": 622,
+   "formula": 840,
+   "q_formula": 704,
+   "ck_formula": {
+    "2": 16,
+    "3": 120
+   },
+   "size": 840,
+   "parts": {
+    "Q": 704,
+    "C2": 16,
+    "C3": 120,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 120,
+   "ratio_to_kss": 0.875,
+   "ratio_to_bukh_chao": 1.350482,
+   "build_seconds": 0.01,
+   "check": {
+    "kakeya": true,
+    "size": 840,
+    "directions": 585,
+    "directions_expected": 585,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 0.02
+   },
+   "seconds": 0.03
+  },
+  "n5_q8": {
+   "n": 5,
+   "q": 8,
+   "kss": 5888,
+   "bukh_chao": 2652,
+   "formula": 3992,
+   "q_formula": 3072,
+   "ck_formula": {
+    "2": 16,
+    "3": 120,
+    "4": 784
+   },
+   "size": 3992,
+   "parts": {
+    "Q": 3072,
+    "C2": 16,
+    "C3": 120,
+    "C4": 784,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 1896,
+   "ratio_to_kss": 0.677989,
+   "ratio_to_bukh_chao": 1.505279,
+   "build_seconds": 0.12,
+   "check": {
+    "kakeya": true,
+    "size": 3992,
+    "directions": 4681,
+    "directions_expected": 4681,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 0.54
+   },
+   "seconds": 0.66
+  },
+  "n4_q16": {
+   "n": 4,
+   "q": 16,
+   "kss": 11776,
+   "bukh_chao": 9011,
+   "formula": 10656,
+   "q_formula": 9728,
+   "ck_formula": {
+    "2": 64,
+    "3": 864
+   },
+   "size": 10656,
+   "parts": {
+    "Q": 9728,
+    "C2": 64,
+    "C3": 864,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 1120,
+   "ratio_to_kss": 0.904891,
+   "ratio_to_bukh_chao": 1.182555,
+   "build_seconds": 0.21,
+   "check": {
+    "kakeya": true,
+    "size": 10656,
+    "directions": 4369,
+    "directions_expected": 4369,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 1.14
+   },
+   "seconds": 1.36
+  },
+  "n6_q8": {
+   "n": 6,
+   "q": 8,
+   "kss": 39936,
+   "bukh_chao": 11312,
+   "formula": 19512,
+   "q_formula": 13312,
+   "ck_formula": {
+    "2": 16,
+    "3": 120,
+    "4": 784,
+    "5": 5280
+   },
+   "size": 19512,
+   "parts": {
+    "Q": 13312,
+    "C2": 16,
+    "C3": 120,
+    "C4": 784,
+    "C5": 5280,
+    "E": 0
+   },
+   "formula_matches": true,
+   "saving_vs_kss": 20424,
+   "ratio_to_kss": 0.488582,
+   "ratio_to_bukh_chao": 1.724894,
+   "build_seconds": 1.47,
+   "check": {
+    "kakeya": true,
+    "size": 19512,
+    "directions": 37449,
+    "directions_expected": 37449,
+    "missing_directions": 0,
+    "first_missing": [],
+    "seconds": 14.23
+   },
+   "seconds": 15.73
+  }
+ },
+ "errors": {},
+ "seconds_total": 17.8
+}
