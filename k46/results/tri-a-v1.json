@@ -1,0 +1,531 @@
+{
+ "label": "tri-a-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "checks": {
+  "m1_T6": {
+   "m": 1,
+   "n": 2,
+   "T": 6,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "stats": {
+    "reps": {
+     "2": 1
+    },
+    "orbit_sizes": {
+     "2": [
+      2
+     ]
+    },
+    "b_tested": 2,
+    "covers": 2,
+    "canonical": 1,
+    "hit_calls": 1,
+    "found_sequence": [
+     6
+    ],
+    "pairs_done": [
+     [
+      2,
+      0,
+      2
+     ]
+    ]
+   },
+   "best_found": 6,
+   "slice_sizes": [
+    2,
+    2,
+    2
+   ],
+   "literal_size": 6,
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "minimum": 6
+  },
+  "m1_T5": {
+   "m": 1,
+   "n": 2,
+   "T": 5,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "stats": {
+    "reps": {},
+    "orbit_sizes": {},
+    "b_tested": 0,
+    "covers": 0,
+    "canonical": 0,
+    "hit_calls": 0,
+    "found_sequence": [],
+    "pairs_done": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^2 with at most 5 points",
+   "minimum": null
+  },
+  "m2_T12": {
+   "m": 2,
+   "n": 3,
+   "T": 12,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "stats": {
+    "reps": {
+     "2": 1,
+     "3": 2,
+     "4": 2
+    },
+    "orbit_sizes": {
+     "2": [
+      8
+     ],
+     "3": [
+      4,
+      24
+     ],
+     "4": [
+      32,
+      24
+     ]
+    },
+    "b_tested": 247,
+    "covers": 58,
+    "canonical": 19,
+    "hit_calls": 18,
+    "found_sequence": [
+     12
+    ],
+    "pairs_done": [
+     [
+      2,
+      0,
+      5
+     ],
+     [
+      3,
+      0,
+      3
+     ],
+     [
+      3,
+      0,
+      4
+     ],
+     [
+      3,
+      1,
+      3
+     ],
+     [
+      3,
+      1,
+      4
+     ],
+     [
+      4,
+      0,
+      4
+     ]
+    ]
+   },
+   "best_found": 12,
+   "slice_sizes": [
+    4,
+    4,
+    4
+   ],
+   "literal_size": 12,
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ],
+   "minimum": 12
+  },
+  "m2_T11": {
+   "m": 2,
+   "n": 3,
+   "T": 11,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "stats": {
+    "reps": {
+     "3": 2
+    },
+    "orbit_sizes": {
+     "3": [
+      4,
+      24
+     ]
+    },
+    "b_tested": 168,
+    "covers": 54,
+    "canonical": 17,
+    "hit_calls": 17,
+    "found_sequence": [],
+    "pairs_done": [
+     [
+      3,
+      0,
+      3
+     ],
+     [
+      3,
+      0,
+      4
+     ],
+     [
+      3,
+      1,
+      3
+     ],
+     [
+      3,
+      1,
+      4
+     ]
+    ]
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^3 with at most 11 points",
+   "minimum": null
+  }
+ },
+ "dvir": {
+  "1": {
+   "size": 6,
+   "ok": true,
+   "bukh_chao": 6
+  },
+  "2": {
+   "size": 12,
+   "ok": true,
+   "bukh_chao": 10
+  },
+  "3": {
+   "size": 24,
+   "ok": true,
+   "bukh_chao": 18
+  }
+ },
+ "orbits": {
+  "m2_k3": {
+   "reps": 2,
+   "covered": 28,
+   "expected": 28
+  },
+  "m3_k3": {
+   "reps": 2,
+   "covered": 325,
+   "expected": 325
+  },
+  "m3_k4": {
+   "reps": 3,
+   "covered": 2600,
+   "expected": 2600
+  }
+ },
+ "main": {
+  "m": 3,
+  "n": 4,
+  "T": 23,
+  "a_values": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "complete": true,
+  "seconds": 86.2,
+  "stats": {
+   "reps": {
+    "3": 2,
+    "4": 3,
+    "5": 5
+   },
+   "orbit_sizes": {
+    "3": [
+     13,
+     312
+    ],
+    "4": [
+     416,
+     312,
+     1872
+    ],
+    "5": [
+     520,
+     390,
+     4680,
+     7020,
+     2340
+    ]
+   },
+   "b_tested": 29304990,
+   "covers": 242019,
+   "canonical": 26425,
+   "hit_calls": 26425,
+   "found_sequence": [],
+   "pairs_done": [
+    [
+     3,
+     0,
+     9
+    ],
+    [
+     3,
+     0,
+     10
+    ],
+    [
+     3,
+     1,
+     9
+    ],
+    [
+     3,
+     1,
+     10
+    ],
+    [
+     4,
+     0,
+     7
+    ],
+    [
+     4,
+     0,
+     8
+    ],
+    [
+     4,
+     0,
+     9
+    ],
+    [
+     4,
+     1,
+     7
+    ],
+    [
+     4,
+     1,
+     8
+    ],
+    [
+     4,
+     1,
+     9
+    ],
+    [
+     4,
+     2,
+     7
+    ],
+    [
+     4,
+     2,
+     8
+    ],
+    [
+     4,
+     2,
+     9
+    ],
+    [
+     5,
+     0,
+     6
+    ],
+    [
+     5,
+     0,
+     7
+    ],
+    [
+     5,
+     0,
+     8
+    ],
+    [
+     5,
+     0,
+     9
+    ],
+    [
+     5,
+     1,
+     6
+    ],
+    [
+     5,
+     1,
+     7
+    ],
+    [
+     5,
+     1,
+     8
+    ],
+    [
+     5,
+     1,
+     9
+    ],
+    [
+     5,
+     2,
+     6
+    ],
+    [
+     5,
+     2,
+     7
+    ],
+    [
+     5,
+     2,
+     8
+    ],
+    [
+     5,
+     2,
+     9
+    ],
+    [
+     5,
+     3,
+     6
+    ],
+    [
+     5,
+     3,
+     7
+    ],
+    [
+     5,
+     3,
+     8
+    ],
+    [
+     5,
+     3,
+     9
+    ],
+    [
+     5,
+     4,
+     6
+    ],
+    [
+     5,
+     4,
+     7
+    ],
+    [
+     5,
+     4,
+     8
+    ],
+    [
+     5,
+     4,
+     9
+    ]
+   ]
+  },
+  "best_found": null,
+  "statement": "no almost Kakeya set in F_3^4 with at most 23 points whose smallest slice has size in [1, 2, 3, 4, 5]",
+  "minimum": null
+ },
+ "errors": {},
+ "seconds_total": 86.3
+}

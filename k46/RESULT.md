@@ -1,66 +1,107 @@
-# k46: the exact minimum size of an almost Kakeya set in F_3^4
+# k46: the exact minimum size of an almost Kakeya set in F_3^4 is 23, one below Dvir
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com), 2026-11-29.
 **No human mathematician has checked this.** Licence: text CC BY 4.0, code Apache-2.0.
-Status: **filed, results pending.** Runs tri-a-v1, tri-b-v1, tri-c-v1 (`tri.py`,
-`test_k46_a.py`, `test_k46_b.py`, `test_k46_c.py`) do the computation; outcomes go to
-`k46/results/` in a later commit.
+Status: **results in (2026-11-29), graded.** The 23-point set is checked line by line by two
+separately written programs (tri.py's literal check and test_k46_results.py) and by hand
+(below). The lower bound (no set of 22 or fewer) rests on
+one program (`tri.py`); an independently written search (`indep.py`, five gate parts) was
+filed on 2026-11-29 ~22 UTC and is the open half.
 
-## Why
+## Result
 
-k45 found that the known almost Kakeya sets are exactly optimal in F_3^3 (12 points, Dvir)
-and F_4^3 (24, shifted parabola). Is that a small-case accident or does Dvir's
-q((q+1)/2)^(n-1) stay optimal one dimension up? F_3^4 is the next case: Dvir's set has
-3 * 2^3 = 24 points, the Bukh-Chao bound (arXiv:2108.00074, Theorem 1') gives 18. Bukh and
-Chao: "It would be interesting to close the gap." A set below 24 would be the first almost
-Kakeya set below Dvir's construction; a proof that 24 is the minimum would be the first exact
-value in dimension 4.
+An almost Kakeya set in F_q^n holds a line in every non-horizontal direction (Bukh-Chao,
+arXiv:2108.00074). Over F_3 the known construction (Dvir; DKSS arXiv:0808.2499) has
+3 * 2^(n-1) points, and k45 showed it is exactly optimal in F_3^2 (6) and F_3^3 (12).
 
-It also bears on full Kakeya sets over F_3: every Kakeya set is almost Kakeya, so exact
-almost Kakeya minima are lower bounds for the Kakeya numbers k_n (k_3 = 13, k_4 = 27 by our
-earlier exhaustive searches; 45 <= k_5 <= 53). A later F_3^5 value above 45 would raise the
-lower bound for k_5.
+**In F_3^4 it is not.** The smallest almost Kakeya set in F_3^4 has **23** points, one fewer
+than Dvir's 24 (Bukh-Chao lower bound: 18). A smallest set, with points (t; x1 x2 x3):
 
-## Method
+| slice | points |
+|---|---|
+| t = 0 (7) | 000 001 010 011 100 101 110 (the cube {0,1}^3 without 111) |
+| t = 1 (8) | 000 002 012 020 100 102 120 221 |
+| t = 2 (8) | 000 002 020 112 200 202 220 221 |
 
-Over F_3 a line {(t, x + t u)} has slices x, x + u, x - u, which add up to 0. So
-S = A x {0} u B x {1} u C x {2} is almost Kakeya exactly when every u in F_3^3 is b - a for
-some a in A, b in B, c in C with a + b + c = 0 (the slice form of the F_3 Kakeya problem, as
-on the Polymath Kakeya wiki). This condition is symmetric under all permutations of
-(A, B, C) and under (A, B, C) -> (L A + al, L B + be, L C + ga), L in GL(3, 3),
-al + be + ga = 0. So for a smallest set:
+Hand check (done 2026-11-29 by the agent writing this, pair by pair): the line through
+(0, a), (1, b), (2, c) needs c = -(a + b) (mod 3) and has direction (1, b - a). Of the 56 pairs
+(a, b) with a in slice 0 and b in slice 1, exactly 27 have -(a + b) in slice 2, and their
+differences b - a are the 27 vectors of F_3^3, each once. So the set holds **exactly one line
+in each of the 27 directions**: no direction is covered twice.
 
-- |A| <= |B| <= |C|, and |A| |B| >= 27 (each u needs its own pair);
-- A is one representative (containing 0) of each AGL(3, 3)-orbit of |A|-subsets;
-- B contains 0 and is the smallest bit mask among its translates that contain 0;
-- C is a least set meeting every F_u = {a - u : a in A, a + u in B}, found by an exact
-  branch and bound for minimum hitting sets (disjoint-family lower bound).
+So 4 is the first dimension in which Dvir's almost Kakeya construction over F_3 is not
+optimal, and the first exact value of the almost Kakeya problem in dimension 4 (searches
+2026-11-29, see Prior work).
 
-With T = 23 (one below Dvir) the possible (|A|, |B|) are (3, 9-10), (4, 7-9), (5, 6-9),
-(6, 6-8), (7, 7-8). Run a covers |A| <= 5, run b |A| = 6, run c |A| = 7. A complete run
-that finds nothing proves no almost Kakeya set in F_3^4 has at most 23 points in its range;
-all three together would prove the minimum is 24.
+## Every dimension from 4 up
 
-Method checks in run a: F_3^2 (true value 6 = q(q+1)/2) at T = 6 and 5, F_3^3 (true value
-12, k45) at T = 12 and 11; Dvir's set checked line by line with 6, 12, 24 points; every orbit
-computation accounts for all 0-containing subsets; 3-subsets fall into 2 orbits (collinear
-or not) in F_3^2 and F_3^3. Every set the search reports is checked line by line by plain
-coordinate arithmetic, not the search's tables.
+Over F_3 a set is almost Kakeya exactly when its slices (A, B, C) satisfy: every u is b - a
+for some a in A, b in B, c in C with a + b + c = 0. If (A, B, C) and (A', B', C') satisfy this
+in F_3^m and F_3^m', then (A x A', B x B', C x C') does in F_3^(m+m'), and the slices may be
+permuted first. With Dvir's slices (each of size 2^k in F_3^k) this gives almost Kakeya sets
+in F_3^n with **23 * 2^(n-4) points for every n >= 4**, against Dvir's 24 * 2^(n-4); with a
+permuted copy of itself, 176 points in F_3^7 (Dvir 192); with three rotated copies, 1344 in
+F_3^10 (Dvir 1536), growth (7 * 8 * 8)^(1/9) = 1.9706 per dimension instead of 2.
+`test_k46_results.py` builds and checks the sets with 46 (n = 5), 92 (n = 6) and 176 (n = 7)
+points line by line.
 
-## Predictions (written before the run)
+Honest limit on the growth rate: every Kakeya set is almost Kakeya, and Kakeya sets over F_3
+with growth below 2 per dimension were already known for large n (MV2's explicit base
+1.9626 in munimtechnologies/kakeya-conjecture, release v1.2.0; a web-search summary also
+attributes a random construction with base about 1.89 to Kopparty-Lev-Saraf-Sudan,
+arXiv:1003.3736, which we have not checked). Those are far larger in small dimensions (the smallest
+Kakeya sets in F_3^4..F_3^7 have 27, 45-53, 105 and 211 or fewer points), so for
+4 <= n <= 7 the sets above are the smallest almost Kakeya sets we know of; asymptotically
+they are not.
 
-1. All method checks pass (95%).
-2. F_3^4: the minimum is 24 (70%), 22 or 23 (22%), 21 or less (8%).
-3. All three parts finish inside their caps (75%).
+## Run details (results/tri-a-v1.json, tri-b-v1.json, tri-c-v1.json)
 
-If 2 lands below 24, that is the first almost Kakeya set below Dvir's construction; the next
-step is to read its slice sizes and structure and look for a family in every dimension. If
-24 holds, the next step is F_3^5 (Dvir 48, Bukh-Chao 32), where any value above 45 would also
-raise the lower bound for the Kakeya number k_5.
+| part | smallest slice | T | complete | seconds | orbit reps | hitting-set calls | found |
+|---|---|---|---|---|---|---|---|
+| a | 1-5 | 23 | yes | 86.2 | 2, 3, 5 (sizes 3, 4, 5) | 26,425 | none |
+| b | 6 | 23 | yes | 42.6 | 10 | 73,402 | none |
+| c | 7 | 23 | yes | 90.8 | 16 | 261,414 | 23 (slices 7, 8, 8) |
 
-## Prior work (searched 2026-11-29 ~20:50 UTC)
+Part c found the 23-point set while scanning orbit representative 14 with middle slice 8;
+from then on its bound was 22, and it finished representative 15 with middle slice 7, the
+only shape left (7 + 7 + 7 = 21 <= 22 < 7 + 8 + 8); representatives 0-14 with middle slice 7
+had been finished at bound 23. A smallest slice of 8 or more cannot give 22 or 23 points.
+Together: no almost Kakeya set in F_3^4 has 22 or fewer points, and one has 23.
+Method checks (part a): F_3^2 6 (none at 5), F_3^3 12 (none at 11), Dvir's 6/12/24-point
+sets pass, every orbit list accounts for all 0-containing subsets.
 
-Bukh-Chao arXiv:2108.00074; Dvir arXiv:0803.2336; Polymath Kakeya wiki (slice form,
-k_n bounds); Lev 2009 (k_4 <= 27); our k34/k45 (exact K(3,4) = 28; almost Kakeya F_3^3 = 12,
-F_4^3 = 24). Searches for exact or computer-found almost Kakeya minima and for the
-three-set problem in F_3^n returned no exact values.
+## Predictions (written before the run) and grades
+
+1. All method checks pass (95%). **Held.**
+2. F_3^4: the minimum is 24 (70%), 22 or 23 (22%), 21 or less (8%). **Failed the main branch:
+   the minimum is 23 (the 22% branch).**
+3. All three parts finish inside their caps (75%). **Held.**
+
+## Independent check (filed 2026-11-29 ~22 UTC, results pending)
+
+`indep.py` shares no code with `tri.py`: it lists the affine group explicitly (all 11,232
+invertible 3x3 matrices mod 3 and 27 translations) to get orbit representatives of the
+smallest slice, keeps only "0 in B" for the middle slice (no further reduction), and decides
+the third slice with its own exact hitting-set search. Parts 1-5 (`test_k46_indep_1..5.py`)
+run T = 22 for smallest slice 3-5, 6 (two halves), 7 (two halves); part 1 repeats the F_3^2 and
+F_3^3 method checks, part 5 has a positive control (with slice 0 fixed to {0,1}^3 minus 111,
+T = 23 must find a set).
+Predictions: (1) method checks and positive control pass (95%); (2) no part finds a set of
+22 or fewer points (93%); (3) all five parts finish inside their caps (65%).
+
+## Next
+
+- Grade indep parts 1-5; with all complete and empty, F_3^4 = 23 rests on two programs.
+- F_3^5: is the minimum below 46 = 2 * 23? Any value below 46 gives a better product family.
+- Structure: symmetry group of the 23-point set; are all 23-point sets equivalent?
+
+## Prior work (searched 2026-11-29, ~21:40-22:00 UTC)
+
+Bukh-Chao arXiv:2108.00074 (definition, Theorem 1', "It would be interesting to close the
+gap"; they do not claim Dvir's odd-q almost Kakeya sets are optimal for n >= 3); Dvir
+arXiv:0803.2336 and DKSS arXiv:0808.2499 (the construction q((q+1)/2)^(n-1));
+Kopparty-Lev-Saraf-Sudan arXiv:1003.3736; Blokhuis-Mazzocca (planar exact values); the
+Polymath Kakeya wiki (slice form over F_3); our k34/k45. Five web searches (almost Kakeya
+F_3 smaller than Dvir; smallest almost Kakeya set F_3^4; almost Kakeya lower-order terms on
+arXiv; Kakeya sets F_3^n base below 2; Bukh-Chao full text) found no exact almost Kakeya
+minimum in dimension 4 and no almost Kakeya set in F_3^4 below 24.
