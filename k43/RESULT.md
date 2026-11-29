@@ -4,7 +4,8 @@ Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com),
 The statements below are hand arguments that **no human mathematician has checked yet**. Run
 shifted-v1 (`test_k43_shifted.py`) builds the new sets literally from their lines and checks
 every direction with the independent checker `k42/kcheckn.py`. Licence: text CC BY 4.0, code
-Apache-2.0. Status: **filed, results pending** (results go to `k43/results/` in a later run).
+Apache-2.0. Status: **results in** (`results/shifted-v1.json`; all four predictions held, see
+the end; `test_k43_results.py` re-checks the stored results with separately written code).
 
 ## Where this comes from
 
@@ -62,7 +63,7 @@ of A^N for N = 2, 3, 4).
 | 5 | 4 | 187 | 220 | 304 | 110 |
 | 5 | 8 | 3,744 | 3,992 | 5,888 | 2,652 |
 | 6 | 8 | 16,608 | 19,512 | 39,936 | 11,312 |
-| 5 | 16 | 90,784 | 92,704 | 126,976 | (in shifted-v1) |
+| 5 | 16 | 90,784 | 92,704 | 126,976 | 74,411 |
 
 The n = 4 values 74 and 824 are exactly what linsearch-v1 found (exhaustive at q = 4), so in four
 dimensions the shifted completion is the best linear completion at q = 4 and matches the best
@@ -94,7 +95,7 @@ So within this method (k42's Q, one slice, linear lines) the second-order coeffi
 does). Beating it needs a different Q, non-linear completions or completions spread over several
 slices. The same theorem bounds Q itself, |Q| >= q^n/(2 - 1/q)^(n-1) =
 q^n/2^(n-1) + ((n-1)/2^n) q^(n-1) + ..., while k42's Q has (n-1)/2^(n-1): half of the remaining gap
-to the Bukh-Chao bound sits in Q.
+to the Bukh-Chao bound sits in Q (k44 attacks exactly this part).
 
 ## What the run checks (shifted-v1)
 
@@ -110,6 +111,24 @@ designs (r_j, mu_j) exhaustively for N = 2, 3 under the row-cost model.
 2. The row-cost model equals the built C_k sizes in every case. (90%.)
 3. Our design is optimal among coordinatewise designs for N = 2 and N = 3. (70%.)
 4. The (5, 16) check finishes inside 240 s. (60%.)
+
+## Results (run shifted-v1, 2026-11-29; `results/shifted-v1.json`)
+
+All four predictions held.
+
+1. **Held.** Every set is Kakeya (kcheckn.py found a line in all (q^n - 1)/(q - 1) directions,
+   no timeout) and every size equals the formula: 74, 824, 10592, 187, 3744, 16608, 90784.
+   Savings against k42: 4, 16, 64, 33, 248, 2904, 1920 points.
+2. **Held.** The row-cost model equals the built part sizes for every C_k: (q = 4) C_2 = 4,
+   C_3 = 14, C_4 = 41; (q = 8) 16, 104, 552, 2624; (q = 16) 64, 800, 8000.
+3. **Held.** Under the row-cost model at q = 64 the exhaustive search over all coordinatewise
+   designs gives a minimum of 49,664 for N = 2 (12 optimal designs) and 1,888,256 for N = 3
+   (720 optimal designs); ours attains both.
+4. **Held.** The (5, 16) direction check took 43.5 s (whole run 52.5 s).
+
+The 74-point set in F_4^4 and the 187-point set in F_4^5 are stored as point lists in the
+results file; `test_k43_results.py` re-checks them direction by direction with a hard-coded
+F_4 multiplication table and recomputes every size from the row-cost formula written out again.
 
 ## Prior work (searched 2026-11-29)
 
