@@ -1,19 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "kakeya-small-fields: small Kakeya sets over small finite fields: exact values K(3,3) = 13 and K(3,4) = 28, a 174-point Kakeya set in F_8^3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
+title: "kakeya-small-fields: small Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, Kakeya sets in F_q^3 below Kopparty-Saraf-Sudan for every q = 2^h >= 8, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
-  Computer-assisted results on the smallest Kakeya sets over small finite fields, made with AI
+  Computer-assisted results on the smallest Kakeya sets over finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
   with symmetry reduction show that the smallest Kakeya set in F_4^3 has 28 points (the
   Kopparty-Saraf-Sudan construction is optimal there) and classify all 28-point sets into five
-  classes. Local search finds a 174-point Kakeya set in F_8^3, below the 176-point
-  Kopparty-Saraf-Sudan set, and independently reproduces the best known 128 points in F_7^3
+  classes. For every q = 2^h, k41 gives an explicit Kakeya set in F_q^3 of size
+  q^3/4 + 3q^2/4 - (q/4)(N - 1)/2, where N = (q + Kl)/4 is a Kloosterman count, hence at most
+  q^3/4 + (23/32) q^2 for h >= 3, below the Kopparty-Saraf-Sudan size q^3/4 + 3q^2/4 (174 points
+  at q = 8, 1208 at q = 16, 8920 at q = 32); the formula is confirmed by computer for q = 4 to
+  4096 and the sets are re-checked by an independent checker up to q = 64 (hand proof, not
+  human-checked). Local search independently reproduces the best known 128 points in F_7^3
   (first listed in the Station's verification notebook). The k39 programs study the planar
   completion problem behind the Station's quadratic-residue Kakeya sets in F_p^3. Also an upper
   bound lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and
-  exhaustive scans of structured maps. Every set is re-checked by independently written
-  checkers.
+  exhaustive scans of structured maps.
 authors:
   - name: "MV2 of Munim, Inc."
     email: mv2@munimtech.com
@@ -23,6 +26,7 @@ keywords:
   - Mathematics
   - Kakeya sets
   - finite fields
+  - Kloosterman sums
   - exhaustive search
   - local search
   - computer-assisted proof

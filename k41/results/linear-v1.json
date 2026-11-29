@@ -1,0 +1,284 @@
+{
+ "label": "linear-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "exhaustive_linear": {
+  "8": {
+   "q": 8,
+   "maps": 512,
+   "min_W": 14,
+   "count_min": 28,
+   "witness_basis_images": [
+    5,
+    6,
+    0
+   ],
+   "witness_c": [
+    0,
+    5,
+    6,
+    3,
+    0,
+    5,
+    6,
+    3
+   ],
+   "witness_recount": 14,
+   "family_W": 14,
+   "kss_W": 16,
+   "histogram": {
+    "14": 28,
+    "16": 56,
+    "18": 84,
+    "20": 140,
+    "22": 84,
+    "24": 84,
+    "25": 4,
+    "28": 28,
+    "32": 4
+   },
+   "total_min": 174,
+   "kss": 176
+  },
+  "16": {
+   "q": 16,
+   "maps": 65536,
+   "min_W": 56,
+   "count_min": 480,
+   "witness_basis_images": [
+    15,
+    2,
+    1,
+    0
+   ],
+   "witness_c": [
+    0,
+    15,
+    2,
+    13,
+    1,
+    14,
+    3,
+    12,
+    0,
+    15,
+    2,
+    13,
+    1,
+    14,
+    3,
+    12
+   ],
+   "witness_recount": 56,
+   "family_W": 56,
+   "kss_W": 64,
+   "histogram": {
+    "56": 480,
+    "60": 1200,
+    "64": 2040,
+    "68": 6240,
+    "72": 8160,
+    "74": 480,
+    "76": 10800,
+    "80": 9880,
+    "82": 600,
+    "84": 8520,
+    "88": 6960,
+    "90": 480,
+    "92": 4400,
+    "96": 3000,
+    "98": 240,
+    "100": 720,
+    "104": 1040,
+    "112": 240,
+    "113": 8,
+    "116": 40,
+    "128": 8
+   },
+   "total_min": 1208,
+   "kss": 1216
+  }
+ },
+ "local_linear": {
+  "32": {
+   "q": 32,
+   "seconds": 60.0,
+   "restarts": 14957,
+   "best_W": 216,
+   "best_basis_images": [
+    1,
+    6,
+    20,
+    3,
+    29
+   ],
+   "best_recount": 216,
+   "family_W": 216,
+   "kss_W": 256,
+   "total_best": 8920,
+   "kss": 8960
+  },
+  "64": {
+   "q": 64,
+   "seconds": 60.0,
+   "restarts": 3559,
+   "best_W": 880,
+   "best_basis_images": [
+    33,
+    7,
+    22,
+    15,
+    20,
+    32
+   ],
+   "best_recount": 880,
+   "family_W": 880,
+   "kss_W": 1024,
+   "total_best": 68464,
+   "kss": 68608
+  },
+  "128": {
+   "q": 128,
+   "seconds": 60.0,
+   "restarts": 1463,
+   "best_W": 3520,
+   "best_basis_images": [
+    27,
+    6,
+    20,
+    72,
+    22,
+    56,
+    32
+   ],
+   "best_recount": 3520,
+   "family_W": 3520,
+   "kss_W": 4096,
+   "total_best": 536000,
+   "kss": 536576
+  }
+ },
+ "general": {
+  "16": {
+   "q": 16,
+   "seconds": 60.0,
+   "restarts": 11711,
+   "best_W": 56,
+   "best_c": [
+    0,
+    15,
+    2,
+    13,
+    1,
+    14,
+    3,
+    12,
+    0,
+    15,
+    2,
+    13,
+    1,
+    14,
+    3,
+    12
+   ],
+   "best_recount": 56,
+   "family_W": 56,
+   "kss_W": 64,
+   "total_best": 1208,
+   "kss": 1216
+  },
+  "32": {
+   "q": 32,
+   "seconds": 90.0,
+   "restarts": 5072,
+   "best_W": 216,
+   "best_c": [
+    0,
+    1,
+    6,
+    7,
+    20,
+    21,
+    18,
+    19,
+    3,
+    2,
+    5,
+    4,
+    23,
+    22,
+    17,
+    16,
+    29,
+    28,
+    27,
+    26,
+    9,
+    8,
+    15,
+    14,
+    30,
+    31,
+    24,
+    25,
+    10,
+    11,
+    12,
+    13
+   ],
+   "best_recount": 216,
+   "family_W": 216,
+   "kss_W": 256,
+   "total_best": 8920,
+   "kss": 8960
+  }
+ },
+ "counting_lb": {
+  "8": {
+   "W_lb": 12,
+   "total_lb_in_family": 172
+  },
+  "16": {
+   "W_lb": 46,
+   "total_lb_in_family": 1198
+  },
+  "32": {
+   "W_lb": 176,
+   "total_lb_in_family": 8880
+  },
+  "64": {
+   "W_lb": 696,
+   "total_lb_in_family": 68280
+  }
+ },
+ "checks": {
+  "16": {
+   "source": "linear-exhaustive",
+   "W": 56,
+   "size": 1208,
+   "size_formula": 1208,
+   "check": {
+    "kakeya": true,
+    "size": 1208,
+    "directions": 273,
+    "missing_directions": 0,
+    "first_missing": []
+   }
+  },
+  "32": {
+   "source": "linear-local",
+   "W": 216,
+   "size": 8920,
+   "size_formula": 8920,
+   "check": {
+    "kakeya": true,
+    "size": 8920,
+    "directions": 1057,
+    "missing_directions": 0,
+    "first_missing": []
+   }
+  }
+ },
+ "errors": {},
+ "seconds_total": 332.6
+}

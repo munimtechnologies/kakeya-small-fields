@@ -3,7 +3,9 @@
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com), 2026-11-29.
 The theorem and proof below are hand arguments that **no human mathematician has checked
 yet**; the runs family-v1 (`test_k41_family.py`) and linear-v1 (`test_k41_linear.py`) check
-them by computer. Licence: text CC BY 4.0, code Apache-2.0. Status: **filed, results pending**.
+them by computer, and `test_k41_results.py` re-checks the stored results with separate code.
+Licence: text CC BY 4.0, code Apache-2.0. Status: **results in** (`results/family-v1.json`,
+`results/linear-v1.json`); the formula held for every q tested, 4 to 4096.
 
 ## Statement
 
@@ -69,31 +71,53 @@ At q = 8 this is the 174-point set (k38, k40); at q = 4 it gives 28 = K(3, 4), t
    q/4 (h even) or q/4 + 1/2 (h odd). N is odd and q/4 is even for h >= 3, so some delta has
    N >= q/4 + 1, i.e. x2 >= q/8 and the saving (q/4) x2 >= q^2/32.
 
-## What the runs check
+## Results (run family-v1, Dell, 2026-11-29; results/family-v1.json)
 
-* family-v1: for q = 4 ... 4096, N(delta) for every delta, the identity 4N = q + Kl (q <= 2048),
-  the averaging identity, the best delta, the direct row count of step 3 against the formula
-  (every delta for q <= 64), and the full point sets for q = 4 ... 64 with the independent
-  checker `kcheck41.py`.
-* linear-v1: is the family the best F_2-linear completion? Exhaustive over all F_2-linear maps at
-  q = 8 and 16 (512 and 65,536 maps), local search at q = 32, 64, 128, local search over
-  arbitrary maps c at q = 16 and 32, and the counting lower bound for this kind of completion
-  (about q^2/6, i.e. this one-plane method can never go below about q^3/4 + (2/3) q^2).
+| q | best N | Kakeya set size | KSS | saving | q^2 coefficient |
+|---|--------|-----------------|-----|--------|-----------------|
+| 4 | 1 | 28 | 28 | 0 | 0.75 |
+| 8 | 3 | 174 | 176 | 2 | 0.71875 |
+| 16 | 5 | 1,208 | 1,216 | 8 | 0.71875 |
+| 32 | 11 | 8,920 | 8,960 | 40 | 0.710938 |
+| 64 | 19 | 68,464 | 68,608 | 144 | 0.714844 |
+| 128 | 37 | 536,000 | 536,576 | 576 | 0.714844 |
+| 256 | 71 | 4,241,216 | 4,243,456 | 2,240 | 0.71582 |
+| 512 | 139 | 33,742,208 | 33,751,040 | 8,832 | 0.716309 |
+| 1024 | 271 | 269,187,328 | 269,221,888 | 34,560 | 0.717041 |
+| 2048 | 533 | 2,150,493,184 | 2,150,629,376 | 136,192 | 0.717529 |
+| 4096 | 1055 | 17,191,912,448 | 17,192,452,096 | 539,648 | 0.717834 |
 
-## Predictions (written before the runs)
+* The direct row count of step 3 equals the formula for the best delta at every q (4 ... 4096)
+  and for every delta at q <= 64 (0 mismatches).
+* The Kloosterman identity 4N = q + Kl(delta) holds for every delta, q <= 2048 (0 failures);
+  the averaging identity holds at every q.
+* The full point sets for q = 4 ... 64 are Kakeya by the independent checker kcheck41.py
+  (68,464 points and 4,161 directions at q = 64).
+* The q^2 coefficient equals 23/32 - (Kl - 4)/(32 q) for the best delta; with Kl near
+  2 sqrt(q) (Weil bound) it approaches 23/32 = 0.71875 from below.
 
-1. family-v1 confirms the formula for every delta at q <= 64 and the sizes 174, 1208, 8920 at
-   q = 8, 16, 32 (best N = 3, 5, 11).
-2. The best linear completion at q = 16 is below the family (W <= 52 < 56): a heuristic count
-   allows about q/4 kernels of size 4 for linear maps, the family gets about q/8.
-3. Local search over arbitrary c at q = 16 does not beat the best linear c.
+## Is the family the best completion of this kind? (run linear-v1; results/linear-v1.json)
+
+* Exhaustive over all F_2-linear completions: q = 8 (512 maps) minimum W = 14, q = 16 (65,536
+  maps) minimum W = 56 (480 maps reach it). Both equal the family.
+* Local search over linear completions at q = 32, 64, 128 (60 s each) and over arbitrary
+  completions at q = 16 and 32: best W = 216, 880, 3520, 56, 216, all equal to the family.
+* Counting lower bound for one-plane completions: W >= 12, 46, 176, 696 at q = 8, 16, 32, 64.
+
+## Predictions (written before the runs) and how they did
+
+1. family-v1 confirms the formula and the sizes 174, 1208, 8920 (best N = 3, 5, 11): **right**.
+2. The best linear completion at q = 16 is below the family (W <= 52 < 56): **wrong**. The
+   exhaustive search shows the family is the best linear completion at q = 16 (and q = 8).
+3. Local search over arbitrary c at q = 16 does not beat the best linear c: **right**.
 
 ## Prior work (searched 2026-11-29)
 
 * Saraf-Sudan, arXiv:0808.2499 (the even-q construction with Kopparty, size q^3/4 + 3q^2/4 by
   Bukh-Chao's count); Bukh-Chao, arXiv:2108.00074 (lower bound q^3/(2 - 1/q)^2, i.e. leading
   term q^3/4 is sharp; second-order term open); Kyureghyan-Muller-Wang, arXiv:1302.5591
-  (even-q constructions from Gold functions; larger at n = 3, e.g. q^3/4 + q^(5/2)/2 + ...);
-  Lund-Saraf-Wolf, arXiv:1609.01048; Blokhuis-Mazzocca (planar case, q(q+1)/2 for even q).
+  (even-q constructions from Gold functions; larger at n = 3); Lund-Saraf-Wolf,
+  arXiv:1609.01048; Blokhuis-Mazzocca (planar case, q(q+1)/2 for even q).
 * We found no Kakeya set in F_q^3, q even, below q^3/4 + 3q^2/4 except our own k38/k40 sets,
   and no use of Kloosterman sums or of moving the full columns apart.
+* Higher dimensions: see k42 (the same column-splitting idea, all n >= 4).
