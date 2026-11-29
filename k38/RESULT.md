@@ -19,6 +19,9 @@ evaluated by us at n = 3, q = 8); Dvir's original bound C(q + 2, 3) gives 120.
 
 The set is inclusion-minimal: no point can be removed (verify3.py checks every point).
 
+**Also (run gsearch-a, 2026-11-29): a Kakeya set of 128 points in F_7^3**, below the 129 points
+of the Station family for p = 3 mod 4 (arXiv:2608.23691). See ../k37/RESULT.md.
+
 ## The set
 
 `results/ils-v1.json`, key `runs.q8_random.best_points`: 174 triples (x, y, z). Field F_8 =
@@ -38,10 +41,6 @@ below it (a control).
 
 ## Run ils-v2: a longer search at q = 3, 4, 5, 7, 8, 16 (results/ils-v2.json)
 
-`ils2.py` (iterated local search and simulated annealing, any of these fields), about 6 minutes
-in all; every best set re-checked and pruned by verify3.py (`test_k38_ils2.py`; re-checked again
-from the committed file by `test_k38_ils2_results.py`).
-
 | q | runs | best | reference |
 |---|------|------|-----------|
 | 3 | ILS, annealing | 13 | 13 = K(3, 3), exact (control) |
@@ -51,45 +50,64 @@ from the committed file by `test_k38_ils2_results.py`).
 | 8 | 3 ILS + 2 annealing, random starts | 174 (three of five runs), 176 (two) | 174 (ils-v1), 176 (KSS) |
 | 16 | ILS and annealing from random starts; ILS from KSS | 1730, 1775; 1216 | 1216 (KSS) |
 
-So: at q = 8, three independent searches reached 174 again and none went below it. At q = 16
-unrestricted local search is far from the KSS set and says nothing yet about whether KSS can be
-beaten there. At q = 5 and q = 7 it does not beat the best known constructions (AlphaEvolve's
-53 and the Station's 129 for primes p = 3 mod 4).
+## Run struct-v1: symmetry of the 174-point sets (results/struct-v1.json)
 
-## How it was checked
+`kstruct.py` computes AGammaL(3, q) stabilisers and equivalences (colour refinement, then every
+affine semilinear map fixed by four base points). Controls passed: the five classes of 28-point
+Kakeya sets of F_4^3 (k34c) get stabiliser orders 2, 4, 4, 576, 6 as published; the KSS set of
+F_8^3 gets 8064 = 64 shears x 6 (GL_2(F_2)) x 7 scalings x 3 (Frobenius), as predicted; a moved
+copy of a 174-point set is recognised.
 
-1. `kcheck38.py` (table-free field arithmetic, every direction against every base point):
-   Kakeya, and a greedy prune removes nothing (run ils-v1).
-2. `verify3.py` (written later, no shared code: field built from coefficient lists with every
-   axiom checked exhaustively, directions found by normalising all non-zero vectors, every line
-   of every direction collected): Kakeya, 174 distinct points, 0 removable points, and three
-   random affine images are again Kakeya (`test_k38_174.py`).
-3. By hand: the lines (7, 6, t), (1 + t, 3, t), (7 + x t, 0, t), (t, 1, 3) and (4, t, 7),
-   t in F_8, of directions (0, 0, 1), (1, 0, 1), (x, 0, 1), (1, 0, 0) and (0, 1, 0), are in the set
-   (also asserted in the test).
+* The four 174-point sets found from random starts (ils-v1 q8_random; ils-v2 q8_ils_a,
+  q8_ils_b, q8_anneal_a) each have **trivial stabiliser** and are **pairwise inequivalent**,
+  although they share the same invariants (largest plane 46 points, 80 full lines, 71
+  directions with one line). So 174 is reached by at least four different sets.
+* The two 176-point local optima of ils-v2 contain a full plane and 136 full lines like KSS, but
+  kstruct finds no map onto the KSS set (one of them even has the same plane-size histogram).
+  This needs a second check before anything is said about it.
 
-## Next (filed 2026-11-29)
+## Runs gsearch-a and gsearch-b: symmetric search (results/gsearch-a.json, gsearch-b.json)
 
-* `kstruct.py` / `test_k38_struct.py` (run struct-v1): the AGammaL(3, 8) stabiliser of each
-  174-point set and whether the four 174-point sets found so far are equivalent; controls: the
-  five classes of k34c must get their stabiliser orders 2, 4, 4, 6, 576.
-* `gsearch.py` / `test_k38_gsearch_a.py`, `test_k38_gsearch_b.py` (runs gsearch-a, gsearch-b):
-  local search restricted to sets invariant under a group of affine maps, at q = 3, 4, 5, 7, 8,
-  11, 13 and 16.
+`gsearch.py`: local search over Kakeya sets invariant under a group G of affine maps (the union
+of the G-orbits of one line per direction orbit), over a menu of groups, plus unrestricted
+runs. Every best set re-checked by verify3.py, and again from the committed files by
+`test_k38_gsearch_results.py` (a checker written from scratch, no shared code).
+
+| q | best | group of the best | reference before |
+|---|------|-------------------|------------------|
+| 3 | 13 | (control) | 13 = K(3, 3), exact |
+| 4 | 28 | (control) | 28 = K(3, 4), exact |
+| 5 | 53 | | 53, AlphaEvolve |
+| **7** | **128** | none (and also x -> -x) | **129, the Station** |
+| 8 | 174 | Frobenius (order 3) | 174 (ours) |
+| 11 | 449 | diag(l, l^2, l^2) | 439, the Station |
+| 13 | 722 | diag(l, l^2, l^2) | 697, AlphaEvolve |
+| 16 | 1216 | KSS scalings | 1216, KSS |
+
+* q = 7: an unrestricted run found 128 points after 1.9 s, and a run restricted to sets
+  symmetric under x -> -x found 128 too. This is below the best known (k37/).
+* q = 8: a 174-point set with a Frobenius symmetry exists (the earlier four had none).
+* q = 11, 13: symmetric search stays above the published families. q = 16: no symmetric set
+  below the KSS set.
+
+## How the 174-point set was checked
+
+1. `kcheck38.py` (table-free field arithmetic, every direction against every base point).
+2. `verify3.py` (no shared code: field from coefficient lists, axioms checked exhaustively).
+3. By hand: the lines (7, 6, t), (1 + t, 3, t), (7 + x t, 0, t), (t, 1, 3) and (4, t, 7).
+4. `test_k38_gsearch_results.py`, written from scratch.
 
 ## Limits
 
-* Two computer checkers and a partial hand check; no human mathematician has checked the full
-  set. Anyone can re-check it in seconds with any Kakeya checker.
-* 174 is only an upper bound.
-* We do not yet have a structural description or a general construction behind the set.
+* Computer checkers and a partial hand check; no human mathematician has checked the full sets.
+  Anyone can re-check them in seconds with any Kakeya checker.
+* 174 and 128 are only upper bounds.
+* We do not yet have a structural description or a general construction behind the sets.
 
-## Prior work (searched 2026-11-28 and again 2026-11-29)
+## Prior work (searched 2026-11-28 and 2026-11-29)
 
-KSS 176 (Saraf-Sudan 0808.2499); Kyureghyan-Muller-Wang (arXiv:1302.5591), whose Gold-function
-and x^4 + x^3 constructions give 220 and more points at n = 3, q = 8 by our count; Lund-Saraf-Wolf
-(arXiv:1609.01048), exact three-dimensional values open; AlphaEvolve (Georgiev, Gomez-Serrano,
-Tao, Wagner, arXiv:2511.02864), three-dimensional constructions for primes p = 1 mod 4; the
-Station (arXiv:2608.23691, 2026), a new three-dimensional family for primes p = 3 mod 4 and
-finite benchmarks over prime fields only; Dover-Mellinger and Blokhuis-De Boeck-Mazzocca-Storme,
-planar only. We found no Kakeya set in F_8^3 with fewer than 176 points in any of them.
+KSS 176 (Saraf-Sudan 0808.2499); Kyureghyan-Muller-Wang (arXiv:1302.5591), 220 and more points
+at n = 3, q = 8 by our count; Lund-Saraf-Wolf (arXiv:1609.01048), exact three-dimensional values
+open; AlphaEvolve (arXiv:2511.02864), three-dimensional constructions for primes p = 1 mod 4;
+the Station (arXiv:2608.23691), a family for p = 3 mod 4 (129 points at p = 7); Dover-Mellinger
+and Blokhuis-De Boeck-Mazzocca-Storme, planar only.

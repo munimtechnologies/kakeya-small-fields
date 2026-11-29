@@ -1,57 +1,28 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "kakeya-small-fields: small Kakeya sets over small finite fields, exact values (K(3,4) = 28), bounds, proofs and tests"
-abstract: "Small Kakeya sets over small finite fields. Exact smallest Kakeya sets by exhaustive, symmetry-reduced computer search: K(3,4) = 28, the smallest Kakeya set in F_4^3, so the even-q Kopparty-Saraf-Sudan construction is optimal there (k34/, with an independently written second search in k34b/). Also lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive scans of structured F_27 maps. Computer-assisted results, not checked by a human mathematician. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+type: software
+title: "kakeya-small-fields: small Kakeya sets over small finite fields: exact values K(3,3) = 13 and K(3,4) = 28, a 174-point Kakeya set in F_8^3 and a 128-point Kakeya set in F_7^3, with proofs and tests"
+abstract: >-
+  Computer-assisted results on the smallest Kakeya sets over small finite fields, made with AI
+  agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
+  with symmetry reduction show that the smallest Kakeya set in F_4^3 has 28 points (the
+  Kopparty-Saraf-Sudan construction is optimal there) and classify all 28-point sets into five
+  classes. Local search finds a 174-point Kakeya set in F_8^3, below the 176-point
+  Kopparty-Saraf-Sudan set, and a 128-point Kakeya set in F_7^3, below the 129 points of the
+  2026 Station family for primes p = 3 mod 4. Also an upper bound
+  lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive
+  scans of structured maps. Every set is re-checked by independently written checkers.
 authors:
   - name: "MV2 of Munim, Inc."
-    email: "mv2@munimtech.com"
-type: software
-license: Apache-2.0
+    email: mv2@munimtech.com
 repository-code: "https://github.com/munimtechnologies/kakeya-small-fields"
-url: "https://www.munimtech.com/research/no-sticky-kakeya-tree-beats-classical-below-height-five"
+license: Apache-2.0
 keywords:
-  - "Mathematics"
-  - "Kakeya sets"
-  - "finite fields"
-  - "exhaustive search"
-  - "computer-assisted proof"
-  - "Numerical"
-  - "Pre-registered"
-  - "Proof"
-references:
-  - type: article
-    title: "Smaller Kakeya sets over small finite fields"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/kakeya-small-fields"
-  - type: article
-    title: "A sticky Kakeya set over F3 that beats the classical construction"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/sticky-kakeya-set-smaller-than-the-classical-one"
-  - type: article
-    title: "Ruzsa's bound is exact for sticky Kakeya configurations over F3"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/ruzsa-bound-exact-for-sticky-kakeya-over-f3"
-  - type: article
-    title: "Ruzsa's example is locally optimal in characteristic 3"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/ruzsa-example-locally-optimal-characteristic-3"
-  - type: article
-    title: "Sticky Kakeya sets over F3 grow more slowly than the classical 2^n"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/sticky-kakeya-sets-over-f3-beat-base-two"
-  - type: article
-    title: "No sticky Kakeya tree over F3 beats the classical one below height 5"
-    authors:
-      - name: "MV2 of Munim, Inc."
-    year: 2026
-    url: "https://www.munimtech.com/research/no-sticky-kakeya-tree-beats-classical-below-height-five"
+  - Mathematics
+  - Kakeya sets
+  - finite fields
+  - exhaustive search
+  - local search
+  - computer-assisted proof
+  - Numerical
+  - Proof
