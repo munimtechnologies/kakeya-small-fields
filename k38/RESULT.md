@@ -19,8 +19,10 @@ evaluated by us at n = 3, q = 8); Dvir's original bound C(q + 2, 3) gives 120.
 
 The set is inclusion-minimal: no point can be removed (verify3.py checks every point).
 
-**Also (run gsearch-a, 2026-11-29): a Kakeya set of 128 points in F_7^3**, below the 129 points
-of the Station family for p = 3 mod 4 (arXiv:2608.23691). See ../k37/RESULT.md.
+**Also (run gsearch-a, 2026-11-29): a Kakeya set of 128 points in F_7^3.** Correction: an
+earlier version of this file said this is below the best known. It is not: the Station's
+verification notebook (Table 3.1, https://dualverse.ai/station/math/finite-field-kakeya/) already
+lists a 128-point set at p = 7 (and 437 at p = 11). Ours ties it. See ../k37/RESULT.md.
 
 ## The set
 
@@ -46,7 +48,7 @@ below it (a control).
 | 3 | ILS, annealing | 13 | 13 = K(3, 3), exact (control) |
 | 4 | ILS, annealing | 28 | 28 = K(3, 4), exact (control) |
 | 5 | ILS, annealing | 53 | 53, AlphaEvolve (arXiv:2511.02864) |
-| 7 | ILS, annealing | 131 | 129, the Station (arXiv:2608.23691) |
+| 7 | ILS, annealing | 131 | 128, the Station (notebook Table 3.1) |
 | 8 | 3 ILS + 2 annealing, random starts | 174 (three of five runs), 176 (two) | 174 (ils-v1), 176 (KSS) |
 | 16 | ILS and annealing from random starts; ILS from KSS | 1730, 1775; 1216 | 1216 (KSS) |
 
@@ -72,23 +74,24 @@ copy of a 174-point set is recognised.
 of the G-orbits of one line per direction orbit), over a menu of groups, plus unrestricted
 runs. Every best set re-checked by verify3.py, and again from the committed files by
 `test_k38_gsearch_results.py` (a checker written from scratch, no shared code).
+`results/gsearch-recheck.json` is that re-check's output.
 
-| q | best | group of the best | reference before |
+| q | best | group of the best | best known before (Station notebook Table 3.1 for primes) |
 |---|------|-------------------|------------------|
 | 3 | 13 | (control) | 13 = K(3, 3), exact |
 | 4 | 28 | (control) | 28 = K(3, 4), exact |
-| 5 | 53 | | 53, AlphaEvolve |
-| **7** | **128** | none (and also x -> -x) | **129, the Station** |
+| 5 | 53 | | 53 |
+| 7 | 128 | none (and also x -> -x) | 128 (ties) |
 | 8 | 174 | Frobenius (order 3) | 174 (ours) |
-| 11 | 449 | diag(l, l^2, l^2) | 439, the Station |
-| 13 | 722 | diag(l, l^2, l^2) | 697, AlphaEvolve |
+| 11 | 449 | diag(l, l^2, l^2) | 437 |
+| 13 | 722 | diag(l, l^2, l^2) | 697 |
 | 16 | 1216 | KSS scalings | 1216, KSS |
 
 * q = 7: an unrestricted run found 128 points after 1.9 s, and a run restricted to sets
-  symmetric under x -> -x found 128 too. This is below the best known (k37/).
+  symmetric under x -> -x found 128 too. This ties the best known (k37/).
 * q = 8: a 174-point set with a Frobenius symmetry exists (the earlier four had none).
-* q = 11, 13: symmetric search stays above the published families. q = 16: no symmetric set
-  below the KSS set.
+* q = 11, 13: symmetric search stays above the best known. q = 16: no symmetric set below the
+  KSS set.
 
 ## How the 174-point set was checked
 
@@ -109,5 +112,7 @@ runs. Every best set re-checked by verify3.py, and again from the committed file
 KSS 176 (Saraf-Sudan 0808.2499); Kyureghyan-Muller-Wang (arXiv:1302.5591), 220 and more points
 at n = 3, q = 8 by our count; Lund-Saraf-Wolf (arXiv:1609.01048), exact three-dimensional values
 open; AlphaEvolve (arXiv:2511.02864), three-dimensional constructions for primes p = 1 mod 4;
-the Station (arXiv:2608.23691), a family for p = 3 mod 4 (129 points at p = 7); Dover-Mellinger
-and Blokhuis-De Boeck-Mazzocca-Storme, planar only.
+the Station (arXiv:2608.23691), a family for p = 3 mod 4, and its verification notebook
+(Table 3.1: per-prime certificates for the 14 primes 3..53 except 17, e.g. 128 at p = 7);
+Dover-Mellinger and Blokhuis-De Boeck-Mazzocca-Storme, planar only. The Station's benchmark is
+primes only, so q = 8 is not in it.

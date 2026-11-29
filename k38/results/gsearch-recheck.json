@@ -1,0 +1,220 @@
+{
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "checker": "test_k38_gsearch_results.py (no shared code)",
+ "fields": {
+  "3": {
+   "q": 3,
+   "listed": 13,
+   "distinct": 13,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 13
+   },
+   "layers_z": [
+    4,
+    3,
+    6
+   ],
+   "removable": 0,
+   "claimed_size": 13,
+   "reference": 13,
+   "dvir": 10,
+   "group": "trivial"
+  },
+  "4": {
+   "q": 4,
+   "listed": 28,
+   "distinct": 28,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 19,
+    "2": 1,
+    "3": 1
+   },
+   "layers_z": [
+    6,
+    10,
+    6,
+    6
+   ],
+   "removable": 0,
+   "claimed_size": 28,
+   "reference": 28,
+   "dvir": 20,
+   "group": "trivial"
+  },
+  "5": {
+   "q": 5,
+   "listed": 53,
+   "distinct": 53,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 29,
+    "2": 2
+   },
+   "layers_z": [
+    12,
+    10,
+    9,
+    13,
+    9
+   ],
+   "removable": 0,
+   "claimed_size": 53,
+   "reference": 53,
+   "dvir": 35,
+   "group": "trivial"
+  },
+  "7": {
+   "q": 7,
+   "listed": 128,
+   "distinct": 128,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 57
+   },
+   "layers_z": [
+    23,
+    16,
+    17,
+    16,
+    20,
+    16,
+    20
+   ],
+   "removable": 0,
+   "claimed_size": 128,
+   "reference": 129,
+   "dvir": 84,
+   "group": "trivial"
+  },
+  "8": {
+   "q": 8,
+   "listed": 174,
+   "distinct": 174,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 71,
+    "4": 1,
+    "5": 1
+   },
+   "layers_z": [
+    30,
+    21,
+    19,
+    22,
+    19,
+    22,
+    19,
+    22
+   ],
+   "removable": 0,
+   "claimed_size": 174,
+   "reference": 174,
+   "dvir": 120,
+   "group": "frob"
+  },
+  "11": {
+   "q": 11,
+   "listed": 449,
+   "distinct": 449,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 133
+   },
+   "layers_z": [
+    51,
+    43,
+    38,
+    42,
+    41,
+    42,
+    38,
+    37,
+    37,
+    43,
+    37
+   ],
+   "removable": 0,
+   "claimed_size": 449,
+   "reference": 439,
+   "dvir": 286,
+   "group": "st_scale"
+  },
+  "13": {
+   "q": 13,
+   "listed": 722,
+   "distinct": 722,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 183
+   },
+   "layers_z": [
+    97,
+    47,
+    58,
+    45,
+    45,
+    59,
+    59,
+    58,
+    58,
+    46,
+    45,
+    59,
+    46
+   ],
+   "removable": 0,
+   "claimed_size": 722,
+   "reference": 697,
+   "dvir": 455,
+   "group": "st_scale"
+  },
+  "16": {
+   "q": 16,
+   "listed": 1216,
+   "distinct": 1216,
+   "missing_directions": 0,
+   "kakeya": true,
+   "lines_per_direction": {
+    "1": 256,
+    "16": 17
+   },
+   "layers_z": [
+    256,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "claimed_size": 1216,
+   "reference": 1216,
+   "dvir": 816,
+   "group": "kss_scale"
+  }
+ },
+ "hand_lines_f7": {
+  "(t, 5, 0)": true,
+  "(1, t, 0)": true,
+  "(4, 5, t)": true,
+  "(1 + t, 5, t)": true
+ }
+}

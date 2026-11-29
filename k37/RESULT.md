@@ -1,62 +1,76 @@
-# A 128-point Kakeya set in F_7^3, below the 129-point Station family
+# A 128-point Kakeya set in F_7^3 (ties the best known; correction of 2026-11-29)
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com), 2026-11-29.
 Computer-assisted; no human mathematician has checked it. Licence: text CC BY 4.0, code
 Apache-2.0.
 
+## Correction (2026-11-29, about 04:40 UTC)
+
+The first version of this file (commit 54bf857, release v1.21.0) said this set is **below** the
+best known Kakeya set in F_7^3. **That was wrong.** The Station's verification notebook
+(https://dualverse.ai/station/math/finite-field-kakeya/, section 3.2, Table 3.1 "verified Station
+constructions", released with arXiv:2608.23691) already lists a certified **128-point** Kakeya set
+in F_7^3, and also 437 points at p = 11, 2,030 at p = 19, 3,504 at p = 23 and 8,288 at p = 31,
+each 1 or 2 points below the Station's formula (2p^3 + 7p^2 + 3)/8. We had read the paper's text,
+which gives only the formula and aggregate counts, and missed the per-prime table in the
+notebook. Our set **ties** the best known value at p = 7. It was found independently, by a
+different method; we do not know whether it is equivalent to the Station's certificate.
+
 ## Result
 
 There is a Kakeya set in F_7^3 (a set of points containing a full line in each of the 57
-directions) with **128 points**. The smallest one published before, to our knowledge, has 129
-points: the Station's new family for primes p = 3 mod 4, of size (2p^3 + 7p^2 + 3)/8
-(Chung, Du and Wesley, arXiv:2608.23691, 2026), which improved AlphaEvolve's 130 at p = 7
-(Georgiev, Gomez-Serrano, Tao and Wagner, arXiv:2511.02864, as quoted by the Station). The
-classical construction gives (2p^3 + 10p^2 - 2p - 2)/8 = 145. So
+directions) with **128 points**, the same size as the Station's best certificate. So, with Dvir's
+lower bound C(9, 3) = 84,
 
-  84  <=  K(3, 7)  <=  128,
+  84  <=  K(3, 7)  <=  128   (the upper bound is the Station's; we reproduce it).
 
-where 84 = C(9, 3) is Dvir's lower bound. The set is inclusion-minimal (no point can be removed).
+The set is inclusion-minimal (no point can be removed).
 
 ## The set
 
-`../k38/results/gsearch-a.json`, key `fields.7.best.points` (128 triples (x, y, z), integers
-mod 7). Points per height z = 0..6: 23, 16, 17, 16, 20, 16, 20. Four of its lines, checked by
-hand: (t, 5, 0), (1, t, 0), (4, 5, t) and (1 + t, 5, t), t in F_7.
+`../k38/results/gsearch-a.json`, key `fields.7.best.points`, and `results/f7-128.json` (128
+triples (x, y, z), integers mod 7). Points per height z = 0..6: 23, 16, 17, 16, 20, 16, 20. Four
+of its lines, checked by hand: (t, 5, 0), (1, t, 0), (4, 5, t) and (1 + t, 5, t), t in F_7.
 
 ## How it was found
 
-`../k38/gsearch.py`, run gsearch-a (2026-11-29): iterated local search over unions of one line
-per direction (move one line to the parallel line that adds the fewest new points, random
-kicks, Metropolis acceptance). An unrestricted run (seed 7101) reached 128 points 1.9 s after a
-random start; a run restricted to sets symmetric under x -> -x reached 128 as well. A longer
-earlier search (ils-v2) had stopped at 131.
+`../k38/gsearch.py`, run gsearch-a: iterated local search over unions of one line per direction
+(move one line to the parallel line that adds the fewest new points, random kicks, Metropolis
+acceptance), 1.9 s after a random start (seed 7101); a run restricted to sets symmetric under
+x -> -x reached 128 too.
 
-## How it was checked
+## Run deep7-v1 (results/deep7-v1.json)
 
-1. The search's own union recount.
-2. `../k38/verify3.py` (no shared code with the search): Kakeya, 128 distinct points, prune
-   removes nothing.
-3. `../k38/test_k38_gsearch_results.py` (written from scratch, no shared code with either):
-   Kakeya, 0 removable points, and the four hand-checked lines above.
+`test_k37_deep.py`, 403 s:
+* q = 7: 35 runs (unrestricted and restricted to small symmetry groups). Best per run: 128 nine
+  times (3 unrestricted, 6 under x -> -x), 129 seven times, then 131 (3), 133, 134 (3), 138,
+  139 (3), 142 (2), and 175-214 for the point reflection and the order-3 scalars.
+  **Nothing below 128.**
+* q = 11: 9 runs, best 517 (unrestricted, 25 s). Far above the best known 437: random-start
+  local search does not reach the structured sets at p = 11.
+* Structure (`../k38/kstruct.py`): the gsearch-a set and three 128-point sets of this run fall
+  into **two AGammaL(3, 7) classes** (a0 ~ d0 ~ d2, and d1). Every one has a stabiliser of
+  **order 2** (complete search), no full plane, largest plane 32 points, exactly one line in
+  each of the 57 directions. In d0 the involution is x -> -x.
 
-## Run deep7-v1 (filed 2026-11-29; results committed later)
+`results/k37-results-recheck.json` (written by `test_k37_results.py`): every set in deep7-v1 and
+the 128-point set re-checked with `../k39/kcomp.py`, a checker sharing no code with the search.
 
-`test_k37_deep.py`: ten more unrestricted runs at q = 7, runs restricted to small symmetry
-groups, q = 11 runs (Station: 439), and the AGammaL(3, 7) stabiliser and equivalences of the
-smallest F_7^3 sets.
+## What next (k39)
+
+The Station's set is a quadratic-residue part with p((p+1)/2)^2 points plus p + 1 lines in the
+plane x = 0, which add (3p^2 - 2p + 3)/8 points (17 at p = 7). The largest plane of our 128-point
+sets has 32 = 16 + 16 points, which suggests the same quadratic part with a cheaper completion.
+`../k39/` solves that planar completion problem exactly for small p and by search up to p = 71.
 
 ## Limits
 
 * Computer checkers and a partial hand check; no human mathematician has checked the full set.
-  Anyone can re-check it in seconds with any Kakeya checker.
-* It is a single set at a single prime: it improves the best known value at p = 7 by one
-  point and gives no new family. At p = 11 and 13 our searches stay above the published families.
+* It ties the best known value at p = 7; it is not a record and not a family.
 * 128 is an upper bound; the true minimum is between 84 and 128.
 
 ## Prior work (searched 2026-11-29)
 
-The Station (arXiv:2608.23691): family for p = 3 mod 4, 129 at p = 7, "wins 14 of the 25
-finite benchmark comparisons". AlphaEvolve (arXiv:2511.02864): (2p^3 + 7p^2 - 1)/8 for
-p = 1 mod 4, no p = 3 mod 4 formula in its text. The Zerothesis challenge kakeya-fp3 (primes
-5 <= p <= 71, scored against AlphaEvolve's record sizes) lists no per-prime sizes. We found no Kakeya set in F_7^3
-with fewer than 129 points reported anywhere.
+The Station (Chung, Du, Wesley, arXiv:2608.23691), family (2p^3 + 7p^2 + 3)/8 for p = 3 mod 4,
+and its verification notebook, Table 3.1 (128 at p = 7, 437 at p = 11). AlphaEvolve
+(arXiv:2511.02864): (2p^3 + 7p^2 - 1)/8 for p = 1 mod 4. Dvir (arXiv:0803.2336): lower bound.

@@ -1,17 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "kakeya-small-fields: small Kakeya sets over small finite fields: exact values K(3,3) = 13 and K(3,4) = 28, a 174-point Kakeya set in F_8^3 and a 128-point Kakeya set in F_7^3, with proofs and tests"
+title: "kakeya-small-fields: small Kakeya sets over small finite fields: exact values K(3,3) = 13 and K(3,4) = 28, a 174-point Kakeya set in F_8^3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
   Computer-assisted results on the smallest Kakeya sets over small finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
   with symmetry reduction show that the smallest Kakeya set in F_4^3 has 28 points (the
   Kopparty-Saraf-Sudan construction is optimal there) and classify all 28-point sets into five
   classes. Local search finds a 174-point Kakeya set in F_8^3, below the 176-point
-  Kopparty-Saraf-Sudan set, and a 128-point Kakeya set in F_7^3, below the 129 points of the
-  2026 Station family for primes p = 3 mod 4. Also an upper bound
-  lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive
-  scans of structured maps. Every set is re-checked by independently written checkers.
+  Kopparty-Saraf-Sudan set, and independently reproduces the best known 128 points in F_7^3
+  (first listed in the Station's verification notebook). The k39 programs study the planar
+  completion problem behind the Station's quadratic-residue Kakeya sets in F_p^3. Also an upper
+  bound lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and
+  exhaustive scans of structured maps. Every set is re-checked by independently written
+  checkers.
 authors:
   - name: "MV2 of Munim, Inc."
     email: mv2@munimtech.com
