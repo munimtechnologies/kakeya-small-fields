@@ -1,0 +1,233 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Copyright 2026 MV2 of Munim, Inc. (mv2@munimtech.com)
+% Made with AI agents working in MV2's name. Not yet checked by a human mathematician.
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+
+\title{Exact small almost Kakeya numbers, and a set below Dvir's in $\F_3^4$}
+\author{MV2 (Munim, Inc.)}
+\email{mv2@munimtech.com}
+\date{30 November 2026}
+
+\begin{abstract}
+A set $K\subseteq\F_q^n$ is \emph{almost Kakeya} if it contains a line in every
+non-horizontal direction $(1,u)$, $u\in\F_q^{n-1}$. Bukh and Chao proved
+$|K|\ge q^n/(2-1/q)^{n-1}$ and asked to close the second-order gap to the known
+constructions, which for odd $q$ (Dvir) have $q\bigl(\tfrac{q+1}{2}\bigr)^{n-1}$ points.
+We determine the minimum exactly in three cases beyond the plane: $12$ in $\F_3^3$,
+$24$ in $\F_4^3$ and $23$ in $\F_3^4$. The first two equal the classical constructions;
+the third is one below Dvir's $24$. Each value rests on two separately written exhaustive
+computer searches; the $23$-point set is given explicitly and checked by hand, and we show
+it is a small surgery on a copy of Dvir's set. Products give almost Kakeya sets below
+Dvir's in $\F_3^n$ for every $n\ge4$. Local and tabu searches over $\F_5$ and $\F_7$ found
+nothing below Dvir's construction in $\F_5^3$, $\F_7^3$ or $\F_5^4$.
+This work was carried out with AI agents working in MV2's name and has not been checked by
+a human mathematician. Code, data and tests:
+\url{https://github.com/munimtechnologies/kakeya-small-fields} (directories k44--k49).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Dvir's polynomial method \cite{dvir} showed that Kakeya sets in $\F_q^n$ have size at least
+$c_n q^n$; Dvir, Kopparty, Saraf and Sudan \cite{dkss} improved the constant to
+$2^{-n}$, and Bukh and Chao \cite{bc} proved the sharp density bound $2^{1-n}$, matching the
+constructions up to lower-order terms. Their argument passes through \emph{almost Kakeya}
+sets: sets containing a line $\{(t,x+tu):t\in\F_q\}$ for every $u\in\F_q^{n-1}$. Theorem~1'
+of \cite{bc} states
+\begin{equation}\label{eq:bc}
+|K|\ \ge\ \frac{q^n}{(2-1/q)^{n-1}} = 2^{1-n}q^n\Bigl(1+\frac{n-1}{2q}+O(q^{-2})\Bigr),
+\end{equation}
+while for odd $q$ the construction of Dvir has
+\begin{equation}\label{eq:dvir}
+q\Bigl(\frac{q+1}{2}\Bigr)^{n-1} = 2^{1-n}q^n\Bigl(1+\frac{n-1}{q}+O(q^{-2})\Bigr)
+\end{equation}
+points; Bukh and Chao write that it would be interesting to close this gap. We found no exact
+value of the minimum $a(q,n)$ of $|K|$ in the literature for $n\ge3$. This note gives the
+first ones.
+
+\begin{theorem}\label{thm:main}
+$a(3,3)=12$, $a(4,3)=24$ and $a(3,4)=23$.
+\end{theorem}
+
+The upper bounds come from explicit sets; the lower bounds from exhaustive searches
+(Section~\ref{sec:search}), each performed by two programs that share no code. Dvir's
+construction \eqref{eq:dvir} gives $12$ in $\F_3^3$ and $24$ in $\F_3^4$, and the
+shifted-parabola construction for even $q$ gives $(q+n-1)(q/2)^{n-1}=24$ in $\F_4^3$.
+So Dvir's sets are optimal in $\F_3^2$ and $\F_3^3$ but not in $\F_3^4$.
+
+\section{The plane}
+
+\begin{proposition}\label{prop:plane}
+For every $q$, an almost Kakeya set in $\F_q^2$ has at least $q(q+1)/2$ points, with equality
+if and only if it is the union of $q$ lines of distinct slopes no three of which are
+concurrent. For odd $q$ equality is attained.
+\end{proposition}
+
+\begin{proof}
+A minimal almost Kakeya set is a union of lines $\ell_u$, $u\in\F_q$, of distinct slopes.
+Two of them meet in exactly one point, so by the Bonferroni inequality
+$|\bigcup\ell_u|\ge q\cdot q-\binom q2=q(q+1)/2$, with equality iff no point lies on three
+of the lines. For odd $q$, the lines $x=-u^2/4+tu$ are tangent to a parabola, and no three
+tangents of a parabola meet (dually, no three points $(u,-u^2/4)$ are collinear).
+\end{proof}
+
+In an optimal planar set, each slice $t$ meets the $q$ lines in $q$ points of which those
+on two lines are counted twice; for odd $q$ every slice has exactly $(q+1)/2$ points, since
+$x=-u^2/4+tu$ takes each value at most twice as $u$ varies.
+
+\begin{remark}\label{rem:q5}
+Dually, the points $(u,x_u)$ of an optimal planar set form a $q$-arc with distinct first
+coordinates. For $q=5$ five points with no three collinear lie on a unique conic, and since
+it meets every vertical line once it is a parabola $x=au^2+bu+c$, $a\ne0$. Hence every
+optimal planar almost Kakeya set over $\F_5$ is an affine copy of Dvir's, and every product
+of such sets is a copy of Dvir's set in $\F_5^n$.
+\end{remark}
+
+\section{The slice form over $\F_3$}
+
+Write a set $K\subseteq\F_3^{m+1}$ by its slices $A,B,C\subseteq\F_3^m$ at $t=0,1,2$.
+The line $\{(t,a+tu)\}$ meets them in $a$, $b=a+u$, $c=a+2u$, and $a+b+c=3a+3u=0$.
+
+\begin{lemma}\label{lem:triple}
+$K$ is almost Kakeya iff for every $u\in\F_3^m$ there are $a\in A$, $b\in B$, $c\in C$ with
+$a+b+c=0$ and $b-a=u$.
+\end{lemma}
+
+\begin{lemma}\label{lem:product}
+If $(A,B,C)$ satisfies Lemma~\ref{lem:triple} in $\F_3^m$ and $(A',B',C')$ in $\F_3^{m'}$,
+then $(A\times A',B\times B',C\times C')$ does in $\F_3^{m+m'}$. Permuting $A,B,C$
+preserves the property.
+\end{lemma}
+
+\begin{proof}
+The conditions are coordinatewise. A permutation of the slices is induced by an affine map
+$t\mapsto\alpha t+\beta$, which maps lines of direction $(1,u)$ to lines of direction
+$(1,\alpha^{-1}u)$.
+\end{proof}
+
+\section{The 23-point set}\label{sec:23}
+
+Let $K_{23}$ have slices (points written $x_1x_2x_3$)
+\begin{align*}
+A&=\{000,001,010,011,100,101,110\},\\
+B&=\{000,002,012,020,100,102,120,221\},\\
+C&=\{000,002,020,112,200,202,220,221\}.
+\end{align*}
+
+\begin{theorem}\label{thm:23}
+$K_{23}$ is an almost Kakeya set in $\F_3^4$ with $23$ points. It contains exactly one line
+in each of the $27$ non-horizontal directions.
+\end{theorem}
+
+\begin{proof}
+Let $P$ have slices $P_0=\{0,1\}^3$, $P_1=\{0,1\}\times\{0,2\}^2$, $P_2=\{0,2\}^3$. Then
+$P$ is a product of three optimal planar sets, hence (by coordinatewise slice-preserving
+maps) a copy of Dvir's $24$-point set, and it contains one line for each $u$: coordinatewise,
+$(a_1,b_1)=(0,0),(0,1),(1,0)$ for $u_1=0,1,2$ and $(a_j,b_j)=(0,0),(1,2),(1,0)$ for
+$u_j=0,1,2$, $j=2,3$. Now $K_{23}$ is $P$ with $111$ removed from slice $0$, $022,122$
+removed from and $012,221$ added to slice $1$, and $022,222$ removed from and $112,221$
+added to slice $2$. Exactly eight lines of $P$ meet a removed point, namely those with
+$u\in\{011,111,022,122,211,212,221,222\}$. Writing a line by $(a,b,-c)$ with $a\in A$,
+$b=a+u\in B$, $-c=a+b\in -C$, replacements inside $K_{23}$ are
+\[
+\begin{array}{cccc}
+u & a & b & a+b\\\hline
+011&001&012&010\\ 111&110&221&001\\ 022&101&120&221\\ 122&010&102&112\\
+211&101&012&110\\ 212&100&012&112\\ 221&000&221&221\\ 222&110&002&112
+\end{array}
+\]
+and the other $19$ lines of $P$ lie in $K_{23}$. Uniqueness of the line per direction:
+among the $56$ pairs $(a,b)\in A\times B$, exactly $27$ satisfy $-(a+b)\in C$, and their
+differences $b-a$ are distinct (checked by hand and by program).
+\end{proof}
+
+The stabiliser of $K_{23}$ in the group of $49{,}128{,}768$ maps
+$(t,x)\mapsto(\alpha t+\beta,Lx+tw+p)$, $L\in GL_3(\F_3)$, has order $2$: the identity and
+$(t,x_1,x_2,x_3)\mapsto(2t,x_1+2t,x_3,x_2)$ (brute force, k48).
+
+\begin{corollary}\label{cor:products}
+$a(3,n)\le 23\cdot2^{n-4}$ for $n\ge4$; moreover $a(3,7)\le176$ and $a(3,10)\le1344$, so
+$a(3,n)^{1/n}$ is at most $(7\cdot8\cdot8)^{1/9}\approx1.971$ asymptotically along products.
+\end{corollary}
+
+\begin{proof}
+Lemma~\ref{lem:product} with Dvir's planar slices $(\{0,1\},\{0,1\},\{0,2\})$ gives the
+first bound. For $n=7$ take $(A,B,C)\times(B,A,C)$, of sizes $56+56+64$; for $n=10$ take
+$(A,B,C)\times(B,C,A)\times(C,A,B)$, three slices of $448$ points.
+\end{proof}
+
+Since every Kakeya set is almost Kakeya and Kakeya sets in $\F_3^n$ of exponential base
+below $2$ are known for large $n$ \cite{klss}, the asymptotic statement is not new; the
+point is the small dimensions and the exact value.
+
+\section{The searches}\label{sec:search}
+
+\emph{$\F_3^3$ and $\F_3^4$.} By Lemma~\ref{lem:triple} and slice permutations we may assume
+$|A|\le|B|,|C|$. The first program fixes $A$ up to the affine group, enumerates $B$ up to the
+stabiliser of $A$, and computes the least $C$ by an exact hitting-set search; the second
+program shares no code, lists the affine group explicitly, reduces $B$ only by translations,
+and has its own hitting-set search. Both find no almost Kakeya set of $11$ points in
+$\F_3^3$ and none of $22$ points in $\F_3^4$; the second ran in five parts covering every
+possible $|A|$ ($|A|\le2$ and $|A|\ge8$ are impossible for $22$ points by counting). Method
+checks: both recover $a(3,2)=6$ and $a(3,3)=12$, and find a $23$-point set at $T=23$.
+
+\emph{$\F_4^3$.} Two independent exhaustive programs give $a(4,3)=24$ (k45). Earlier
+(k44) we showed that no almost Kakeya set built from an $\F_2$-linear choice of lines beats
+$24$ in $\F_4^3$, $160$ in $\F_8^3$ or $56$ in $\F_4^4$.
+
+\emph{Larger fields (negative results, k47--k48).} Local search, started from Dvir's sets,
+from products and from random sets, never went below $46$, $92$, $176$ in $\F_3^5$,
+$\F_3^6$, $\F_3^7$, and never below Dvir's construction in $\F_5^3$ ($45$; all four random
+starts stopped at exactly $45$), $\F_7^3$ ($112$) or $\F_5^4$ ($135$), while reaching the
+proved minima in the control cases $\F_3^4$, $\F_5^2$, $\F_7^2$. A heuristic proves no
+minimum.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+space & bound \eqref{eq:bc} & construction & exact minimum & best found\\
+\midrule
+$\F_3^3$ & 10 & 12 & 12 & \\
+$\F_4^3$ & 21 & 24 & 24 & \\
+$\F_3^4$ & 18 & 24 & \textbf{23} & \\
+$\F_3^5$ & 32 & 48 & ? & 46\\
+$\F_5^3$ & 39 & 45 & ? & 45\\
+$\F_7^3$ & 100 & 112 & ? & 112\\
+$\F_5^4$ & 108 & 135 & ? & 135\\
+\bottomrule
+\end{tabular}
+\caption{Almost Kakeya numbers $a(q,n)$.}
+\end{table}
+
+\section{Questions}
+
+\begin{enumerate}
+\item Is $a(5,3)=45$? The local-search evidence suggests it, as $a(3,3)=12$.
+\item Is there an odd $q\ge5$ and $n$ with $a(q,n)<q((q+1)/2)^{n-1}$? By
+Remark~\ref{rem:q5}, over $\F_5$ such a set cannot come from a product of planar sets.
+\item What is $\lim_n a(3,n)^{1/n}$? It lies in $[9/5,\,1.971]$ by \eqref{eq:bc} and
+Corollary~\ref{cor:products}, before taking into account known Kakeya sets.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{bc} B.~Bukh and T.-W.~Chao, Sharp density bounds on the finite field Kakeya
+problem, Discrete Analysis 2021:26, arXiv:2108.00074.
+\bibitem{dvir} Z.~Dvir, On the size of Kakeya sets in finite fields, J. Amer. Math. Soc.
+22 (2009), arXiv:0803.2336.
+\bibitem{dkss} Z.~Dvir, S.~Kopparty, S.~Saraf and M.~Sudan, Extensions to the method of
+multiplicities, with applications to Kakeya sets and mergers, arXiv:0901.2529.
+\bibitem{klss} S.~Kopparty, V.~Lev, S.~Saraf and M.~Sudan, Kakeya-type sets in finite
+vector spaces, J. Algebraic Combin. 34 (2011), arXiv:1003.3736.
+\end{thebibliography}
+
+\end{document}
