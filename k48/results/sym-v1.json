@@ -1,0 +1,77 @@
+{
+ "label": "sym-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "result": {
+  "group_order": 49128768,
+  "GL_order": 11232,
+  "stabiliser_order": 2,
+  "stabiliser": [
+   {
+    "alpha": 1,
+    "beta": 0,
+    "L": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "w": [
+     0,
+     0,
+     0
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "alpha": 2,
+    "beta": 0,
+    "L": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "w": [
+     2,
+     0,
+     0
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "all_map_onto": true,
+  "closed": true,
+  "orbit_size": 24564384
+ },
+ "errors": {}
+}
