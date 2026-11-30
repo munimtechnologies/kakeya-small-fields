@@ -68,22 +68,21 @@ k48's local search reached 23 in F_3^4 from Dvir's set and from a random start, 
 nothing below Dvir in F_5^3 (45; four random starts all stopped at exactly 45), F_7^3 (112)
 or F_5^4 (135). See k48/RESULT.md.
 
-## 4. Tabu search (filed 2026-11-30)
+## 4. Tabu search
 
 tabu49.py scores every move (each direction to each parallel position) exactly, takes the
 best move that is not tabu, and restarts from its best set with a few lines moved after a
-long stall. Runs (each gate entry stays under about 400 s):
+long stall.
 
 | run | space | Dvir | Bukh-Chao bound | starts | status |
 |---|---|---|---|---|---|
-| tabu-a-v1 | F_3^3, F_3^4, F_5^2 (controls), F_5^3 | 12, 24, 15, 45 | 12*, 23*, 15*, 39 | Dvir + random | filed again 2026-11-30 06:30Z |
-| tabu-b-v1 | F_5^3 | 45 | 39 | 5 random, new seed | waiting |
-| tabu-c-v1 | F_7^3 | 112 | 100 | Dvir + 2 random | waiting |
-| tabu-d-v1 | F_3^5 | 48 | 32 | Dvir, product of K with Dvir's plane (46), random | waiting |
-| tabu-e-v1 | F_5^4 | 135 | 108 | Dvir + random | filed again 2026-11-30 06:30Z |
+| tabu-a-v1 | F_3^3, F_3^4, F_5^2 (controls), F_5^3 | 12, 24, 15, 45 | 12*, 23*, 15*, 39 | Dvir + random | ran 2026-11-30, graded below |
+| tabu-b-v1 | F_5^3 | 45 | 39 | 5 random, new seed | dropped (see below) |
+| tabu-c-v1 | F_7^3 | 112 | 100 | Dvir + 2 random | dropped |
+| tabu-d-v1 | F_3^5 | 48 | 32 | Dvir, product of K with Dvir's plane (46), random | dropped |
+| tabu-e-v1 | F_5^4 | 135 | 108 | Dvir + random | ran 2026-11-30, graded below |
 
-(* = proved minimum, used as a control.) The first filing (03:45Z) did not run: the publish
-lane stopped before reaching it.
+(* = proved minimum, used as a control.)
 
 ## Predictions (written before any k49 run, unchanged)
 
@@ -93,6 +92,38 @@ lane stopped before reaching it.
 - F_7^3 below 112: 20%. F_5^4 below 135: 25%. F_3^5 below 46: 15%.
 - A heuristic proves no minimum: a miss is recorded as a negative result for this method only.
 
-## Results
+## Results (graded 2026-11-30, from results/tabu-a-v1.json and results/tabu-e-v1.json)
 
-Not yet run.
+| space | walk | start size | best | iterations | best first reached at |
+|---|---|---|---|---|---|
+| F_3^3 | Dvir | 12 | 12 | 35,680 | 0 |
+| F_3^3 | random | 20 | 12 | 36,624 | 9 |
+| F_3^4 | Dvir | 24 | **23** | 49,344 | 51 |
+| F_3^4 | random | 49 | **23** | 50,976 | 261 |
+| F_5^2 | Dvir | 15 | 15 | 32,864 | 0 |
+| F_5^2 | random | 16 | 15 | 33,536 | 1 |
+| F_5^3 | Dvir | 45 | 45 | 78,800 | 0 |
+| F_5^3 | random 0 | 84 | 45 | 78,096 | 71 |
+| F_5^3 | random 1 | 84 | 45 | 68,960 | 45 |
+| F_5^3 | random 2 | 80 | 45 | 65,344 | 151 |
+| F_5^3 | random 3 | 84 | 45 | 75,008 | 355 |
+| F_5^4 | Dvir | 135 | 135 | 16,528 | 0 |
+| F_5^4 | random | 405 | 139 | 16,976 | 12,149 |
+
+No errors; every best set passes the line-by-line check (test_k49_results.py re-checks
+them with its own code).
+
+Grading:
+- Controls: all three held (12, 23 from both starts, 15).
+- F_5^3 below 45: **failed**. All five walks, four from random sets of 80-84 points, stopped
+  at exactly 45 and then spent about 4,200-4,800 further steps at size 45 without going
+  lower. Together with k48 (four more random starts, all 45) that is eight of eight random
+  starts, plus both walks from Dvir's set.
+- F_5^4 below 135: **failed**. The walk from Dvir's set never went below 135; the random
+  start stopped at 139 (this space is large for the time given, so the miss is weak evidence).
+- F_7^3 and F_3^5: not run.
+
+What we take from it: over F_5, local and tabu search land on Dvir's size every time, while
+the same code finds the 23-point set over F_3 within a few hundred steps. Runs b, c and d are
+dropped: more heuristic runs over F_5 or F_7 would add little. The next step is exact:
+k50 asks whether 45 is the true minimum in F_5^3 (Bukh-Chao lower bound 39).

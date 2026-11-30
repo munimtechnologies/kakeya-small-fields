@@ -1,0 +1,700 @@
+{
+ "label": "tabu-a-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "runs": {
+  "q3_m2": {
+   "q": 3,
+   "m": 2,
+   "n": 3,
+   "dvir": 12,
+   "seed": 4049,
+   "walks": [
+    {
+     "start": "dvir",
+     "start_size_recount": 12,
+     "best": 12,
+     "start_size": 12,
+     "iterations": 35680,
+     "best_at_iteration": 0,
+     "kicks": 65,
+     "forced_moves": 0,
+     "visits_at_best": 25208
+    },
+    {
+     "start": "random0",
+     "start_size_recount": 20,
+     "best": 12,
+     "start_size": 20,
+     "iterations": 36624,
+     "best_at_iteration": 9,
+     "kicks": 67,
+     "forced_moves": 0,
+     "visits_at_best": 26381
+    }
+   ],
+   "best": 12,
+   "best_points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "best_size_literal": 12,
+   "best_literal_ok": true,
+   "best_slice_sizes": [
+    4,
+    4,
+    4
+   ],
+   "bukh_chao_floor": 10
+  },
+  "q3_m3": {
+   "q": 3,
+   "m": 3,
+   "n": 4,
+   "dvir": 24,
+   "seed": 4049,
+   "walks": [
+    {
+     "start": "dvir",
+     "start_size_recount": 24,
+     "best": 23,
+     "start_size": 24,
+     "iterations": 49344,
+     "best_at_iteration": 51,
+     "kicks": 30,
+     "forced_moves": 0,
+     "visits_at_best": 153
+    },
+    {
+     "start": "random0",
+     "start_size_recount": 49,
+     "best": 23,
+     "start_size": 49,
+     "iterations": 50976,
+     "best_at_iteration": 261,
+     "kicks": 31,
+     "forced_moves": 0,
+     "visits_at_best": 195
+    }
+   ],
+   "best": 23,
+   "best_points": [
+    [
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     1
+    ]
+   ],
+   "best_size_literal": 23,
+   "best_literal_ok": true,
+   "best_slice_sizes": [
+    8,
+    8,
+    7
+   ],
+   "bukh_chao_floor": 18
+  },
+  "q5_m1": {
+   "q": 5,
+   "m": 1,
+   "n": 2,
+   "dvir": 15,
+   "seed": 4049,
+   "walks": [
+    {
+     "start": "dvir",
+     "start_size_recount": 15,
+     "best": 15,
+     "start_size": 15,
+     "iterations": 32864,
+     "best_at_iteration": 0,
+     "kicks": 109,
+     "forced_moves": 0,
+     "visits_at_best": 10335
+    },
+    {
+     "start": "random0",
+     "start_size_recount": 16,
+     "best": 15,
+     "start_size": 16,
+     "iterations": 33536,
+     "best_at_iteration": 1,
+     "kicks": 111,
+     "forced_moves": 0,
+     "visits_at_best": 10543
+    }
+   ],
+   "best": 15,
+   "best_points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "best_size_literal": 15,
+   "best_literal_ok": true,
+   "best_slice_sizes": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "bukh_chao_floor": 14
+  },
+  "q5_m2": {
+   "q": 5,
+   "m": 2,
+   "n": 3,
+   "dvir": 45,
+   "seed": 4049,
+   "walks": [
+    {
+     "start": "dvir",
+     "start_size_recount": 45,
+     "best": 45,
+     "start_size": 45,
+     "iterations": 78800,
+     "best_at_iteration": 0,
+     "kicks": 52,
+     "forced_moves": 0,
+     "visits_at_best": 4756
+    },
+    {
+     "start": "random0",
+     "start_size_recount": 84,
+     "best": 45,
+     "start_size": 84,
+     "iterations": 78096,
+     "best_at_iteration": 71,
+     "kicks": 51,
+     "forced_moves": 0,
+     "visits_at_best": 4677
+    },
+    {
+     "start": "random1",
+     "start_size_recount": 84,
+     "best": 45,
+     "start_size": 84,
+     "iterations": 68960,
+     "best_at_iteration": 45,
+     "kicks": 45,
+     "forced_moves": 0,
+     "visits_at_best": 4167
+    },
+    {
+     "start": "random2",
+     "start_size_recount": 80,
+     "best": 45,
+     "start_size": 80,
+     "iterations": 65344,
+     "best_at_iteration": 151,
+     "kicks": 43,
+     "forced_moves": 0,
+     "visits_at_best": 4167
+    },
+    {
+     "start": "random3",
+     "start_size_recount": 84,
+     "best": 45,
+     "start_size": 84,
+     "iterations": 75008,
+     "best_at_iteration": 355,
+     "kicks": 49,
+     "forced_moves": 0,
+     "visits_at_best": 4646
+    }
+   ],
+   "best": 45,
+   "best_points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     0,
+     4,
+     4
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     3
+    ],
+    [
+     2,
+     0,
+     4
+    ],
+    [
+     2,
+     3,
+     0
+    ],
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4,
+     0
+    ],
+    [
+     2,
+     4,
+     3
+    ],
+    [
+     2,
+     4,
+     4
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     3
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     3,
+     0
+    ],
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     3,
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     0
+    ],
+    [
+     3,
+     4,
+     3
+    ],
+    [
+     3,
+     4,
+     4
+    ],
+    [
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     2
+    ],
+    [
+     4,
+     1,
+     0
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     2,
+     1
+    ],
+    [
+     4,
+     2,
+     2
+    ]
+   ],
+   "best_size_literal": 45,
+   "best_literal_ok": true,
+   "best_slice_sizes": [
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "bukh_chao_floor": 39
+  }
+ },
+ "errors": {},
+ "set23": {
+  "size": 23,
+  "literal_ok": true,
+  "directions_with_line": 27
+ }
+}
