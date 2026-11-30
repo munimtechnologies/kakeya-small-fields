@@ -1,0 +1,656 @@
+{
+ "label": "exact-a-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "controls": {
+  "q3_m1_T5": {
+   "q": 3,
+   "m": 1,
+   "n": 2,
+   "T": 5,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 0,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes"
+    },
+    "cells": [],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^2 with at most 5 points",
+   "minimum": null
+  },
+  "q3_m1_T6": {
+   "q": 3,
+   "m": 1,
+   "n": 2,
+   "T": 6,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 8,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 2,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 2,
+      "canonical": 1,
+      "searched_nodes": 5,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": [
+     6
+    ]
+   },
+   "best_found": 6,
+   "slice_sizes": [
+    2,
+    2,
+    2
+   ],
+   "literal_size": 6,
+   "literal_ok": true,
+   "statement": "found",
+   "minimum": 6
+  },
+  "q3_m2_T11": {
+   "q": 3,
+   "m": 2,
+   "n": 3,
+   "T": 11,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 75,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": "no feasible slice sizes",
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 10,
+      "canonical": 6,
+      "searched_nodes": 6,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 44,
+      "canonical": 11,
+      "searched_nodes": 11,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^3 with at most 11 points",
+   "minimum": null
+  },
+  "q3_m2_T12": {
+   "q": 3,
+   "m": 2,
+   "n": 3,
+   "T": 12,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 120,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     },
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     },
+     "4": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 5,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 0,
+      "canonical": 0,
+      "searched_nodes": 0,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 10,
+      "canonical": 6,
+      "searched_nodes": 6,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 44,
+      "canonical": 11,
+      "searched_nodes": 11,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 4,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 3,
+      "canonical": 1,
+      "searched_nodes": 12,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": [
+     12
+    ]
+   },
+   "best_found": 12,
+   "slice_sizes": [
+    4,
+    4,
+    4
+   ],
+   "literal_size": 12,
+   "literal_ok": true,
+   "statement": "found",
+   "minimum": 12
+  },
+  "q5_m1_T14": {
+   "q": 5,
+   "m": 1,
+   "n": 2,
+   "T": 14,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 8,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 3,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 3,
+      "canonical": 1,
+      "searched_nodes": 1,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_5^2 with at most 14 points",
+   "minimum": null
+  },
+  "q5_m1_T15": {
+   "q": 5,
+   "m": 1,
+   "n": 2,
+   "T": 15,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 22,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     },
+     "3": {
+      "count": 1,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 3,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 3,
+      "canonical": 1,
+      "searched_nodes": 1,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 2,
+      "canonical": 1,
+      "searched_nodes": 10,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": [
+     15
+    ]
+   },
+   "best_found": 15,
+   "slice_sizes": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "literal_size": 15,
+   "literal_ok": true,
+   "statement": "found",
+   "minimum": 15
+  },
+  "q7_m1_T27": {
+   "q": 7,
+   "m": 1,
+   "n": 2,
+   "T": 27,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 112,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     },
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 4,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 4,
+      "canonical": 1,
+      "searched_nodes": 1,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 9,
+      "canonical": 3,
+      "searched_nodes": 3,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 32,
+      "canonical": 8,
+      "searched_nodes": 35,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_7^2 with at most 27 points",
+   "minimum": null
+  },
+  "q7_m1_T28": {
+   "q": 7,
+   "m": 1,
+   "n": 2,
+   "T": 28,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 465,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     },
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     },
+     "4": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 4,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 4,
+      "canonical": 1,
+      "searched_nodes": 1,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 9,
+      "canonical": 3,
+      "searched_nodes": 3,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 32,
+      "canonical": 8,
+      "searched_nodes": 82,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 4,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 25,
+      "canonical": 7,
+      "searched_nodes": 294,
+      "seconds": 0.02,
+      "done": true
+     }
+    ],
+    "found_sequence": [
+     28
+    ]
+   },
+   "best_found": 28,
+   "slice_sizes": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "literal_size": 28,
+   "literal_ok": true,
+   "statement": "found",
+   "minimum": 28
+  }
+ },
+ "errors": {},
+ "enum_checks": [
+  {
+   "q": 3,
+   "m": 2,
+   "b": 4,
+   "brute": 8,
+   "enum": 8,
+   "enum_distinct": 8,
+   "same": true
+  },
+  {
+   "q": 5,
+   "m": 1,
+   "b": 3,
+   "brute": 6,
+   "enum": 6,
+   "enum_distinct": 6,
+   "same": true
+  },
+  {
+   "q": 3,
+   "m": 2,
+   "b": 5,
+   "brute": 0,
+   "enum": 0,
+   "enum_distinct": 0,
+   "same": true
+  }
+ ],
+ "dvir_rest": {
+  "slice_sizes": [
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "rest": 27
+ },
+ "main": {
+  "q": 5,
+  "m": 2,
+  "n": 3,
+  "T": 44,
+  "a_values": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "complete": true,
+  "seconds": 124.8,
+  "nodes": 873529,
+  "stats": {
+   "reps": {
+    "1": "no feasible slice sizes",
+    "2": "no feasible slice sizes",
+    "3": {
+     "count": 2,
+     "seconds": 0.0
+    },
+    "4": {
+     "count": 5,
+     "seconds": 0.1
+    },
+    "5": {
+     "count": 11,
+     "seconds": 0.69
+    }
+   },
+   "cells": [
+    {
+     "a": 3,
+     "b": 9,
+     "reps_total": 2,
+     "reps_done": 2,
+     "b_sets": 0,
+     "canonical": 0,
+     "searched_nodes": 0,
+     "seconds": 0.02,
+     "done": true
+    },
+    {
+     "a": 3,
+     "b": 10,
+     "reps_total": 2,
+     "reps_done": 2,
+     "b_sets": 1256,
+     "canonical": 132,
+     "searched_nodes": 132,
+     "seconds": 0.44,
+     "done": true
+    },
+    {
+     "a": 4,
+     "b": 7,
+     "reps_total": 5,
+     "reps_done": 5,
+     "b_sets": 7,
+     "canonical": 1,
+     "searched_nodes": 1,
+     "seconds": 0.02,
+     "done": true
+    },
+    {
+     "a": 4,
+     "b": 8,
+     "reps_total": 5,
+     "reps_done": 5,
+     "b_sets": 288,
+     "canonical": 36,
+     "searched_nodes": 36,
+     "seconds": 0.28,
+     "done": true
+    },
+    {
+     "a": 4,
+     "b": 9,
+     "reps_total": 5,
+     "reps_done": 5,
+     "b_sets": 10827,
+     "canonical": 1203,
+     "searched_nodes": 1203,
+     "seconds": 3.46,
+     "done": true
+    },
+    {
+     "a": 4,
+     "b": 10,
+     "reps_total": 5,
+     "reps_done": 5,
+     "b_sets": 157890,
+     "canonical": 15817,
+     "searched_nodes": 15817,
+     "seconds": 25.32,
+     "done": true
+    },
+    {
+     "a": 5,
+     "b": 5,
+     "reps_total": 11,
+     "reps_done": 11,
+     "b_sets": 631,
+     "canonical": 135,
+     "searched_nodes": 135,
+     "seconds": 0.13,
+     "done": true
+    },
+    {
+     "a": 5,
+     "b": 6,
+     "reps_total": 11,
+     "reps_done": 11,
+     "b_sets": 7650,
+     "canonical": 1275,
+     "searched_nodes": 1275,
+     "seconds": 1.12,
+     "done": true
+    },
+    {
+     "a": 5,
+     "b": 7,
+     "reps_total": 11,
+     "reps_done": 11,
+     "b_sets": 47404,
+     "canonical": 6772,
+     "searched_nodes": 6772,
+     "seconds": 8.54,
+     "done": true
+    },
+    {
+     "a": 5,
+     "b": 8,
+     "reps_total": 11,
+     "reps_done": 11,
+     "b_sets": 226888,
+     "canonical": 28361,
+     "searched_nodes": 28361,
+     "seconds": 31.46,
+     "done": true
+    },
+    {
+     "a": 5,
+     "b": 9,
+     "reps_total": 11,
+     "reps_done": 11,
+     "b_sets": 980019,
+     "canonical": 108891,
+     "searched_nodes": 108891,
+     "seconds": 53.15,
+     "done": true
+    }
+   ],
+   "found_sequence": []
+  },
+  "best_found": null,
+  "statement": "no almost Kakeya set in F_5^3 with at most 44 points whose smallest slice has size in [1, 2, 3, 4, 5]",
+  "minimum": null
+ }
+}

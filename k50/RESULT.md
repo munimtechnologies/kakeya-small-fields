@@ -27,9 +27,9 @@ and ab >= 25, so a is 3 to 8. The proof is split by a:
 
 | part | smallest slice a | status |
 |---|---|---|
-| exact-a-v1 | 1 to 5 (sizes 1, 2 impossible) | filed 2026-11-30, 330 s budget |
-| exact-b-v1 | 6 (300 s), then a timed probe of 7 (120 s) | filed 2026-11-30 |
-| later | 7 and 8 | after the probe shows the cost |
+| exact-a-v1 | 1 to 5 (sizes 1, 2 impossible) | **complete, no set** (124.8 s) |
+| exact-b-v1 | 6 (300 s), then a timed probe of 7 (120 s) | incomplete, no set |
+| k51 | rest of 6, then 7 and 8 | filed 2026-11-30 (see k51/RESULT.md) |
 
 Controls run by the same code (part a): F_3^2 (6), F_3^3 (12, k45), F_5^2 (15), F_7^2 (28):
 nothing at the minimum minus one with a complete search, a set of exactly the minimum at the
@@ -45,6 +45,24 @@ must re-find Dvir's last three slices (27 points) from Dvir's first two slices i
   is the reason it is not lower.
 - If none exists, a = 7 and a = 8 will be the expensive parts and may need a better method.
 
-## Results
+## Results (graded 2026-11-30, gate runs of 2026-11-30 ~11:30Z; results/exact-a-v1.json,
+results/exact-b-v1.json; re-checked by test_k50_results.py)
 
-Not yet run.
+- **Controls: all passed** (prediction 95%: held). F_3^2 6, F_3^3 12, F_5^2 15, F_7^2 28:
+  nothing at minimum - 1 with a complete search, exactly the minimum at the minimum, every
+  found set passing the plain line check; enum_B equal to brute force in all three cases; the
+  inner search re-found Dvir's last three slices at exactly 27 points.
+- **Part a: complete, nothing found** (prediction "completes" 60%: held). No almost Kakeya
+  set in F_5^3 with at most 44 points has a slice with at most 5 points. Smallest slice 1 or
+  2 is impossible by counting; cells (a, b) searched: (3,9) (3,10) (4,7)-(4,10) (5,5)-(5,9),
+  873,529 search nodes, 124.8 s. The biggest cell, (5,9), had 980,019 admissible second
+  slices (108,891 up to translation), every one ruled out.
+- **Part b: incomplete, nothing found** (prediction "completes" 40%: did not happen). Smallest
+  slice 6: cells (6,6), (6,7), (6,8) complete for all 27 orbit representatives; (6,9) finished
+  11 of 27 representatives in 198 s. Probe of smallest slice 7: 27 of 58 representatives of
+  cell (7,7) in 107 s.
+- So far: **any almost Kakeya set in F_5^3 with at most 44 points has every slice of at least
+  6 points**, and none has slices of sizes (6, 6..8, ...). Dvir's set has all slices 9.
+- Cost estimate for the rest with this code: smallest slice 7 and 8 need on the order of
+  hours (cells (7,8), (7,9), (8,8), (8,9) have up to an estimated tens of millions of
+  admissible second slices). k51 splits the rest into resumable work units.

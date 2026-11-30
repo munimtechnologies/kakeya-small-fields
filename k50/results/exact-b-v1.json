@@ -1,0 +1,250 @@
+{
+ "label": "exact-b-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "parts": {
+  "a6": {
+   "q": 5,
+   "m": 2,
+   "n": 3,
+   "T": 44,
+   "a_values": [
+    6
+   ],
+   "complete": false,
+   "seconds": 300.2,
+   "nodes": 1863680,
+   "stats": {
+    "reps": {
+     "6": {
+      "count": 27,
+      "seconds": 1.22
+     }
+    },
+    "cells": [
+     {
+      "a": 6,
+      "b": 6,
+      "reps_total": 27,
+      "reps_done": 27,
+      "b_sets": 11856,
+      "canonical": 1976,
+      "searched_nodes": 1976,
+      "seconds": 1.12,
+      "done": true
+     },
+     {
+      "a": 6,
+      "b": 7,
+      "reps_total": 27,
+      "reps_done": 27,
+      "b_sets": 150010,
+      "canonical": 21430,
+      "searched_nodes": 21430,
+      "seconds": 10.6,
+      "done": true
+     },
+     {
+      "a": 6,
+      "b": 8,
+      "reps_total": 27,
+      "reps_done": 27,
+      "b_sets": 1212192,
+      "canonical": 151524,
+      "searched_nodes": 153825,
+      "seconds": 89.4,
+      "done": true
+     },
+     {
+      "a": 6,
+      "b": 9,
+      "reps_total": 27,
+      "reps_done": 11,
+      "b_sets": 2729636,
+      "canonical": 304884,
+      "searched_nodes": 384826,
+      "seconds": 197.87,
+      "done": false
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "incomplete",
+   "minimum": null
+  },
+  "a7_probe": {
+   "q": 5,
+   "m": 2,
+   "n": 3,
+   "T": 44,
+   "a_values": [
+    7
+   ],
+   "complete": false,
+   "seconds": 120.0,
+   "nodes": 452608,
+   "stats": {
+    "reps": {
+     "7": {
+      "count": 58,
+      "seconds": 12.75
+     }
+    },
+    "cells": [
+     {
+      "a": 7,
+      "b": 7,
+      "reps_total": 58,
+      "reps_done": 27,
+      "b_sets": 608345,
+      "canonical": 87133,
+      "searched_nodes": 89344,
+      "seconds": 107.29,
+      "done": false
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "incomplete",
+   "minimum": null
+  }
+ },
+ "errors": {},
+ "controls": {
+  "q3_m2_T11": {
+   "q": 3,
+   "m": 2,
+   "n": 3,
+   "T": 11,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 75,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": "no feasible slice sizes",
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 10,
+      "canonical": 6,
+      "searched_nodes": 6,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 44,
+      "canonical": 11,
+      "searched_nodes": 11,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": []
+   },
+   "best_found": null,
+   "statement": "no almost Kakeya set in F_3^3 with at most 11 points",
+   "minimum": null
+  },
+  "q3_m2_T12": {
+   "q": 3,
+   "m": 2,
+   "n": 3,
+   "T": 12,
+   "a_values": null,
+   "complete": true,
+   "seconds": 0.0,
+   "nodes": 120,
+   "stats": {
+    "reps": {
+     "1": "no feasible slice sizes",
+     "2": {
+      "count": 1,
+      "seconds": 0.0
+     },
+     "3": {
+      "count": 2,
+      "seconds": 0.0
+     },
+     "4": {
+      "count": 2,
+      "seconds": 0.0
+     }
+    },
+    "cells": [
+     {
+      "a": 2,
+      "b": 5,
+      "reps_total": 1,
+      "reps_done": 1,
+      "b_sets": 0,
+      "canonical": 0,
+      "searched_nodes": 0,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 10,
+      "canonical": 6,
+      "searched_nodes": 6,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 44,
+      "canonical": 11,
+      "searched_nodes": 11,
+      "seconds": 0.0,
+      "done": true
+     },
+     {
+      "a": 4,
+      "b": 4,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 3,
+      "canonical": 1,
+      "searched_nodes": 12,
+      "seconds": 0.0,
+      "done": true
+     }
+    ],
+    "found_sequence": [
+     12
+    ]
+   },
+   "best_found": 12,
+   "slice_sizes": [
+    4,
+    4,
+    4
+   ],
+   "literal_size": 12,
+   "literal_ok": true,
+   "statement": "found",
+   "minimum": 12
+  }
+ }
+}
