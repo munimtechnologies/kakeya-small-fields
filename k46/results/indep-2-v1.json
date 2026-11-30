@@ -1,0 +1,81 @@
+{
+ "label": "indep-2-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "main": {
+  "m": 3,
+  "n": 4,
+  "T": 22,
+  "a_values": [
+   6
+  ],
+  "rep_range": [
+   0,
+   5
+  ],
+  "stats": {
+   "GL_order": 11232,
+   "orbits": {
+    "6": {
+     "reps": 10,
+     "sizes_sum": 296010,
+     "covered": 296010,
+     "expected": 296010
+    }
+   },
+   "B_tested": 4769050,
+   "covers": 437575,
+   "A_done": [
+    [
+     6,
+     0,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     6,
+     1,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     6,
+     2,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     6,
+     3,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     6,
+     4,
+     [
+      6,
+      7,
+      8
+     ]
+    ]
+   ]
+  },
+  "complete": true,
+  "seconds": 86.3,
+  "found": false,
+  "statement": "no almost Kakeya set in F_3^4 with at most 22 points, smallest slice of size in [6], orbit representatives 0 to 4"
+ },
+ "errors": {}
+}

@@ -1,0 +1,396 @@
+{
+ "label": "indep-1-v1",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "checks": {
+  "m1_T6": {
+   "m": 1,
+   "n": 2,
+   "T": 6,
+   "a_values": null,
+   "rep_range": null,
+   "stats": {
+    "GL_order": 2,
+    "orbits": {
+     "2": {
+      "reps": 1,
+      "sizes_sum": 3,
+      "covered": 3,
+      "expected": 3
+     }
+    },
+    "B_tested": 1,
+    "covers": 1,
+    "A_done": [
+     [
+      2,
+      0,
+      [
+       2
+      ]
+     ]
+    ]
+   },
+   "complete": true,
+   "seconds": 0.0,
+   "found": true,
+   "size": 6,
+   "slice_sizes": [
+    2,
+    2,
+    2
+   ],
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "m1_T5": {
+   "m": 1,
+   "n": 2,
+   "T": 5,
+   "a_values": null,
+   "rep_range": null,
+   "stats": {
+    "GL_order": 2,
+    "orbits": {},
+    "B_tested": 0,
+    "covers": 0,
+    "A_done": []
+   },
+   "complete": true,
+   "seconds": 0.0,
+   "found": false,
+   "statement": "no almost Kakeya set in F_3^2 with at most 5 points"
+  },
+  "m2_T12": {
+   "m": 2,
+   "n": 3,
+   "T": 12,
+   "a_values": null,
+   "rep_range": null,
+   "stats": {
+    "GL_order": 48,
+    "orbits": {
+     "2": {
+      "reps": 1,
+      "sizes_sum": 36,
+      "covered": 36,
+      "expected": 36
+     },
+     "3": {
+      "reps": 2,
+      "sizes_sum": 84,
+      "covered": 84,
+      "expected": 84
+     },
+     "4": {
+      "reps": 2,
+      "sizes_sum": 126,
+      "covered": 126,
+      "expected": 126
+     }
+    },
+    "B_tested": 239,
+    "covers": 55,
+    "A_done": [
+     [
+      2,
+      0,
+      [
+       5
+      ]
+     ],
+     [
+      3,
+      0,
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      3,
+      1,
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      4,
+      0,
+      [
+       4
+      ]
+     ]
+    ]
+   },
+   "complete": true,
+   "seconds": 0.0,
+   "found": true,
+   "size": 12,
+   "slice_sizes": [
+    4,
+    4,
+    4
+   ],
+   "literal_ok": true,
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ]
+  },
+  "m2_T11": {
+   "m": 2,
+   "n": 3,
+   "T": 11,
+   "a_values": null,
+   "rep_range": null,
+   "stats": {
+    "GL_order": 48,
+    "orbits": {
+     "3": {
+      "reps": 2,
+      "sizes_sum": 84,
+      "covered": 84,
+      "expected": 84
+     }
+    },
+    "B_tested": 168,
+    "covers": 54,
+    "A_done": [
+     [
+      3,
+      0,
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      3,
+      1,
+      [
+       3,
+       4
+      ]
+     ]
+    ]
+   },
+   "complete": true,
+   "seconds": 0.0,
+   "found": false,
+   "statement": "no almost Kakeya set in F_3^3 with at most 11 points"
+  }
+ },
+ "main": {
+  "m": 3,
+  "n": 4,
+  "T": 22,
+  "a_values": [
+   3,
+   4,
+   5
+  ],
+  "rep_range": null,
+  "stats": {
+   "GL_order": 11232,
+   "orbits": {
+    "3": {
+     "reps": 2,
+     "sizes_sum": 2925,
+     "covered": 2925,
+     "expected": 2925
+    },
+    "4": {
+     "reps": 3,
+     "sizes_sum": 17550,
+     "covered": 17550,
+     "expected": 17550
+    },
+    "5": {
+     "reps": 5,
+     "sizes_sum": 80730,
+     "covered": 80730,
+     "expected": 80730
+    }
+   },
+   "B_tested": 15244515,
+   "covers": 15759,
+   "A_done": [
+    [
+     3,
+     0,
+     [
+      9
+     ]
+    ],
+    [
+     3,
+     1,
+     [
+      9
+     ]
+    ],
+    [
+     4,
+     0,
+     [
+      7,
+      8,
+      9
+     ]
+    ],
+    [
+     4,
+     1,
+     [
+      7,
+      8,
+      9
+     ]
+    ],
+    [
+     4,
+     2,
+     [
+      7,
+      8,
+      9
+     ]
+    ],
+    [
+     5,
+     0,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     5,
+     1,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     5,
+     2,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     5,
+     3,
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     5,
+     4,
+     [
+      6,
+      7,
+      8
+     ]
+    ]
+   ]
+  },
+  "complete": true,
+  "seconds": 51.8,
+  "found": false,
+  "statement": "no almost Kakeya set in F_3^4 with at most 22 points, smallest slice of size in [3, 4, 5]"
+ },
+ "errors": {}
+}
