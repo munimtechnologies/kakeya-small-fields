@@ -2,18 +2,22 @@
 # Copyright 2026 MV2 of Munim, Inc. (mv2@munimtech.com)
 # Made with AI agents working in MV2's name. Not yet checked by a human mathematician.
 """Re-checks what k51/RESULT.md states from the stored gate outputs k51/results/g1-v1.json
-... g7-v1.json and k50/results/exact-b-v1.json:
+... g9-v1.json and k50/results/exact-b-v1.json:
   * every run used the exact50.py in this repository (SHA-256) and passed the controls; g1
-    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g7)
-    reproduced cell (6,6) exactly (all 27 units; g6 and g7 with every unit cut into K = 2);
+    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g9)
+    reproduced cell (6,6) exactly (all 27 units; g6-g9 with every unit cut into K = 2);
   * every recorded unit's first slice A is the representative of that index, recomputed here
     with exact50.reps_with_zero, and no unit found a set;
   * only finished units are counted (partial or open ones never are); in the split runner
-    (g6, g7: par52) every finished unit's sub-units agreed and no unit was inconsistent;
+    (g6-g9: par52) every finished unit's sub-units agreed and no unit was inconsistent;
   * cells (6,9), (7,7), (7,8), (7,9) and (8,8) are complete, so with k50 part a: an almost
     Kakeya set in F_5^3 with at most 44 points has exactly 44 points and slices of sizes
-    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell; after g7, representatives
-    0-13 and 17 of its 116 are finished."""
+    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell; after g9, representatives
+    0-30 and 41-57 of its 116 are finished (48 of 116);
+  * cell (6,9) is now stored per unit for all 27 representatives (g8: 0-10, g1: 11-26); its
+    per-unit total is 5630130 / 625570, and k50's stored "reps 0-10" total exceeds g8's
+    per-unit sum of representatives 0-10 by exactly 86165 / 11165 (the partial count of
+    representative 11 that k50's timed-out run kept; see ../k52/RESULT.md)."""
 import hashlib
 import json
 import os
@@ -28,9 +32,9 @@ for _p in (_HERE, _K50):
 
 import exact50 as E  # noqa: E402
 
-RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1")
-PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1")
-SPLIT = ("g6-v1", "g7-v1")
+RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1")
+PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1")
+SPLIT = ("g6-v1", "g7-v1", "g8-v1", "g9-v1")
 
 
 def load(path):
@@ -129,13 +133,34 @@ class TestK51Results(unittest.TestCase):
         for r in self.runs.values():
             for u in r["units"]:
                 done.setdefault((u["a"], u["b"]), set()).add(u["rep"])
-        self.assertEqual(set(range(11)) | done[(6, 9)], set(range(27)))
+        self.assertEqual(done[(6, 9)], set(range(27)))  # now per unit, without k50's total
         self.assertEqual(done[(7, 7)], set(range(58)))
         self.assertEqual(done[(7, 8)], set(range(58)))
         self.assertEqual(done[(7, 9)], set(range(58)))
         self.assertEqual(done[(8, 8)], set(range(116)))
-        # The only open cell after g1-g7 (finished representatives so far):
-        self.assertEqual(done[(8, 9)], set(range(14)) | {17})
+        # The only open cell after g1-g9 (finished representatives so far):
+        self.assertEqual(done[(8, 9)], set(range(31)) | set(range(41, 58)))
+        self.assertEqual(len(done[(8, 9)]), 48)
+
+    def test_cell_69_per_unit(self):
+        g8 = [u for u in self.runs["g8-v1"]["units"] if (u["a"], u["b"]) == (6, 9)]
+        g1 = [u for u in self.runs["g1-v1"]["units"] if (u.get("a"), u.get("b")) == (6, 9)]
+        self.assertEqual(sorted(u["rep"] for u in g8), list(range(11)))
+        self.assertEqual(sorted(u["rep"] for u in g1), list(range(11, 27)))
+        s010 = (sum(u["b_sets"] for u in g8), sum(u["canonical"] for u in g8))
+        self.assertEqual(s010, (2643471, 293719))
+        tot = (s010[0] + sum(u["b_sets"] for u in g1), s010[1] + sum(u["canonical"] for u in g1))
+        self.assertEqual(tot, (5630130, 625570))
+        c69 = {(c["a"], c["b"]): c for c in self.k50b["parts"]["a6"]["stats"]["cells"]}[(6, 9)]
+        self.assertEqual((c69["b_sets"] - s010[0], c69["canonical"] - s010[1]), (86165, 11165))
+        rep11 = [u for u in g1 if u["rep"] == 11][0]
+        self.assertEqual((rep11["b_sets"], rep11["canonical"]), (196092, 21788))
+        v = self.runs["g8-v1"]["vs_indep_69"]
+        self.assertEqual(v["mismatches"], [])
+        self.assertEqual(len(v["rows"]), 11)
+        self.assertTrue(v["totals_equal"])
+        self.assertEqual(v["main_total_per_unit"], [5630130, 625570])
+        self.assertEqual(v["distinct_orbits_main"], 27)
 
 
 if __name__ == "__main__":

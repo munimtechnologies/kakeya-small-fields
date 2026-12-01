@@ -27,8 +27,15 @@ p1-v1 (par53, six worker processes):
     exact50.search keeps the counts of the unit it was in when time ran out, while "reps_done"
     stays 11; g1 then ran representative 11 in full.  So the stored main total counts part of
     representative 11 twice.  Checked here: the excess is positive and below the full count of
-    representative 11 (196092 / 21788, equal in both programs).  This is bookkeeping, not a
-    per-orbit check of reps 0-10; k51 run g8 re-runs them per unit for that."""
+    representative 11 (196092 / 21788, equal in both programs).
+
+Added 2026-12-01 (k51 run g8-v1, main program, representatives 0-10 of (6,9) stored per unit):
+  * all 27 orbits of cell (6,9) now have per-unit counts from the main program (g8 + g1), one
+    unit per orbit, and every one equals p1's count for that orbit; the per-unit total equals
+    p1's 5630130 / 625570;
+  * k50's stored "reps 0-10" total minus g8's per-unit sum of representatives 0-10 is exactly
+    86165 / 11165, the excess found above: the explanation is now checked directly.
+  * In all, 143 orbits (27 + 58 + 58) are compared one by one and all six cell totals agree."""
 import hashlib
 import json
 import os
@@ -205,6 +212,33 @@ class TestK52Results(unittest.TestCase):
         self.assertEqual(rep11[1], (196092, 21788))
         self.assertEqual(ind[(6, 9)][rep11[0]], rep11[1])
         self.assertTrue(0 < excess[0] < rep11[1][0] and 0 < excess[1] < rep11[1][1])
+
+    # ---------------- g8 closes cell (6,9) orbit by orbit ----------------
+    def test_g8_closes_69(self):
+        p = self.p1
+        ind = {u["orbit_key"]: (u["b_sets"], u["canonical"]) for u in p["units"]
+               if (u["a"], u["b"]) == (6, 9)}
+        g8 = load(os.path.join(_ROOT, "k51", "results", "g8-v1.json"))
+        g1 = load(os.path.join(_ROOT, "k51", "results", "g1-v1.json"))
+        u8 = [u for u in g8["units"] if (u.get("a"), u.get("b")) == (6, 9)]
+        u1 = [u for u in g1["units"] if (u.get("a"), u.get("b")) == (6, 9)]
+        self.assertEqual(sorted(u["rep"] for u in u8), list(range(11)))
+        self.assertEqual(sorted(u["rep"] for u in u1), list(range(11, 27)))
+        seen = {}
+        for u in u8 + u1:
+            self.assertEqual(u.get("status", "done"), "done")
+            k = self.key(I.main_mask_to_rep(self.geo, u["A"]))
+            self.assertNotIn(k, seen, u["rep"])
+            seen[k] = (u["b_sets"], u["canonical"])
+            self.assertEqual(seen[k], ind[k], (u["rep"], k))
+        self.assertEqual(len(seen), 27)
+        tot = (sum(v[0] for v in seen.values()), sum(v[1] for v in seen.values()))
+        self.assertEqual(tot, (p["cells"]["6,9"]["b_sets"], p["cells"]["6,9"]["canonical"]))
+        self.assertEqual(tot, (5630130, 625570))
+        k50 = load(os.path.join(_ROOT, "k50", "results", "exact-b-v1.json"))
+        c69 = {(c["a"], c["b"]): c for c in k50["parts"]["a6"]["stats"]["cells"]}[(6, 9)]
+        s010 = (sum(u["b_sets"] for u in u8), sum(u["canonical"] for u in u8))
+        self.assertEqual((c69["b_sets"] - s010[0], c69["canonical"] - s010[1]), (86165, 11165))
 
 
 if __name__ == "__main__":
