@@ -32,6 +32,10 @@ unit counts as finished only if all K sub-units finished, report identical total
 shares add up to the canonical count. Each par52 batch re-runs cell (6,6) cut into K = 2 and
 must again reproduce 11856 / 1976.
 
+From g12 on, a batch whose main units finish early hands the rest of its window to the
+independent program (../k52/fill53.py), which runs its own units and compares them orbit by
+orbit with this program's stored results. That part imports nothing from k50/k51.
+
 | run | what | status |
 |---|---|---|
 | g1-v1 (gate) | controls; reproduce k50's counts for cells (6,6), (6,7) exactly; (6,9) reps 11-26; then (7,7) | done: all passed, (6,9) and (7,7) complete, nothing found |
@@ -43,8 +47,10 @@ must again reproduce 11856 / 1976.
 | g7-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 1-40 as whole units | done: (6,6) reproduced, 14 more (8,9) units, nothing found |
 | g8-v1 (gate, par52) | (6,6) split K = 2; (6,9) reps 0-10 per unit (for the orbit-by-orbit check with k52); (8,9) reps 14-16, 18-40 | done: (6,9) 0-10 all equal to the independent program orbit by orbit, 16 more (8,9) units, nothing found |
 | g9-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 41-80 | done: 17 more (8,9) units, nothing found |
-| g10-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 31-40, 58-87; 520 s window | filed 2026-12-01 |
-| g11-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 88-115; 520 s window | filed 2026-12-01 |
+| g10-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 31-40, 58-87; 520 s window | done: 23 more (8,9) units, nothing found |
+| g11-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 88-115; 520 s window | done: 20 more (8,9) units, nothing found |
+| g12-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 71-83; 490 s main window; then k52 on (7,9) orbits 0-28 | filed 2026-12-01 |
+| g13-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 84-87, 108-115; 490 s main window; then k52 on (7,9) orbits 29-57 | filed 2026-12-01 |
 | full (compete lane) | all nine cells, 4 workers | filed 2026-11-30, never started |
 
 A cell is finished when the union of finished units (any run) covers every representative.
@@ -99,22 +105,32 @@ that program is k52/indep52.py (see ../k52/RESULT.md).
   133.3 s, 2266.5 s of worker time; 532341-539496 admissible second slices, 59149-59944
   canonical). 58-63 were cut off (partial, not counted); 64-80 never started. No errors, no
   inconsistent unit. Nothing found.
+- **g10-v1** (520.1 s, 6 workers, par52, pool up in 0.17 s): controls passed; (6,6) reproduced
+  with K = 2. (8,9) representatives **31-40 and 58-70 finished** (23 units, 72.6-188.9 s each,
+  mean 104.7 s, 2408.1 s of worker time; 528453-553104 admissible second slices, 58717-61456
+  canonical). 71-76 were cut off (partial, not counted); 77-87 never started. No errors, no
+  inconsistent unit. Nothing found.
+- **g11-v1** (520.2 s, 6 workers, par52, pool up in 0.22 s): controls passed; (6,6) reproduced
+  with K = 2. (8,9) representatives **88-107 finished** (20 units, 105.1-162.9 s each, mean
+  130.7 s, 2614.8 s of worker time; 529551-542808 admissible second slices, 58839-60312
+  canonical). 108-113 were cut off (partial, not counted); 114-115 never started. No errors,
+  no inconsistent unit. Nothing found.
 
 **What is now proved (one program, not human-checked):** with k50 part a, an almost Kakeya
 set in F_5^3 with at most 44 points must have **exactly 44 points and slices of sizes
 8, 9, 9, 9, 9** (every cell except (8,9) is complete and empty). Only cell (8,9) is open:
-**48 of 116 representatives finished** (0-30 and 41-57), none containing such a set.
-Left: 31-40 and 58-115 (68 representatives).
+**91 of 116 representatives finished** (0-70 and 88-107), none containing such a set.
+Left: 71-87 and 108-115 (25 representatives), filed as g12 (13) and g13 (12).
 
-The independent program (k52) has covered cells (6,6), (6,7), (6,8), (6,9), (7,7), (7,8) and,
-with g8, agrees **orbit by orbit on all 143 orbits** of the cells the main program stored per
-unit ((6,9): 27, (7,7): 58, (7,8): 58), with all six cell totals equal; see ../k52/RESULT.md.
+The independent program (k52) has covered cells (6,6), (6,7), (6,8), (6,9), (7,7), (7,8) and
+agrees **orbit by orbit on all 143 orbits** of the cells the main program stored per unit
+((6,9): 27, (7,7): 58, (7,8): 58), with all six cell totals equal; see ../k52/RESULT.md.
 
-Cost of an (8,9) unit at the gate: g7-g9 measured 99.6-226 s per whole unit (means 135, 130,
-133 s). With six workers a 460 s window finished 16-17 units; the rest of the window goes to
-units cut off at the deadline (5-6 per batch, never counted). g10/g11 try a 520 s window
-(hard stop 550 s, inside the gate's 600 s per entry). About 68 units remain: roughly four more
-batches.
+Cost of an (8,9) unit at the gate: g7-g11 measured 72.6-226 s per whole unit (means 135, 130,
+133, 105, 131 s). With six workers a 460 s window finished 16-17 units and a 520 s window
+20-23; the rest of each window goes to units cut off at the deadline (never counted). With 12-13
+units per batch, g12 and g13 should finish their main units in roughly 300-450 s, which is why
+the remaining time is handed to the independent program.
 
 ## Predictions (written 2026-11-30 before any k51 run) and grades
 
@@ -159,11 +175,25 @@ batches.
 - Calibration: the throughput estimates were right this time (16 and 17 units against the
   12-18 and 14-20 ranges), after earlier runs where they were too low.
 
-## Predictions for g10/g11 (written 2026-12-01 before they run)
+## Predictions for g10/g11 (written 2026-12-01 before they ran) and grades
 
 - Both pools start, controls pass, (6,6) reproduces with K = 2, and each entry finishes
-  inside the gate's 600 s: 90%.
-- g10: at least 17 (8,9) units finish: 65%; at least 22: 15%.
-- g11: at least 17 (8,9) units finish: 65%; at least 22: 15%.
-- Mean cost per (8,9) unit stays within 110-160 s: 80%.
-- No set with at most 44 points turns up in g10 or g11: 90%.
+  inside the gate's 600 s: 90%. **Held** (520.1 s and 520.2 s).
+- g10: at least 17 (8,9) units finish: 65%. **Held** (23). At least 22: 15%. **Held.**
+- g11: at least 17 (8,9) units finish: 65%. **Held** (20). At least 22: 15%. **Failed.**
+- Mean cost per (8,9) unit stays within 110-160 s: 80%. **Failed for g10** (104.7 s: its
+  representatives 31-40 and 63-65 were cheaper than any batch so far); held for g11 (130.7 s).
+- No set with at most 44 points turns up in g10 or g11: 90%. **Held.**
+- Calibration: the miss was on the cheap side. Costs per representative vary about 2.6-fold
+  (72.6-188.9 s within g10 alone), so a batch mean is less predictable than the count of units.
+
+## Predictions for g12/g13 (written 2026-12-01 before they run)
+
+- Both pools start, controls pass, (6,6) reproduces with K = 2, and each entry finishes
+  inside the gate's 600 s: 88% (each test now runs two pools in a row).
+- g12 finishes all 13 of its (8,9) representatives: 75%. g13 finishes all 12: 78%.
+  Both, so that **cell (8,9) and with it the main program's search are complete**: 60%.
+- No set with at most 44 points turns up in g12 or g13: 92%.
+- At least one batch hands 90 s or more to the independent program: 70%; together they
+  finish at least 6 (7,9) orbits of k52: 50%; every finished k52 (7,9) orbit equals the main
+  program's counts for that orbit: 95% (given it finishes any).

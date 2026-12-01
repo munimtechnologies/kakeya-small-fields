@@ -2,18 +2,20 @@
 # Copyright 2026 MV2 of Munim, Inc. (mv2@munimtech.com)
 # Made with AI agents working in MV2's name. Not yet checked by a human mathematician.
 """Re-checks what k51/RESULT.md states from the stored gate outputs k51/results/g1-v1.json
-... g9-v1.json and k50/results/exact-b-v1.json:
+... g11-v1.json and k50/results/exact-b-v1.json:
   * every run used the exact50.py in this repository (SHA-256) and passed the controls; g1
-    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g9)
-    reproduced cell (6,6) exactly (all 27 units; g6-g9 with every unit cut into K = 2);
+    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g11)
+    reproduced cell (6,6) exactly (all 27 units; g6-g11 with every unit cut into K = 2);
   * every recorded unit's first slice A is the representative of that index, recomputed here
     with exact50.reps_with_zero, and no unit found a set;
   * only finished units are counted (partial or open ones never are); in the split runner
-    (g6-g9: par52) every finished unit's sub-units agreed and no unit was inconsistent;
+    (g6-g11: par52) every finished unit's sub-units agreed and no unit was inconsistent;
   * cells (6,9), (7,7), (7,8), (7,9) and (8,8) are complete, so with k50 part a: an almost
     Kakeya set in F_5^3 with at most 44 points has exactly 44 points and slices of sizes
-    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell; after g9, representatives
-    0-30 and 41-57 of its 116 are finished (48 of 116);
+    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell; after g11, representatives
+    0-70 and 88-107 of its 116 are finished (91 of 116);
+  * g10 finished 23 (8,9) units (31-40, 58-70; 2408.1 s of worker time) and g11 finished 20
+    (88-107; 2614.79 s);
   * cell (6,9) is now stored per unit for all 27 representatives (g8: 0-10, g1: 11-26); its
     per-unit total is 5630130 / 625570, and k50's stored "reps 0-10" total exceeds g8's
     per-unit sum of representatives 0-10 by exactly 86165 / 11165 (the partial count of
@@ -32,9 +34,10 @@ for _p in (_HERE, _K50):
 
 import exact50 as E  # noqa: E402
 
-RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1")
-PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1")
-SPLIT = ("g6-v1", "g7-v1", "g8-v1", "g9-v1")
+RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1",
+        "g10-v1", "g11-v1")
+PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1", "g8-v1", "g9-v1", "g10-v1", "g11-v1")
+SPLIT = ("g6-v1", "g7-v1", "g8-v1", "g9-v1", "g10-v1", "g11-v1")
 
 
 def load(path):
@@ -138,9 +141,19 @@ class TestK51Results(unittest.TestCase):
         self.assertEqual(done[(7, 8)], set(range(58)))
         self.assertEqual(done[(7, 9)], set(range(58)))
         self.assertEqual(done[(8, 8)], set(range(116)))
-        # The only open cell after g1-g9 (finished representatives so far):
-        self.assertEqual(done[(8, 9)], set(range(31)) | set(range(41, 58)))
-        self.assertEqual(len(done[(8, 9)]), 48)
+        # The only open cell after g1-g11 (finished representatives so far):
+        self.assertEqual(done[(8, 9)], set(range(71)) | set(range(88, 108)))
+        self.assertEqual(len(done[(8, 9)]), 91)
+
+    def test_g10_g11_batches(self):
+        g10 = [u for u in self.runs["g10-v1"]["units"] if (u["a"], u["b"]) == (8, 9)]
+        g11 = [u for u in self.runs["g11-v1"]["units"] if (u["a"], u["b"]) == (8, 9)]
+        self.assertEqual(sorted(u["rep"] for u in g10), list(range(31, 41)) + list(range(58, 71)))
+        self.assertEqual(sorted(u["rep"] for u in g11), list(range(88, 108)))
+        self.assertAlmostEqual(sum(u["seconds"] for u in g10), 2408.1, places=1)
+        self.assertAlmostEqual(sum(u["seconds"] for u in g11), 2614.79, places=1)
+        for name in ("g10-v1", "g11-v1"):
+            self.assertLessEqual(self.runs[name]["seconds"], 550.0, name)
 
     def test_cell_69_per_unit(self):
         g8 = [u for u in self.runs["g8-v1"]["units"] if (u["a"], u["b"]) == (6, 9)]

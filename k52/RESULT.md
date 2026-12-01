@@ -30,6 +30,12 @@ par53.py (added 2026-12-01) runs indep52.run_rep unchanged as parallel work unit
 orbit), like k51's par51. gate_p1_v1.py is the gate script that produced results/p1-v1.json
 (it ran at the publish gate as test_k52_p1.py; renamed so the gate does not run it again).
 
+fill53.py (added 2026-12-01, run 20261201T232301Z) runs par53 in the time a k51 gate batch
+leaves over (only if at least 90 s are left) and compares each finished unit with the main
+program's stored per-unit results by orbit key. It reads the main program's result files only;
+it imports no k50/k51 code. A main orbit stored twice with different counts counts as a
+disagreement too.
+
 ## Runs
 
 | run | what | status |
@@ -37,6 +43,8 @@ orbit), like k51's par51. gate_p1_v1.py is the gate script that produced results
 | i1-v1 (gate) | controls (F_3^3: 11 none, 12 found; F_5^2: 14 none, 15 found); Burnside orbit counts; own orbit counts; cell (6,6) counts and search; cell (6,7) as far as time allows | done 2026-11-30: everything passed, see below |
 | p1-v1 (gate, par53) | controls; cells (6,6), (6,7), (7,7), (6,8), (6,9), (7,8) in parallel, compared orbit by orbit with the main program | done 2026-12-01: all six cells complete, nothing found; one total check failed on the main side's bookkeeping, explained and then checked directly (below) |
 | (main program) k51 g8-v1 | (6,9) representatives 0-10 re-run as stored per-unit results | done 2026-12-01: all 27 orbits of (6,9) now equal one by one, totals equal |
+| g12-v1-k52 (fill, in k51 g12) | cell (7,9), own orbits 0-28, in whatever time g12 leaves | filed 2026-12-01 |
+| g13-v1-k52 (fill, in k51 g13) | cell (7,9), own orbits 29-57, in whatever time g13 leaves | filed 2026-12-01 |
 
 ## Results (re-checked by test_k52_results.py from results/ and ../k51/results/)
 
@@ -101,10 +109,16 @@ orbit), like k51's par51. gate_p1_v1.py is the gate script that produced results
 - Not predicted: the (6,9) total check failing on the main side's bookkeeping.
 - Calibration: underconfident again on throughput (six workers did 2157 s of work in 368 s).
 
+## Predictions for the g12/g13 fill (written 2026-12-01; also listed in ../k51/RESULT.md)
+
+- At least one of the two batches leaves 90 s or more for the fill: 70%.
+- Together they finish at least 6 (7,9) orbits: 50%.
+- Every finished (7,9) orbit equals the main program's counts for that orbit: 95%.
+
 ## Plan
 
 Left for the independent program: cells (7,9) (58 orbits), (8,8) (116) and (8,9) (116), the
 heavy ones (roughly 5000, 6500 and 22000 s of worker time at indep52's speed), each compared
-orbit by orbit with k51's stored units. They start once the main program's cell (8,9) is
-complete (about four more gate batches). Dvir's 45 is called the minimum in F_5^3 only when
-both programs have covered every cell and agree.
+orbit by orbit with k51's stored units. (7,9) starts in the spare time of k51's last two
+batches; full k52 batches follow once the main program's cell (8,9) is complete. Dvir's 45 is
+called the minimum in F_5^3 only when both programs have covered every cell and agree.
