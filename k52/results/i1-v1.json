@@ -1,0 +1,842 @@
+{
+ "label": "i1-v1",
+ "program": "k52/indep52.py",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "errors": {},
+ "controls": {
+  "q3_m2_T11": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null,
+   "cells": [
+    {
+     "a": 3,
+     "b": 3,
+     "b_sets": 10,
+     "canonical": 6,
+     "found": 0
+    },
+    {
+     "a": 3,
+     "b": 4,
+     "b_sets": 44,
+     "canonical": 11,
+     "found": 0
+    }
+   ]
+  },
+  "q3_m2_T12": {
+   "complete": true,
+   "best": 12,
+   "literal_ok": true,
+   "cells": [
+    {
+     "a": 2,
+     "b": 5,
+     "b_sets": 0,
+     "canonical": 0,
+     "found": 0
+    },
+    {
+     "a": 3,
+     "b": 3,
+     "b_sets": 10,
+     "canonical": 6,
+     "found": 0
+    },
+    {
+     "a": 3,
+     "b": 4,
+     "b_sets": 44,
+     "canonical": 11,
+     "found": 0
+    },
+    {
+     "a": 4,
+     "b": 4,
+     "b_sets": 76,
+     "canonical": 19,
+     "found": 13
+    }
+   ]
+  },
+  "q5_m1_T14": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null,
+   "cells": [
+    {
+     "a": 2,
+     "b": 3,
+     "b_sets": 3,
+     "canonical": 1,
+     "found": 0
+    }
+   ]
+  },
+  "q5_m1_T15": {
+   "complete": true,
+   "best": 15,
+   "literal_ok": true,
+   "cells": [
+    {
+     "a": 2,
+     "b": 3,
+     "b_sets": 3,
+     "canonical": 1,
+     "found": 0
+    },
+    {
+     "a": 3,
+     "b": 3,
+     "b_sets": 6,
+     "canonical": 2,
+     "found": 1
+    }
+   ]
+  }
+ },
+ "group_order": 12000,
+ "burnside": {
+  "6": 27,
+  "7": 58,
+  "8": 116
+ },
+ "burnside_seconds": 0.42,
+ "orbit_reps": {
+  "6": 27,
+  "7": 58,
+  "seconds_7": 1.84,
+  "8": 116,
+  "seconds_8": 4.43
+ },
+ "cells": {
+  "6,6": {
+   "a": 6,
+   "b": 6,
+   "complete": true,
+   "reps_done": 27,
+   "b_sets": 11856,
+   "canonical": 1976,
+   "found": [],
+   "per_orbit": [
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "orbit_key": 63,
+     "b_sets": 7500,
+     "canonical": 1250
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "orbit_key": 111,
+     "b_sets": 336,
+     "canonical": 56
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      10
+     ],
+     "orbit_key": 1071,
+     "b_sets": 246,
+     "canonical": 41
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      11
+     ],
+     "orbit_key": 1086,
+     "b_sets": 204,
+     "canonical": 34
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      20
+     ],
+     "orbit_key": 1505,
+     "b_sets": 168,
+     "canonical": 28
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      23
+     ],
+     "orbit_key": 1512,
+     "b_sets": 666,
+     "canonical": 111
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "orbit_key": 231,
+     "b_sets": 750,
+     "canonical": 125
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "orbit_key": 235,
+     "b_sets": 90,
+     "canonical": 15
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      10
+     ],
+     "orbit_key": 1127,
+     "b_sets": 186,
+     "canonical": 31
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "orbit_key": 1134,
+     "b_sets": 204,
+     "canonical": 34
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      12
+     ],
+     "orbit_key": 1145,
+     "b_sets": 120,
+     "canonical": 20
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      15
+     ],
+     "orbit_key": 1131,
+     "b_sets": 150,
+     "canonical": 25
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      16
+     ],
+     "orbit_key": 1253,
+     "b_sets": 168,
+     "canonical": 28
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      17
+     ],
+     "orbit_key": 3118,
+     "b_sets": 72,
+     "canonical": 12
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      21
+     ],
+     "orbit_key": 1254,
+     "b_sets": 342,
+     "canonical": 57
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      24
+     ],
+     "orbit_key": 1265,
+     "b_sets": 174,
+     "canonical": 29
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      11
+     ],
+     "orbit_key": 1146,
+     "b_sets": 0,
+     "canonical": 0
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      13
+     ],
+     "orbit_key": 1133,
+     "b_sets": 30,
+     "canonical": 5
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      15
+     ],
+     "orbit_key": 3115,
+     "b_sets": 36,
+     "canonical": 6
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      16
+     ],
+     "orbit_key": 3125,
+     "b_sets": 72,
+     "canonical": 12
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      18
+     ],
+     "orbit_key": 3117,
+     "b_sets": 6,
+     "canonical": 1
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      21
+     ],
+     "orbit_key": 1258,
+     "b_sets": 54,
+     "canonical": 9
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      23
+     ],
+     "orbit_key": 1257,
+     "b_sets": 54,
+     "canonical": 9
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      24
+     ],
+     "orbit_key": 33877,
+     "b_sets": 42,
+     "canonical": 7
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      11,
+      17
+     ],
+     "orbit_key": 3188,
+     "b_sets": 24,
+     "canonical": 4
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      11,
+      18
+     ],
+     "orbit_key": 33881,
+     "b_sets": 6,
+     "canonical": 1
+    },
+    {
+     "rep": [
+      0,
+      1,
+      5,
+      6,
+      13,
+      23
+     ],
+     "orbit_key": 3238,
+     "b_sets": 156,
+     "canonical": 26
+    }
+   ],
+   "seconds": 1.91
+  },
+  "6,7": {
+   "a": 6,
+   "b": 7,
+   "complete": true,
+   "reps_done": 27,
+   "b_sets": 150010,
+   "canonical": 21430,
+   "found": [],
+   "per_orbit": [
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "orbit_key": 63,
+     "b_sets": 43750,
+     "canonical": 6250
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "orbit_key": 111,
+     "b_sets": 6384,
+     "canonical": 912
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      10
+     ],
+     "orbit_key": 1071,
+     "b_sets": 5264,
+     "canonical": 752
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      11
+     ],
+     "orbit_key": 1086,
+     "b_sets": 4375,
+     "canonical": 625
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      20
+     ],
+     "orbit_key": 1505,
+     "b_sets": 4830,
+     "canonical": 690
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      23
+     ],
+     "orbit_key": 1512,
+     "b_sets": 8225,
+     "canonical": 1175
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "orbit_key": 231,
+     "b_sets": 10738,
+     "canonical": 1534
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "orbit_key": 235,
+     "b_sets": 3913,
+     "canonical": 559
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      10
+     ],
+     "orbit_key": 1127,
+     "b_sets": 5481,
+     "canonical": 783
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "orbit_key": 1134,
+     "b_sets": 5089,
+     "canonical": 727
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      12
+     ],
+     "orbit_key": 1145,
+     "b_sets": 3752,
+     "canonical": 536
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      15
+     ],
+     "orbit_key": 1131,
+     "b_sets": 3997,
+     "canonical": 571
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      16
+     ],
+     "orbit_key": 1253,
+     "b_sets": 4333,
+     "canonical": 619
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      17
+     ],
+     "orbit_key": 3118,
+     "b_sets": 3185,
+     "canonical": 455
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      21
+     ],
+     "orbit_key": 1254,
+     "b_sets": 7322,
+     "canonical": 1046
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      24
+     ],
+     "orbit_key": 1265,
+     "b_sets": 4403,
+     "canonical": 629
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      11
+     ],
+     "orbit_key": 1146,
+     "b_sets": 1659,
+     "canonical": 237
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      13
+     ],
+     "orbit_key": 1133,
+     "b_sets": 2016,
+     "canonical": 288
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      15
+     ],
+     "orbit_key": 3115,
+     "b_sets": 1540,
+     "canonical": 220
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      16
+     ],
+     "orbit_key": 3125,
+     "b_sets": 2758,
+     "canonical": 394
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      18
+     ],
+     "orbit_key": 3117,
+     "b_sets": 1764,
+     "canonical": 252
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      21
+     ],
+     "orbit_key": 1258,
+     "b_sets": 3647,
+     "canonical": 521
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      23
+     ],
+     "orbit_key": 1257,
+     "b_sets": 2478,
+     "canonical": 354
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      24
+     ],
+     "orbit_key": 33877,
+     "b_sets": 2023,
+     "canonical": 289
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      11,
+      17
+     ],
+     "orbit_key": 3188,
+     "b_sets": 2261,
+     "canonical": 323
+    },
+    {
+     "rep": [
+      0,
+      1,
+      2,
+      5,
+      11,
+      18
+     ],
+     "orbit_key": 33881,
+     "b_sets": 1344,
+     "canonical": 192
+    },
+    {
+     "rep": [
+      0,
+      1,
+      5,
+      6,
+      13,
+      23
+     ],
+     "orbit_key": 3238,
+     "b_sets": 3479,
+     "canonical": 497
+    }
+   ],
+   "seconds": 16.0
+  }
+ },
+ "seconds": 25.3
+}
