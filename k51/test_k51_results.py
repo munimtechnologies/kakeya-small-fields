@@ -2,17 +2,18 @@
 # Copyright 2026 MV2 of Munim, Inc. (mv2@munimtech.com)
 # Made with AI agents working in MV2's name. Not yet checked by a human mathematician.
 """Re-checks what k51/RESULT.md states from the stored gate outputs k51/results/g1-v1.json
-... g6-v1.json and k50/results/exact-b-v1.json:
+... g7-v1.json and k50/results/exact-b-v1.json:
   * every run used the exact50.py in this repository (SHA-256) and passed the controls; g1
-    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g6)
-    reproduced cell (6,6) exactly (all 27 units; g6 with every unit cut into K = 2 sub-units);
+    reproduced k50's counts for cells (6,6) and (6,7) exactly, and every parallel run (g3-g7)
+    reproduced cell (6,6) exactly (all 27 units; g6 and g7 with every unit cut into K = 2);
   * every recorded unit's first slice A is the representative of that index, recomputed here
     with exact50.reps_with_zero, and no unit found a set;
   * only finished units are counted (partial or open ones never are); in the split runner
-    (g6, par52) every finished unit's sub-units agreed and no unit was inconsistent;
+    (g6, g7: par52) every finished unit's sub-units agreed and no unit was inconsistent;
   * cells (6,9), (7,7), (7,8), (7,9) and (8,8) are complete, so with k50 part a: an almost
     Kakeya set in F_5^3 with at most 44 points has exactly 44 points and slices of sizes
-    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell."""
+    8, 9, 9, 9, 9 (cell (8,9)), which is the only open cell; after g7, representatives
+    0-13 and 17 of its 116 are finished."""
 import hashlib
 import json
 import os
@@ -27,8 +28,9 @@ for _p in (_HERE, _K50):
 
 import exact50 as E  # noqa: E402
 
-RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1")
-PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1")
+RUNS = ("g1-v1", "g2-v1", "g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1")
+PARALLEL = ("g3-v1", "g4-v1", "g5-v1", "g6-v1", "g7-v1")
+SPLIT = ("g6-v1", "g7-v1")
 
 
 def load(path):
@@ -73,26 +75,33 @@ class TestK51Results(unittest.TestCase):
             self.assertEqual(rr["units"], 27, name)
             self.assertEqual((rr["b_sets"], rr["canonical"]), (11856, 1976), name)
             self.assertEqual(rr["found"], 0, name)
-        g6 = self.runs["g6-v1"]
-        self.assertEqual(g6["runner"], "par52")
-        self.assertEqual(g6["reproduction"]["6,6"]["K"], 2)
-        self.assertEqual(g6["inconsistent"], [])
-        self.assertEqual(g6["sub_found"], [])
+        for name in SPLIT:
+            r = self.runs[name]
+            self.assertEqual(r["runner"], "par52", name)
+            self.assertEqual(r["reproduction"]["6,6"]["K"], 2, name)
+            self.assertEqual(r["inconsistent"], [], name)
+            self.assertEqual(r["sub_found"], [], name)
         self.assertEqual({a: len(R) for a, R in self.reps.items()}, {6: 27, 7: 58, 8: 116})
 
     def test_split_units_agree(self):
-        g6 = self.runs["g6-v1"]
-        subs = {}
-        for s in g6["subs"]:
-            if s.get("status") == "done":
-                subs.setdefault((s["a"], s["b"], s["rep"]), []).append(s)
-        for u in g6["units"]:
-            lst = subs[(u["a"], u["b"], u["rep"])]
-            self.assertEqual(sorted(s["k"] for s in lst), list(range(u["K"])))
-            for s in lst:
-                self.assertEqual((s["b_sets"], s["canonical"]), (u["b_sets"], u["canonical"]))
-                self.assertEqual(s["A"], u["A"])
-            self.assertEqual(sum(s["mine"] for s in lst), u["canonical"])
+        for name in SPLIT:
+            r = self.runs[name]
+            subs = {}
+            for s in r["subs"]:
+                if s.get("status") == "done":
+                    subs.setdefault((s["a"], s["b"], s["rep"]), []).append(s)
+            for u in r["units"]:
+                lst = subs[(u["a"], u["b"], u["rep"])]
+                self.assertEqual(sorted(s["k"] for s in lst), list(range(u["K"])), name)
+                for s in lst:
+                    self.assertEqual((s["b_sets"], s["canonical"]), (u["b_sets"], u["canonical"]))
+                    self.assertEqual(s["A"], u["A"])
+                self.assertEqual(sum(s["mine"] for s in lst), u["canonical"], name)
+            # a unit with an unfinished sub-unit is never in "units"
+            done_keys = {(u["a"], u["b"], u["rep"]) for u in r["units"]}
+            for s in r["subs"]:
+                if s.get("status") != "done" and s["K"] == 1:
+                    self.assertNotIn((s["a"], s["b"], s["rep"]), done_keys, name)
 
     def test_units_are_the_representatives(self):
         for name, r in self.runs.items():
@@ -125,8 +134,8 @@ class TestK51Results(unittest.TestCase):
         self.assertEqual(done[(7, 8)], set(range(58)))
         self.assertEqual(done[(7, 9)], set(range(58)))
         self.assertEqual(done[(8, 8)], set(range(116)))
-        # The only open cell after g1-g6 (finished representatives so far):
-        self.assertEqual(done[(8, 9)], {0})
+        # The only open cell after g1-g7 (finished representatives so far):
+        self.assertEqual(done[(8, 9)], set(range(14)) | {17})
 
 
 if __name__ == "__main__":
