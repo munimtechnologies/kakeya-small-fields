@@ -46,7 +46,25 @@ g13-v1.json under "k52_fill"):
   * every one of the 58 equals the main program's per-unit counts for that orbit (k51 g2, g4,
     g5, recomputed here, not taken from the stored comparison), so the cell totals are equal;
   * in all, 201 orbits (27 + 58 + 58 + 58) are compared one by one and seven of the nine cells
-    ((6,6), (6,7), (6,8), (6,9), (7,7), (7,8), (7,9)) agree in full; (8,8) and (8,9) remain."""
+    ((6,6), (6,7), (6,8), (6,9), (7,7), (7,8), (7,9)) agree in full; (8,8) and (8,9) remain.
+
+Added 2026-12-02 (full batches h1-v1 and h2-v1 of the independent program, batch54, stored as
+results/h1-v1.json and h2-v1.json):
+  * both ran the indep52.py in this repository, no errors, no unit errors, controls at their
+    proved minima, 116 orbits of 8-point slices, plan (8,8) then (8,9), own orbits 0-57 (h1)
+    and 58-115 (h2);
+  * cell (8,8): every one of the 116 orbits finished (58 in each batch), every stored orbit key
+    recomputed here, 116 distinct keys, nothing found; total 21939440 / 2742430;
+  * every one of the 116 equals the main program's per-unit counts for that orbit (k51 g2, g3,
+    g5, g6, recomputed here), which cover all 116 orbits once each, so the cell totals are equal:
+    **cell (8,8) is covered by both programs with full agreement**;
+  * cell (8,9): own orbits 0-13 (h1) and 58-70 (h2) finished, 27 distinct keys, nothing found,
+    14830686 / 1647854 over those 27; own orbits 14-19 and 71-76 were cut off by the window
+    (stored as partial, without counts) and 20-57 and 77-115 were not started; every finished
+    orbit equals the main program's per-unit counts for that orbit (k51 g6-g13, which cover all
+    116 orbits once each, main total 62589159 / 6954351);
+  * in all, 344 orbits (27 + 58 + 58 + 58 + 116 + 27) are compared one by one and eight of the
+    nine cells agree in full; 89 orbits of (8,9) remain (h3, h4 and a later batch)."""
 import hashlib
 import json
 import os
@@ -66,6 +84,16 @@ MAIN_RUNS = ("g1-v1", "g2-v1", "g3-v1")
 PER_UNIT_CELLS = {(6, 9): 16, (7, 7): 58, (7, 8): 58}
 MAIN_RUNS_79 = ("g2-v1", "g4-v1", "g5-v1")
 FILL_79 = {"g12-v1": list(range(0, 29)), "g13-v1": list(range(29, 58))}
+
+# h1 / h2 (batch54): plan, what finished, what was cut off
+H_PLAN = {"h1-v1": list(range(0, 58)), "h2-v1": list(range(58, 116))}
+H_DONE_89 = {"h1-v1": list(range(0, 14)), "h2-v1": list(range(58, 71))}
+H_PARTIAL_89 = {"h1-v1": list(range(14, 20)), "h2-v1": list(range(71, 77))}
+MAIN_RUNS_88 = ("g2-v1", "g3-v1", "g5-v1", "g6-v1")
+MAIN_RUNS_89 = ("g6-v1", "g7-v1", "g8-v1", "g9-v1", "g10-v1", "g11-v1", "g12-v1", "g13-v1")
+TOTAL_88 = (21939440, 2742430)
+DONE_89 = (14830686, 1647854)
+MAIN_TOTAL_89 = (62589159, 6954351)
 
 
 def load(path):
@@ -97,6 +125,20 @@ class TestK52Results(unittest.TestCase):
         self.assertIsNone(c["q5_m1_T14"][best])
         self.assertEqual(c["q5_m1_T15"][best], 15)
         self.assertTrue(c["q5_m1_T15"]["literal_ok"])
+
+    def main_per_orbit(self, cell, runs):
+        """{orbit_key: set of (b_sets, canonical)} recomputed from the main program's units."""
+        per = {}
+        for name in runs:
+            d = load(os.path.join(_ROOT, "k51", "results", name + ".json"))
+            for u in d["units"]:
+                if (u.get("a"), u.get("b")) != cell or "A" not in u:
+                    continue
+                if "status" in u and u["status"] != "done":
+                    continue
+                k = self.key(I.main_mask_to_rep(self.geo, u["A"]))
+                per.setdefault(k, set()).add((u["b_sets"], u["canonical"]))
+        return per
 
     # ---------------- i1 ----------------
     def test_controls_and_orbits(self):
@@ -288,22 +330,100 @@ class TestK52Results(unittest.TestCase):
         tot = (sum(v[0] for v in ind.values()), sum(v[1] for v in ind.values()))
         self.assertEqual(tot, (22556160, 2506240))
         # the main program's per-unit counts, recomputed here from its stored units
-        per = {}
-        for name in MAIN_RUNS_79:
-            d = load(os.path.join(_ROOT, "k51", "results", name + ".json"))
-            for u in d["units"]:
-                if (u.get("a"), u.get("b")) != (7, 9) or "A" not in u:
-                    continue
-                if "status" in u and u["status"] != "done":
-                    continue
-                k = self.key(I.main_mask_to_rep(self.geo, u["A"]))
-                per.setdefault(k, set()).add((u["b_sets"], u["canonical"]))
+        per = self.main_per_orbit((7, 9), MAIN_RUNS_79)
         self.assertEqual(len(per), 58)
         for k, vals in per.items():
             self.assertEqual(vals, {ind[k]}, k)
         main_tot = (sum(next(iter(v))[0] for v in per.values()),
                     sum(next(iter(v))[1] for v in per.values()))
         self.assertEqual(main_tot, tot)
+
+    # ---------------- h1/h2 close cell (8,8) and start (8,9) orbit by orbit ----------------
+    def test_h1_h2_close_88_and_start_89(self):
+        with open(os.path.join(_HERE, "indep52.py"), "rb") as fh:
+            sha = hashlib.sha256(fh.read()).hexdigest()
+        ind88, ind89 = {}, {}
+        for name, idx in H_PLAN.items():
+            h = load(os.path.join(_HERE, "results", name + ".json"))
+            self.assertEqual(h["label"], name)
+            self.assertEqual(h["indep52_sha256"], sha, name)
+            self.assertEqual(h["errors"], {}, name)
+            self.assertEqual(h["unit_errors"], [], name)
+            self.assertEqual(h["mode"], "parallel", name)
+            self.assertTrue(h["controls_ok"], name)
+            self.check_controls(h["controls"])
+            self.assertEqual(h["group_order"], 12000, name)
+            self.assertEqual(h["orbit_reps"], {"8": 116}, name)
+            self.assertEqual(h["plan"], [[8, 8, idx], [8, 9, idx]], name)
+            # every finished unit: 8-point first slice containing 0, key recomputed, nothing found
+            for u in h["units"]:
+                self.assertEqual(u["status"], "done", name)
+                self.assertEqual(u["found"], [], name)
+                self.assertEqual(len(u["rep"]), 8, name)
+                self.assertEqual(u["rep"][0], 0, name)
+                self.assertIn(u["rep_index"], idx, name)
+                k = self.key(u["rep"])
+                self.assertEqual(k, u["orbit_key"], (name, u["rep_index"]))
+                store = ind88 if (u["a"], u["b"]) == (8, 8) else ind89
+                self.assertIn((u["a"], u["b"]), ((8, 8), (8, 9)), name)
+                self.assertNotIn(k, store, (name, u["rep_index"]))
+                store[k] = (u["b_sets"], u["canonical"])
+            u88 = [u for u in h["units"] if (u["a"], u["b"]) == (8, 8)]
+            u89 = [u for u in h["units"] if (u["a"], u["b"]) == (8, 9)]
+            self.assertEqual(sorted(u["rep_index"] for u in u88), idx, name)
+            self.assertEqual(sorted(u["rep_index"] for u in u89), H_DONE_89[name], name)
+            # cut-off units carry no counts; unrun units are exactly the rest of the plan
+            self.assertEqual(sorted((u["a"], u["b"], u["rep_index"]) for u in h["partial"]),
+                             [(8, 9, i) for i in H_PARTIAL_89[name]], name)
+            for u in h["partial"]:
+                self.assertEqual(u["status"], "partial", name)
+                self.assertNotIn("b_sets", u, name)
+                self.assertNotIn("found", u, name)
+            rest = [i for i in idx if i not in H_DONE_89[name] and i not in H_PARTIAL_89[name]]
+            self.assertEqual(sorted(tuple(x) for x in h["not_run"]),
+                             [(8, 9, i) for i in rest], name)
+            c88, c89 = h["cells"]["8,8"], h["cells"]["8,9"]
+            self.assertEqual(c88["reps_total"], 116, name)
+            self.assertEqual(c88["reps_done"], 58, name)
+            self.assertEqual(c88["found"], 0, name)
+            self.assertFalse(c88["complete"], name)  # each batch holds half of the orbits
+            self.assertEqual(c88["b_sets"], sum(u["b_sets"] for u in u88), name)
+            self.assertEqual(c88["canonical"], sum(u["canonical"] for u in u88), name)
+            self.assertEqual(c89["reps_total"], 116, name)
+            self.assertEqual(c89["reps_done"], len(H_DONE_89[name]), name)
+            self.assertEqual(c89["found"], 0, name)
+            self.assertEqual(c89["b_sets"], sum(u["b_sets"] for u in u89), name)
+            self.assertEqual(c89["canonical"], sum(u["canonical"] for u in u89), name)
+            for cell in ("8,8", "8,9"):
+                e = h["vs_main"][cell]
+                self.assertEqual(e["main_orbits_loaded"], 116, (name, cell))
+                self.assertEqual(e["main_duplicates_disagree"], 0, (name, cell))
+                self.assertEqual(e["mismatches"], [], (name, cell))
+                self.assertEqual(e["unmatched"], [], (name, cell))
+        # cell (8,8): all 116 orbits, both programs
+        self.assertEqual(len(ind88), 116)
+        tot88 = (sum(v[0] for v in ind88.values()), sum(v[1] for v in ind88.values()))
+        self.assertEqual(tot88, TOTAL_88)
+        per88 = self.main_per_orbit((8, 8), MAIN_RUNS_88)
+        self.assertEqual(len(per88), 116)
+        for k, vals in per88.items():
+            self.assertEqual(vals, {ind88[k]}, k)
+        main88 = (sum(next(iter(v))[0] for v in per88.values()),
+                  sum(next(iter(v))[1] for v in per88.values()))
+        self.assertEqual(main88, TOTAL_88)
+        # cell (8,9): 27 orbits so far, each equal to the main program's count for that orbit
+        self.assertEqual(len(ind89), 27)
+        tot89 = (sum(v[0] for v in ind89.values()), sum(v[1] for v in ind89.values()))
+        self.assertEqual(tot89, DONE_89)
+        per89 = self.main_per_orbit((8, 9), MAIN_RUNS_89)
+        self.assertEqual(len(per89), 116)
+        self.assertTrue(all(len(v) == 1 for v in per89.values()))
+        for k, v in ind89.items():
+            self.assertEqual(per89[k], {v}, k)
+        main89 = (sum(next(iter(v))[0] for v in per89.values()),
+                  sum(next(iter(v))[1] for v in per89.values()))
+        self.assertEqual(main89, MAIN_TOTAL_89)
+        self.assertTrue(tot89[0] < main89[0] and tot89[1] < main89[1])
 
 
 if __name__ == "__main__":
