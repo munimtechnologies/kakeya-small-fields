@@ -1,0 +1,2248 @@
+{
+ "label": "pa-v1",
+ "runner": "k52/par53",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "errors": {},
+ "plan": [
+  [
+   3,
+   9,
+   null
+  ],
+  [
+   3,
+   10,
+   null
+  ],
+  [
+   4,
+   7,
+   null
+  ],
+  [
+   4,
+   8,
+   null
+  ],
+  [
+   4,
+   9,
+   null
+  ],
+  [
+   4,
+   10,
+   null
+  ],
+  [
+   5,
+   5,
+   null
+  ],
+  [
+   5,
+   6,
+   null
+  ],
+  [
+   5,
+   7,
+   null
+  ],
+  [
+   5,
+   8,
+   null
+  ],
+  [
+   5,
+   9,
+   null
+  ]
+ ],
+ "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+ "group_order": 12000,
+ "orbit_reps": {
+  "3": 2,
+  "4": 5,
+  "5": 11
+ },
+ "orbit_seconds": 0.21,
+ "mode": "parallel",
+ "pool": {
+  "workers": 6,
+  "startup_seconds": 0.12
+ },
+ "controls": {
+  "q3_m2_T11": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null
+  },
+  "q3_m2_T12": {
+   "complete": true,
+   "best": 12,
+   "literal_ok": true
+  },
+  "q5_m1_T14": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null
+  },
+  "q5_m1_T15": {
+   "complete": true,
+   "best": 15,
+   "literal_ok": true
+  }
+ },
+ "controls_ok": true,
+ "units": [
+  {
+   "kind": "unit",
+   "a": 3,
+   "b": 9,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 30316,
+   "orbit_key": 7
+  },
+  {
+   "kind": "unit",
+   "a": 3,
+   "b": 9,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    5
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 36424,
+   "orbit_key": 35
+  },
+  {
+   "kind": "unit",
+   "a": 3,
+   "b": 10,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2
+   ],
+   "status": "done",
+   "b_sets": 1250,
+   "canonical": 129,
+   "found": [],
+   "seconds": 0.13,
+   "pid": 24892,
+   "orbit_key": 7
+  },
+  {
+   "kind": "unit",
+   "a": 3,
+   "b": 10,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    5
+   ],
+   "status": "done",
+   "b_sets": 6,
+   "canonical": 3,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 29708,
+   "orbit_key": 35
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 7,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 31928,
+   "orbit_key": 15
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 7,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 36424,
+   "orbit_key": 39
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 7,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 31928,
+   "orbit_key": 99
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 7,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 36424,
+   "orbit_key": 101
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 7,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    5,
+    12
+   ],
+   "status": "done",
+   "b_sets": 7,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 31928,
+   "orbit_key": 1068
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 8,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 36424,
+   "orbit_key": 15
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 8,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "status": "done",
+   "b_sets": 16,
+   "canonical": 2,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 38836,
+   "orbit_key": 39
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 8,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 128,
+   "canonical": 16,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 31928,
+   "orbit_key": 99
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 8,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.02,
+   "pid": 30316,
+   "orbit_key": 101
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 8,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    5,
+    12
+   ],
+   "status": "done",
+   "b_sets": 144,
+   "canonical": 18,
+   "found": [],
+   "seconds": 0.03,
+   "pid": 29708,
+   "orbit_key": 1068
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 9,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.13,
+   "pid": 38836,
+   "orbit_key": 15
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 9,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "status": "done",
+   "b_sets": 1584,
+   "canonical": 176,
+   "found": [],
+   "seconds": 0.17,
+   "pid": 36424,
+   "orbit_key": 39
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 9,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 6399,
+   "canonical": 711,
+   "found": [],
+   "seconds": 0.39,
+   "pid": 30316,
+   "orbit_key": 99
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 9,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 576,
+   "canonical": 64,
+   "found": [],
+   "seconds": 0.13,
+   "pid": 31928,
+   "orbit_key": 101
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 9,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    5,
+    12
+   ],
+   "status": "done",
+   "b_sets": 2268,
+   "canonical": 252,
+   "found": [],
+   "seconds": 0.21,
+   "pid": 29708,
+   "orbit_key": 1068
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 10,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "status": "done",
+   "b_sets": 40000,
+   "canonical": 4008,
+   "found": [],
+   "seconds": 2.31,
+   "pid": 24892,
+   "orbit_key": 15
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 10,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "status": "done",
+   "b_sets": 26714,
+   "canonical": 2677,
+   "found": [],
+   "seconds": 1.76,
+   "pid": 38836,
+   "orbit_key": 39
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 10,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 53212,
+   "canonical": 5326,
+   "found": [],
+   "seconds": 2.8,
+   "pid": 31928,
+   "orbit_key": 99
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 10,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 15132,
+   "canonical": 1518,
+   "found": [],
+   "seconds": 1.05,
+   "pid": 36424,
+   "orbit_key": 101
+  },
+  {
+   "kind": "unit",
+   "a": 4,
+   "b": 10,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    5,
+    12
+   ],
+   "status": "done",
+   "b_sets": 22832,
+   "canonical": 2288,
+   "found": [],
+   "seconds": 1.44,
+   "pid": 29708,
+   "orbit_key": 1068
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "done",
+   "b_sets": 625,
+   "canonical": 129,
+   "found": [],
+   "seconds": 0.05,
+   "pid": 30316,
+   "orbit_key": 31
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "status": "done",
+   "b_sets": 1,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 47
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 1,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 103
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 107
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "status": "done",
+   "b_sets": 1,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1063
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 5,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    11
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1070
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 6,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    14
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1069
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 7,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    21
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1132
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 8,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    22
+   ],
+   "status": "done",
+   "b_sets": 2,
+   "canonical": 2,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1252
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 9,
+   "rep": [
+    0,
+    1,
+    5,
+    6,
+    13
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1130
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 5,
+   "rep_index": 10,
+   "rep": [
+    0,
+    1,
+    5,
+    7,
+    17
+   ],
+   "status": "done",
+   "b_sets": 1,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 3114
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "done",
+   "b_sets": 7500,
+   "canonical": 1250,
+   "found": [],
+   "seconds": 0.48,
+   "pid": 30316,
+   "orbit_key": 31
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "status": "done",
+   "b_sets": 24,
+   "canonical": 4,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 47
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 30,
+   "canonical": 5,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 103
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 107
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "status": "done",
+   "b_sets": 24,
+   "canonical": 4,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 1063
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 5,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    11
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 1070
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 6,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    14
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 1069
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 7,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    21
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 1132
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 8,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    22
+   ],
+   "status": "done",
+   "b_sets": 48,
+   "canonical": 8,
+   "found": [],
+   "seconds": 0.01,
+   "pid": 30316,
+   "orbit_key": 1252
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 9,
+   "rep": [
+    0,
+    1,
+    5,
+    6,
+    13
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 1130
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 6,
+   "rep_index": 10,
+   "rep": [
+    0,
+    1,
+    5,
+    7,
+    17
+   ],
+   "status": "done",
+   "b_sets": 24,
+   "canonical": 4,
+   "found": [],
+   "seconds": 0.0,
+   "pid": 30316,
+   "orbit_key": 3114
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "done",
+   "b_sets": 43750,
+   "canonical": 6250,
+   "found": [],
+   "seconds": 2.32,
+   "pid": 30316,
+   "orbit_key": 31
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "status": "done",
+   "b_sets": 882,
+   "canonical": 126,
+   "found": [],
+   "seconds": 0.08,
+   "pid": 36424,
+   "orbit_key": 47
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 917,
+   "canonical": 131,
+   "found": [],
+   "seconds": 0.09,
+   "pid": 36424,
+   "orbit_key": 103
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 0,
+   "canonical": 0,
+   "found": [],
+   "seconds": 0.04,
+   "pid": 36424,
+   "orbit_key": 107
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "status": "done",
+   "b_sets": 399,
+   "canonical": 57,
+   "found": [],
+   "seconds": 0.06,
+   "pid": 36424,
+   "orbit_key": 1063
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 5,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    11
+   ],
+   "status": "done",
+   "b_sets": 98,
+   "canonical": 14,
+   "found": [],
+   "seconds": 0.03,
+   "pid": 36424,
+   "orbit_key": 1070
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 6,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    14
+   ],
+   "status": "done",
+   "b_sets": 7,
+   "canonical": 1,
+   "found": [],
+   "seconds": 0.04,
+   "pid": 36424,
+   "orbit_key": 1069
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 7,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    21
+   ],
+   "status": "done",
+   "b_sets": 119,
+   "canonical": 17,
+   "found": [],
+   "seconds": 0.04,
+   "pid": 36424,
+   "orbit_key": 1132
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 8,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    22
+   ],
+   "status": "done",
+   "b_sets": 854,
+   "canonical": 122,
+   "found": [],
+   "seconds": 0.09,
+   "pid": 36424,
+   "orbit_key": 1252
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 9,
+   "rep": [
+    0,
+    1,
+    5,
+    6,
+    13
+   ],
+   "status": "done",
+   "b_sets": 112,
+   "canonical": 16,
+   "found": [],
+   "seconds": 0.04,
+   "pid": 29708,
+   "orbit_key": 1130
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 7,
+   "rep_index": 10,
+   "rep": [
+    0,
+    1,
+    5,
+    7,
+    17
+   ],
+   "status": "done",
+   "b_sets": 266,
+   "canonical": 38,
+   "found": [],
+   "seconds": 0.05,
+   "pid": 36424,
+   "orbit_key": 3114
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "done",
+   "b_sets": 165000,
+   "canonical": 20625,
+   "found": [],
+   "seconds": 9.45,
+   "pid": 29708,
+   "orbit_key": 31
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "status": "done",
+   "b_sets": 12352,
+   "canonical": 1544,
+   "found": [],
+   "seconds": 0.76,
+   "pid": 36424,
+   "orbit_key": 47
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 12696,
+   "canonical": 1587,
+   "found": [],
+   "seconds": 0.81,
+   "pid": 38836,
+   "orbit_key": 103
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 2864,
+   "canonical": 358,
+   "found": [],
+   "seconds": 0.28,
+   "pid": 24892,
+   "orbit_key": 107
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "status": "done",
+   "b_sets": 5520,
+   "canonical": 690,
+   "found": [],
+   "seconds": 0.4,
+   "pid": 36424,
+   "orbit_key": 1063
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 5,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    11
+   ],
+   "status": "done",
+   "b_sets": 3184,
+   "canonical": 398,
+   "found": [],
+   "seconds": 0.25,
+   "pid": 24892,
+   "orbit_key": 1070
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 6,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    14
+   ],
+   "status": "done",
+   "b_sets": 2744,
+   "canonical": 343,
+   "found": [],
+   "seconds": 0.24,
+   "pid": 38836,
+   "orbit_key": 1069
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 7,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    21
+   ],
+   "status": "done",
+   "b_sets": 5416,
+   "canonical": 677,
+   "found": [],
+   "seconds": 0.36,
+   "pid": 36424,
+   "orbit_key": 1132
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 8,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    22
+   ],
+   "status": "done",
+   "b_sets": 10088,
+   "canonical": 1261,
+   "found": [],
+   "seconds": 0.59,
+   "pid": 31928,
+   "orbit_key": 1252
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 9,
+   "rep": [
+    0,
+    1,
+    5,
+    6,
+    13
+   ],
+   "status": "done",
+   "b_sets": 4720,
+   "canonical": 590,
+   "found": [],
+   "seconds": 0.32,
+   "pid": 38836,
+   "orbit_key": 1130
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 8,
+   "rep_index": 10,
+   "rep": [
+    0,
+    1,
+    5,
+    7,
+    17
+   ],
+   "status": "done",
+   "b_sets": 2304,
+   "canonical": 288,
+   "found": [],
+   "seconds": 0.22,
+   "pid": 24892,
+   "orbit_key": 3114
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "done",
+   "b_sets": 451125,
+   "canonical": 50125,
+   "found": [],
+   "seconds": 15.87,
+   "pid": 24892,
+   "orbit_key": 31
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "status": "done",
+   "b_sets": 81585,
+   "canonical": 9065,
+   "found": [],
+   "seconds": 4.81,
+   "pid": 36424,
+   "orbit_key": 47
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 2,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "status": "done",
+   "b_sets": 81828,
+   "canonical": 9092,
+   "found": [],
+   "seconds": 4.81,
+   "pid": 38836,
+   "orbit_key": 103
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 3,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "status": "done",
+   "b_sets": 41319,
+   "canonical": 4591,
+   "found": [],
+   "seconds": 2.19,
+   "pid": 30316,
+   "orbit_key": 107
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 4,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "status": "done",
+   "b_sets": 48123,
+   "canonical": 5347,
+   "found": [],
+   "seconds": 2.56,
+   "pid": 31928,
+   "orbit_key": 1063
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 5,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    11
+   ],
+   "status": "done",
+   "b_sets": 37764,
+   "canonical": 4196,
+   "found": [],
+   "seconds": 2.93,
+   "pid": 30316,
+   "orbit_key": 1070
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 6,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    14
+   ],
+   "status": "done",
+   "b_sets": 40086,
+   "canonical": 4454,
+   "found": [],
+   "seconds": 3.39,
+   "pid": 31928,
+   "orbit_key": 1069
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 7,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    21
+   ],
+   "status": "done",
+   "b_sets": 52407,
+   "canonical": 5823,
+   "found": [],
+   "seconds": 3.69,
+   "pid": 36424,
+   "orbit_key": 1132
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 8,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    22
+   ],
+   "status": "done",
+   "b_sets": 67932,
+   "canonical": 7548,
+   "found": [],
+   "seconds": 4.28,
+   "pid": 38836,
+   "orbit_key": 1252
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 9,
+   "rep": [
+    0,
+    1,
+    5,
+    6,
+    13
+   ],
+   "status": "done",
+   "b_sets": 47709,
+   "canonical": 5301,
+   "found": [],
+   "seconds": 3.36,
+   "pid": 30316,
+   "orbit_key": 1130
+  },
+  {
+   "kind": "unit",
+   "a": 5,
+   "b": 9,
+   "rep_index": 10,
+   "rep": [
+    0,
+    1,
+    5,
+    7,
+    17
+   ],
+   "status": "done",
+   "b_sets": 30141,
+   "canonical": 3349,
+   "found": [],
+   "seconds": 2.32,
+   "pid": 31928,
+   "orbit_key": 3114
+  }
+ ],
+ "partial": [],
+ "unit_errors": [],
+ "not_run": [],
+ "cells": {
+  "3,9": {
+   "a": 3,
+   "b": 9,
+   "reps_total": 2,
+   "reps_done": 2,
+   "complete": true,
+   "b_sets": 0,
+   "canonical": 0,
+   "found": 0,
+   "seconds": 0.02
+  },
+  "3,10": {
+   "a": 3,
+   "b": 10,
+   "reps_total": 2,
+   "reps_done": 2,
+   "complete": true,
+   "b_sets": 1256,
+   "canonical": 132,
+   "found": 0,
+   "seconds": 0.15
+  },
+  "4,7": {
+   "a": 4,
+   "b": 7,
+   "reps_total": 5,
+   "reps_done": 5,
+   "complete": true,
+   "b_sets": 7,
+   "canonical": 1,
+   "found": 0,
+   "seconds": 0.02
+  },
+  "4,8": {
+   "a": 4,
+   "b": 8,
+   "reps_total": 5,
+   "reps_done": 5,
+   "complete": true,
+   "b_sets": 288,
+   "canonical": 36,
+   "found": 0,
+   "seconds": 0.11
+  },
+  "4,9": {
+   "a": 4,
+   "b": 9,
+   "reps_total": 5,
+   "reps_done": 5,
+   "complete": true,
+   "b_sets": 10827,
+   "canonical": 1203,
+   "found": 0,
+   "seconds": 1.03
+  },
+  "4,10": {
+   "a": 4,
+   "b": 10,
+   "reps_total": 5,
+   "reps_done": 5,
+   "complete": true,
+   "b_sets": 157890,
+   "canonical": 15817,
+   "found": 0,
+   "seconds": 9.36
+  },
+  "5,5": {
+   "a": 5,
+   "b": 5,
+   "reps_total": 11,
+   "reps_done": 11,
+   "complete": true,
+   "b_sets": 631,
+   "canonical": 135,
+   "found": 0,
+   "seconds": 0.05
+  },
+  "5,6": {
+   "a": 5,
+   "b": 6,
+   "reps_total": 11,
+   "reps_done": 11,
+   "complete": true,
+   "b_sets": 7650,
+   "canonical": 1275,
+   "found": 0,
+   "seconds": 0.55
+  },
+  "5,7": {
+   "a": 5,
+   "b": 7,
+   "reps_total": 11,
+   "reps_done": 11,
+   "complete": true,
+   "b_sets": 47404,
+   "canonical": 6772,
+   "found": 0,
+   "seconds": 2.88
+  },
+  "5,8": {
+   "a": 5,
+   "b": 8,
+   "reps_total": 11,
+   "reps_done": 11,
+   "complete": true,
+   "b_sets": 226888,
+   "canonical": 28361,
+   "found": 0,
+   "seconds": 13.68
+  },
+  "5,9": {
+   "a": 5,
+   "b": 9,
+   "reps_total": 11,
+   "reps_done": 11,
+   "complete": true,
+   "b_sets": 980019,
+   "canonical": 108891,
+   "found": 0,
+   "seconds": 50.21
+  }
+ },
+ "seconds": 20.5,
+ "check": {
+  "burnside": {
+   "3": 2,
+   "4": 5,
+   "5": 11
+  },
+  "cell_sizes_all": [
+   [
+    3,
+    9
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    8,
+    9
+   ]
+  ],
+  "comparison": {
+   "rows": [
+    {
+     "cell": [
+      3,
+      9
+     ],
+     "indep": {
+      "a": 3,
+      "b": 9,
+      "reps_total": 2,
+      "reps_done": 2,
+      "complete": true,
+      "b_sets": 0,
+      "canonical": 0,
+      "found": 0,
+      "seconds": 0.02
+     },
+     "main": {
+      "a": 3,
+      "b": 9,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 0,
+      "canonical": 0,
+      "searched_nodes": 0,
+      "seconds": 0.02,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      3,
+      10
+     ],
+     "indep": {
+      "a": 3,
+      "b": 10,
+      "reps_total": 2,
+      "reps_done": 2,
+      "complete": true,
+      "b_sets": 1256,
+      "canonical": 132,
+      "found": 0,
+      "seconds": 0.15
+     },
+     "main": {
+      "a": 3,
+      "b": 10,
+      "reps_total": 2,
+      "reps_done": 2,
+      "b_sets": 1256,
+      "canonical": 132,
+      "searched_nodes": 132,
+      "seconds": 0.44,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      4,
+      7
+     ],
+     "indep": {
+      "a": 4,
+      "b": 7,
+      "reps_total": 5,
+      "reps_done": 5,
+      "complete": true,
+      "b_sets": 7,
+      "canonical": 1,
+      "found": 0,
+      "seconds": 0.02
+     },
+     "main": {
+      "a": 4,
+      "b": 7,
+      "reps_total": 5,
+      "reps_done": 5,
+      "b_sets": 7,
+      "canonical": 1,
+      "searched_nodes": 1,
+      "seconds": 0.02,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      4,
+      8
+     ],
+     "indep": {
+      "a": 4,
+      "b": 8,
+      "reps_total": 5,
+      "reps_done": 5,
+      "complete": true,
+      "b_sets": 288,
+      "canonical": 36,
+      "found": 0,
+      "seconds": 0.11
+     },
+     "main": {
+      "a": 4,
+      "b": 8,
+      "reps_total": 5,
+      "reps_done": 5,
+      "b_sets": 288,
+      "canonical": 36,
+      "searched_nodes": 36,
+      "seconds": 0.28,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      4,
+      9
+     ],
+     "indep": {
+      "a": 4,
+      "b": 9,
+      "reps_total": 5,
+      "reps_done": 5,
+      "complete": true,
+      "b_sets": 10827,
+      "canonical": 1203,
+      "found": 0,
+      "seconds": 1.03
+     },
+     "main": {
+      "a": 4,
+      "b": 9,
+      "reps_total": 5,
+      "reps_done": 5,
+      "b_sets": 10827,
+      "canonical": 1203,
+      "searched_nodes": 1203,
+      "seconds": 3.46,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      4,
+      10
+     ],
+     "indep": {
+      "a": 4,
+      "b": 10,
+      "reps_total": 5,
+      "reps_done": 5,
+      "complete": true,
+      "b_sets": 157890,
+      "canonical": 15817,
+      "found": 0,
+      "seconds": 9.36
+     },
+     "main": {
+      "a": 4,
+      "b": 10,
+      "reps_total": 5,
+      "reps_done": 5,
+      "b_sets": 157890,
+      "canonical": 15817,
+      "searched_nodes": 15817,
+      "seconds": 25.32,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      5,
+      5
+     ],
+     "indep": {
+      "a": 5,
+      "b": 5,
+      "reps_total": 11,
+      "reps_done": 11,
+      "complete": true,
+      "b_sets": 631,
+      "canonical": 135,
+      "found": 0,
+      "seconds": 0.05
+     },
+     "main": {
+      "a": 5,
+      "b": 5,
+      "reps_total": 11,
+      "reps_done": 11,
+      "b_sets": 631,
+      "canonical": 135,
+      "searched_nodes": 135,
+      "seconds": 0.13,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      5,
+      6
+     ],
+     "indep": {
+      "a": 5,
+      "b": 6,
+      "reps_total": 11,
+      "reps_done": 11,
+      "complete": true,
+      "b_sets": 7650,
+      "canonical": 1275,
+      "found": 0,
+      "seconds": 0.55
+     },
+     "main": {
+      "a": 5,
+      "b": 6,
+      "reps_total": 11,
+      "reps_done": 11,
+      "b_sets": 7650,
+      "canonical": 1275,
+      "searched_nodes": 1275,
+      "seconds": 1.12,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      5,
+      7
+     ],
+     "indep": {
+      "a": 5,
+      "b": 7,
+      "reps_total": 11,
+      "reps_done": 11,
+      "complete": true,
+      "b_sets": 47404,
+      "canonical": 6772,
+      "found": 0,
+      "seconds": 2.88
+     },
+     "main": {
+      "a": 5,
+      "b": 7,
+      "reps_total": 11,
+      "reps_done": 11,
+      "b_sets": 47404,
+      "canonical": 6772,
+      "searched_nodes": 6772,
+      "seconds": 8.54,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      5,
+      8
+     ],
+     "indep": {
+      "a": 5,
+      "b": 8,
+      "reps_total": 11,
+      "reps_done": 11,
+      "complete": true,
+      "b_sets": 226888,
+      "canonical": 28361,
+      "found": 0,
+      "seconds": 13.68
+     },
+     "main": {
+      "a": 5,
+      "b": 8,
+      "reps_total": 11,
+      "reps_done": 11,
+      "b_sets": 226888,
+      "canonical": 28361,
+      "searched_nodes": 28361,
+      "seconds": 31.46,
+      "done": true
+     },
+     "equal": true
+    },
+    {
+     "cell": [
+      5,
+      9
+     ],
+     "indep": {
+      "a": 5,
+      "b": 9,
+      "reps_total": 11,
+      "reps_done": 11,
+      "complete": true,
+      "b_sets": 980019,
+      "canonical": 108891,
+      "found": 0,
+      "seconds": 50.21
+     },
+     "main": {
+      "a": 5,
+      "b": 9,
+      "reps_total": 11,
+      "reps_done": 11,
+      "b_sets": 980019,
+      "canonical": 108891,
+      "searched_nodes": 108891,
+      "seconds": 53.15,
+      "done": true
+     },
+     "equal": true
+    }
+   ],
+   "main_cells": [
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ]
+   ],
+   "main_reps": {
+    "1": "no feasible slice sizes",
+    "2": "no feasible slice sizes",
+    "3": 2,
+    "4": 5,
+    "5": 11
+   },
+   "main_statement": "no almost Kakeya set in F_5^3 with at most 44 points whose smallest slice has size in [1, 2, 3, 4, 5]",
+   "main_complete": true,
+   "all_equal": true
+  }
+ }
+}

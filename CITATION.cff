@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya set in F_3^4 (23 points, below Dvir's 24), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
+title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
   Computer-assisted results on the smallest Kakeya sets over finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
@@ -18,14 +18,18 @@ abstract: >-
   dimensions; 74 points in F_4^4, 187 in F_4^5, 16,608 in F_8^6) and proves, from Bukh and
   Chao's bound for almost Kakeya sets, that the q^(n-1) coefficient cannot be lowered by linear
   completions within one slice. Exact almost Kakeya minima (a line in every non-horizontal
-  direction, as defined by Bukh and Chao): 6 in F_3^2, 12 in F_3^3, 24 in F_4^3 and 23 in
-  F_3^4, each found by two separately written exhaustive programs (k45, k46). F_3^4 is the
-  first case in which Dvir's almost Kakeya construction (24 points there) is not optimal;
-  products give 23 * 2^(n-4) points in F_3^n for every n >= 4, and a local search (k47) found
-  nothing smaller in F_3^5 to F_3^7. Hand proofs, sets checked by independent programs. Local
-  search independently reproduces the best known 128 points in F_7^3 (first listed in the
-  Station's verification notebook). The k39 programs study the planar completion problem
-  behind the Station's quadratic-residue Kakeya sets in F_p^3. Also an upper bound
+  direction, as defined by Bukh and Chao): 6 in F_3^2, 12 in F_3^3, 24 in F_4^3, 23 in F_3^4
+  and 45 in F_5^3, each found by two separately written exhaustive programs (k45, k46; k50-k52
+  for F_5^3, where the two programs agree on all 20 slice-size cases, 433 symmetry classes
+  one by one and the rest by cell totals). F_3^4 is the first case in which Dvir's almost
+  Kakeya construction (24 points there) is not optimal; in F_5^3 it is optimal (Bukh and
+  Chao's general bound gives 39), so every Kakeya set in F_5^3 has at least 45 points.
+  Products give 23 * 2^(n-4) points in F_3^n for every n >= 4, and a local search (k47) found
+  nothing smaller in F_3^5 to F_3^7; simulated annealing (k57) found nothing below 46 in
+  F_3^5. Hand proofs, sets checked by independent programs. Local search independently
+  reproduces the best known 128 points in F_7^3 (first listed in the Station's verification
+  notebook). The k39 programs study the planar completion problem behind the Station's
+  quadratic-residue Kakeya sets in F_p^3. Also an upper bound
   lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive
   scans of structured maps.
 authors:
