@@ -1,0 +1,1134 @@
+{
+ "label": "h4-v1",
+ "runner": "k52/batch54 (par53)",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "errors": {},
+ "plan": [
+  [
+   8,
+   9,
+   [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+   ]
+  ]
+ ],
+ "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+ "group_order": 12000,
+ "orbit_reps": {
+  "8": 116
+ },
+ "orbit_seconds": 2.7,
+ "mode": "parallel",
+ "pool": {
+  "workers": 6,
+  "startup_seconds": 0.13
+ },
+ "controls": {
+  "q3_m2_T11": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null
+  },
+  "q3_m2_T12": {
+   "complete": true,
+   "best": 12,
+   "literal_ok": true
+  },
+  "q5_m1_T14": {
+   "complete": true,
+   "best": null,
+   "literal_ok": null
+  },
+  "q5_m1_T15": {
+   "complete": true,
+   "best": 15,
+   "literal_ok": true
+  }
+ },
+ "controls_ok": true,
+ "units": [
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 46,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    12,
+    22
+   ],
+   "status": "done",
+   "b_sets": 534330,
+   "canonical": 59370,
+   "found": [],
+   "seconds": 74.28,
+   "pid": 10984,
+   "orbit_key": 36770
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 47,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    15,
+    21
+   ],
+   "status": "done",
+   "b_sets": 534357,
+   "canonical": 59373,
+   "found": [],
+   "seconds": 82.33,
+   "pid": 20240,
+   "orbit_key": 34215
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 48,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    15,
+    22
+   ],
+   "status": "done",
+   "b_sets": 533457,
+   "canonical": 59273,
+   "found": [],
+   "seconds": 92.94,
+   "pid": 22544,
+   "orbit_key": 34755
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 49,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    15,
+    23
+   ],
+   "status": "done",
+   "b_sets": 537183,
+   "canonical": 59687,
+   "found": [],
+   "seconds": 93.96,
+   "pid": 23024,
+   "orbit_key": 34282
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 50,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    15,
+    24
+   ],
+   "status": "done",
+   "b_sets": 536175,
+   "canonical": 59575,
+   "found": [],
+   "seconds": 83.47,
+   "pid": 10628,
+   "orbit_key": 34278
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 51,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    16,
+    20
+   ],
+   "status": "done",
+   "b_sets": 535671,
+   "canonical": 59519,
+   "found": [],
+   "seconds": 78.02,
+   "pid": 11128,
+   "orbit_key": 34029
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 52,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    16,
+    21
+   ],
+   "status": "done",
+   "b_sets": 537336,
+   "canonical": 59704,
+   "found": [],
+   "seconds": 78.12,
+   "pid": 10984,
+   "orbit_key": 34277
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 53,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    16,
+    22
+   ],
+   "status": "done",
+   "b_sets": 534429,
+   "canonical": 59381,
+   "found": [],
+   "seconds": 92.89,
+   "pid": 11128,
+   "orbit_key": 34296
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 54,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    18,
+    20
+   ],
+   "status": "done",
+   "b_sets": 533304,
+   "canonical": 59256,
+   "found": [],
+   "seconds": 87.77,
+   "pid": 20240,
+   "orbit_key": 34292
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 55,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    18,
+    21
+   ],
+   "status": "done",
+   "b_sets": 533619,
+   "canonical": 59291,
+   "found": [],
+   "seconds": 104.47,
+   "pid": 10628,
+   "orbit_key": 34758
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 56,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    18,
+    23
+   ],
+   "status": "done",
+   "b_sets": 539496,
+   "canonical": 59944,
+   "found": [],
+   "seconds": 102.07,
+   "pid": 22544,
+   "orbit_key": 34284
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 57,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    18,
+    24
+   ],
+   "status": "done",
+   "b_sets": 534420,
+   "canonical": 59380,
+   "found": [],
+   "seconds": 80.02,
+   "pid": 23024,
+   "orbit_key": 34289
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 71,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    11
+   ],
+   "status": "done",
+   "b_sets": 558567,
+   "canonical": 62063,
+   "found": [],
+   "seconds": 192.36,
+   "pid": 10984,
+   "orbit_key": 3303
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 72,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    12
+   ],
+   "status": "done",
+   "b_sets": 546597,
+   "canonical": 60733,
+   "found": [],
+   "seconds": 133.44,
+   "pid": 20240,
+   "orbit_key": 3435
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 73,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    13
+   ],
+   "status": "done",
+   "b_sets": 537732,
+   "canonical": 59748,
+   "found": [],
+   "seconds": 133.26,
+   "pid": 11128,
+   "orbit_key": 3445
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 74,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    14
+   ],
+   "status": "done",
+   "b_sets": 549630,
+   "canonical": 61070,
+   "found": [],
+   "seconds": 156.06,
+   "pid": 23024,
+   "orbit_key": 3315
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 75,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    16
+   ],
+   "status": "done",
+   "b_sets": 537903,
+   "canonical": 59767,
+   "found": [],
+   "seconds": 129.93,
+   "pid": 10628,
+   "orbit_key": 3431
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 76,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    17
+   ],
+   "status": "done",
+   "b_sets": 535932,
+   "canonical": 59548,
+   "found": [],
+   "seconds": 123.85,
+   "pid": 22544,
+   "orbit_key": 7275
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 77,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    18
+   ],
+   "status": "done",
+   "b_sets": 537273,
+   "canonical": 59697,
+   "found": [],
+   "seconds": 130.83,
+   "pid": 20240,
+   "orbit_key": 34044
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 78,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    22
+   ],
+   "status": "done",
+   "b_sets": 550080,
+   "canonical": 61120,
+   "found": [],
+   "seconds": 155.16,
+   "pid": 11128,
+   "orbit_key": 7283
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 79,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    24
+   ],
+   "status": "done",
+   "b_sets": 537156,
+   "canonical": 59684,
+   "found": [],
+   "seconds": 130.17,
+   "pid": 10628,
+   "orbit_key": 36082
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 80,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    11,
+    13
+   ],
+   "status": "done",
+   "b_sets": 540288,
+   "canonical": 60032,
+   "found": [],
+   "seconds": 154.0,
+   "pid": 22544,
+   "orbit_key": 3437
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 81,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    11,
+    15
+   ],
+   "status": "done",
+   "b_sets": 540216,
+   "canonical": 60024,
+   "found": [],
+   "seconds": 145.83,
+   "pid": 23024,
+   "orbit_key": 3307
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 82,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    11,
+    18
+   ],
+   "status": "done",
+   "b_sets": 536328,
+   "canonical": 59592,
+   "found": [],
+   "seconds": 128.91,
+   "pid": 10984,
+   "orbit_key": 34265
+  }
+ ],
+ "partial": [
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 83,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    11,
+    23
+   ],
+   "status": "partial",
+   "seconds": 67.75,
+   "pid": 20240,
+   "orbit_key": 35958
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 84,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    14
+   ],
+   "status": "partial",
+   "seconds": 54.06,
+   "pid": 10628,
+   "orbit_key": 3321
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 85,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    15
+   ],
+   "status": "partial",
+   "seconds": 42.74,
+   "pid": 11128,
+   "orbit_key": 34230
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 86,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    17
+   ],
+   "status": "partial",
+   "seconds": 29.26,
+   "pid": 22544,
+   "orbit_key": 34247
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 87,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    18
+   ],
+   "status": "partial",
+   "seconds": 28.47,
+   "pid": 10984,
+   "orbit_key": 34254
+  },
+  {
+   "kind": "unit",
+   "a": 8,
+   "b": 9,
+   "rep_index": 88,
+   "rep": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    13,
+    23
+   ],
+   "status": "partial",
+   "seconds": 26.21,
+   "pid": 23024,
+   "orbit_key": 40050
+  }
+ ],
+ "unit_errors": [],
+ "not_run": [
+  [
+   8,
+   9,
+   89
+  ],
+  [
+   8,
+   9,
+   90
+  ]
+ ],
+ "cells": {
+  "8,9": {
+   "a": 8,
+   "b": 9,
+   "reps_total": 116,
+   "reps_done": 24,
+   "complete": false,
+   "b_sets": 12931479,
+   "canonical": 1436831,
+   "found": 0,
+   "seconds": 2764.14
+  }
+ },
+ "seconds": 505.1,
+ "vs_main": {
+  "8,9": {
+   "main_orbits_loaded": 116,
+   "main_duplicates_disagree": 0,
+   "main_cell_total": [
+    62589159,
+    6954351
+   ],
+   "rows": [
+    {
+     "rep_index": 46,
+     "orbit_key": 36770,
+     "indep": [
+      534330,
+      59370
+     ],
+     "main": [
+      [
+       534330,
+       59370
+      ]
+     ]
+    },
+    {
+     "rep_index": 47,
+     "orbit_key": 34215,
+     "indep": [
+      534357,
+      59373
+     ],
+     "main": [
+      [
+       534357,
+       59373
+      ]
+     ]
+    },
+    {
+     "rep_index": 48,
+     "orbit_key": 34755,
+     "indep": [
+      533457,
+      59273
+     ],
+     "main": [
+      [
+       533457,
+       59273
+      ]
+     ]
+    },
+    {
+     "rep_index": 49,
+     "orbit_key": 34282,
+     "indep": [
+      537183,
+      59687
+     ],
+     "main": [
+      [
+       537183,
+       59687
+      ]
+     ]
+    },
+    {
+     "rep_index": 50,
+     "orbit_key": 34278,
+     "indep": [
+      536175,
+      59575
+     ],
+     "main": [
+      [
+       536175,
+       59575
+      ]
+     ]
+    },
+    {
+     "rep_index": 51,
+     "orbit_key": 34029,
+     "indep": [
+      535671,
+      59519
+     ],
+     "main": [
+      [
+       535671,
+       59519
+      ]
+     ]
+    },
+    {
+     "rep_index": 52,
+     "orbit_key": 34277,
+     "indep": [
+      537336,
+      59704
+     ],
+     "main": [
+      [
+       537336,
+       59704
+      ]
+     ]
+    },
+    {
+     "rep_index": 53,
+     "orbit_key": 34296,
+     "indep": [
+      534429,
+      59381
+     ],
+     "main": [
+      [
+       534429,
+       59381
+      ]
+     ]
+    },
+    {
+     "rep_index": 54,
+     "orbit_key": 34292,
+     "indep": [
+      533304,
+      59256
+     ],
+     "main": [
+      [
+       533304,
+       59256
+      ]
+     ]
+    },
+    {
+     "rep_index": 55,
+     "orbit_key": 34758,
+     "indep": [
+      533619,
+      59291
+     ],
+     "main": [
+      [
+       533619,
+       59291
+      ]
+     ]
+    },
+    {
+     "rep_index": 56,
+     "orbit_key": 34284,
+     "indep": [
+      539496,
+      59944
+     ],
+     "main": [
+      [
+       539496,
+       59944
+      ]
+     ]
+    },
+    {
+     "rep_index": 57,
+     "orbit_key": 34289,
+     "indep": [
+      534420,
+      59380
+     ],
+     "main": [
+      [
+       534420,
+       59380
+      ]
+     ]
+    },
+    {
+     "rep_index": 71,
+     "orbit_key": 3303,
+     "indep": [
+      558567,
+      62063
+     ],
+     "main": [
+      [
+       558567,
+       62063
+      ]
+     ]
+    },
+    {
+     "rep_index": 72,
+     "orbit_key": 3435,
+     "indep": [
+      546597,
+      60733
+     ],
+     "main": [
+      [
+       546597,
+       60733
+      ]
+     ]
+    },
+    {
+     "rep_index": 73,
+     "orbit_key": 3445,
+     "indep": [
+      537732,
+      59748
+     ],
+     "main": [
+      [
+       537732,
+       59748
+      ]
+     ]
+    },
+    {
+     "rep_index": 74,
+     "orbit_key": 3315,
+     "indep": [
+      549630,
+      61070
+     ],
+     "main": [
+      [
+       549630,
+       61070
+      ]
+     ]
+    },
+    {
+     "rep_index": 75,
+     "orbit_key": 3431,
+     "indep": [
+      537903,
+      59767
+     ],
+     "main": [
+      [
+       537903,
+       59767
+      ]
+     ]
+    },
+    {
+     "rep_index": 76,
+     "orbit_key": 7275,
+     "indep": [
+      535932,
+      59548
+     ],
+     "main": [
+      [
+       535932,
+       59548
+      ]
+     ]
+    },
+    {
+     "rep_index": 77,
+     "orbit_key": 34044,
+     "indep": [
+      537273,
+      59697
+     ],
+     "main": [
+      [
+       537273,
+       59697
+      ]
+     ]
+    },
+    {
+     "rep_index": 78,
+     "orbit_key": 7283,
+     "indep": [
+      550080,
+      61120
+     ],
+     "main": [
+      [
+       550080,
+       61120
+      ]
+     ]
+    },
+    {
+     "rep_index": 79,
+     "orbit_key": 36082,
+     "indep": [
+      537156,
+      59684
+     ],
+     "main": [
+      [
+       537156,
+       59684
+      ]
+     ]
+    },
+    {
+     "rep_index": 80,
+     "orbit_key": 3437,
+     "indep": [
+      540288,
+      60032
+     ],
+     "main": [
+      [
+       540288,
+       60032
+      ]
+     ]
+    },
+    {
+     "rep_index": 81,
+     "orbit_key": 3307,
+     "indep": [
+      540216,
+      60024
+     ],
+     "main": [
+      [
+       540216,
+       60024
+      ]
+     ]
+    },
+    {
+     "rep_index": 82,
+     "orbit_key": 34265,
+     "indep": [
+      536328,
+      59592
+     ],
+     "main": [
+      [
+       536328,
+       59592
+      ]
+     ]
+    }
+   ],
+   "mismatches": [],
+   "unmatched": []
+  }
+ },
+ "total_seconds": 506.9
+}
