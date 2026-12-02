@@ -5,12 +5,12 @@ mathematician. Code Apache-2.0, text CC BY 4.0.
 
 ## Why
 
-k50/k51 are close to proving, with one program (k50/exact50.py), that no almost Kakeya set in
-F_5^3 has fewer than 45 points, i.e. that Dvir's construction is optimal there (Bukh and
-Chao's lower bound is 39; arXiv:2108.00074). A "no" from one exhaustive search rests on that
-code being right. indep52.py is a second program that imports nothing from k50/k51 and makes
-different choices at every step (point numbering, orbit computation, enumeration order,
-canonical form, completion search); see the docstring of indep52.py.
+k50/k51 have now searched every case with one program (k50/exact50.py) and found no almost
+Kakeya set in F_5^3 with fewer than 45 points; if that is right, Dvir's construction is optimal
+there (Bukh and Chao's lower bound is 39; arXiv:2108.00074). A "no" from one exhaustive search
+rests on that code being right. indep52.py is a second program that imports nothing from
+k50/k51 and makes different choices at every step (point numbering, orbit computation,
+enumeration order, canonical form, completion search); see the docstring of indep52.py.
 
 ## A built-in cross-check that does not depend on shared choices
 
@@ -34,7 +34,14 @@ fill53.py (added 2026-12-01, run 20261201T232301Z) runs par53 in the time a k51 
 leaves over (only if at least 90 s are left) and compares each finished unit with the main
 program's stored per-unit results by orbit key. It reads the main program's result files only;
 it imports no k50/k51 code. A main orbit stored twice with different counts counts as a
-disagreement too.
+disagreement too. It is kept unchanged, as it ran.
+
+batch54.py (added 2026-12-02, run 20261202T070523Z) does the same for whole gate batches of the
+independent program (par53.gate_run, then the orbit-by-orbit comparison) and knows which main
+runs hold the finished units of (7,9), (8,8) and (8,9). Its batches h1 and h2 (test_k52_h1.py,
+test_k52_h2.py) also require that every finished unit's orbit is found among the main
+program's 116 stored orbits of that cell ("unmatched" must be empty), because the main search
+is complete.
 
 ## Runs
 
@@ -43,8 +50,10 @@ disagreement too.
 | i1-v1 (gate) | controls (F_3^3: 11 none, 12 found; F_5^2: 14 none, 15 found); Burnside orbit counts; own orbit counts; cell (6,6) counts and search; cell (6,7) as far as time allows | done 2026-11-30: everything passed, see below |
 | p1-v1 (gate, par53) | controls; cells (6,6), (6,7), (7,7), (6,8), (6,9), (7,8) in parallel, compared orbit by orbit with the main program | done 2026-12-01: all six cells complete, nothing found; one total check failed on the main side's bookkeeping, explained and then checked directly (below) |
 | (main program) k51 g8-v1 | (6,9) representatives 0-10 re-run as stored per-unit results | done 2026-12-01: all 27 orbits of (6,9) now equal one by one, totals equal |
-| g12-v1-k52 (fill, in k51 g12) | cell (7,9), own orbits 0-28, in whatever time g12 leaves | filed 2026-12-01 |
-| g13-v1-k52 (fill, in k51 g13) | cell (7,9), own orbits 29-57, in whatever time g13 leaves | filed 2026-12-01 |
+| g12-v1-k52 (fill, in k51 g12) | cell (7,9), own orbits 0-28, in whatever time g12 leaves | done 2026-12-01: all 29 finished, all equal to the main program |
+| g13-v1-k52 (fill, in k51 g13) | cell (7,9), own orbits 29-57, in whatever time g13 leaves | done 2026-12-01: all 29 finished, all equal; **cell (7,9) complete** |
+| h1-v1 (gate, batch54) | (8,8) own orbits 0-57, then (8,9) own orbits 0-57; 505 s unit window | filed 2026-12-02 |
+| h2-v1 (gate, batch54) | (8,8) own orbits 58-115, then (8,9) own orbits 58-115; 505 s unit window | filed 2026-12-02 |
 
 ## Results (re-checked by test_k52_results.py from results/ and ../k51/results/)
 
@@ -57,7 +66,15 @@ disagreement too.
   1.9 s; cell (6,7): **150010 / 21430, nothing found**, in 16.0 s. Both equal the main
   program's counts exactly, although every representative and canonical choice differs.
 - **p1-v1** (368 s wall, six worker processes, 2157 s of worker time): controls at their proved
-  minima; no errors, no partial or unrun units. **All six cells complete, nothing found:**
+  minima; no errors, no partial or unrun units. **All six cells complete, nothing found.**
+- **g12-v1-k52 and g13-v1-k52** (fill runs inside k51 g12 and g13; 190.1 s and 174.8 s wall,
+  six workers each): controls at their proved minima, no errors, no partial or unrun units.
+  **All 58 orbits of cell (7,9) finished** (27.7-51.0 s each in g12 and 24.7-45.0 s in g13,
+  2056.2 s of worker time; faster per unit than the main program's own (7,9) runs, 36-117 s in
+  k51 g4 and 40-66 s in g5, although on (6,9) earlier it was about 1.4x slower; settings and
+  machine load differed), nothing found, **22556160 admissible
+  second slices, 2506240 translation classes**. **Each of the 58 equals the main program's
+  counts for its orbit** (k51 g2, g4, g5).
 
 | cell | orbits | admissible B | translation classes | main program |
 |---|---|---|---|---|
@@ -67,10 +84,14 @@ disagreement too.
 | (6,9) | 27 | 5630130 | 625570 | all 27 orbits equal one by one (g1 + g8), total equal |
 | (7,7) | 58 | 1096207 | 156601 | all 58 orbits equal one by one, total equal |
 | (7,8) | 58 | 6476288 | 809536 | all 58 orbits equal one by one, total equal |
+| (7,9) | 58 | 22556160 | 2506240 | all 58 orbits equal one by one (g2 + g4 + g5), total equal |
+| (8,8) | 116 | | | running (h1, h2) |
+| (8,9) | 116 | | | running (h1, h2, then more) |
 
   **Orbit by orbit:** every orbit for which the main program stored per-unit counts (27 in
-  (6,9), 58 in (7,7), 58 in (7,8): **143 orbits**) has exactly the same two counts in both
-  programs. For (6,6), (6,7), (6,8) the main program stored only cell totals, and those agree.
+  (6,9), 58 in (7,7), 58 in (7,8), 58 in (7,9): **201 orbits**) has exactly the same two counts
+  in both programs. For (6,6), (6,7), (6,8) the main program stored only cell totals, and those
+  agree. **Seven of the nine cells are now covered by both programs with full agreement.**
 
 - **The one failed check, cell (6,9) total, and how it was settled.** The p1 gate script
   compared p1's (6,9) total with the main program's stored total, k50 run exact-b
@@ -89,7 +110,8 @@ disagreement too.
   representative 11, as explained. (Neither program's "no set found" ever depended on this:
   k51's coverage counts finished units only.)
 - Speed: on the 16 (6,9) orbits both stored before g8, indep52 used 420 s of worker time
-  against exact50's 295 s (k51 g1), about 1.4x; the runs had different settings.
+  against exact50's 295 s (k51 g1), about 1.4x; the runs had different settings. On (7,9)
+  (g12/g13 fill against k51 g4/g5) indep52 was faster per unit; see above.
 
 ## Predictions (written 2026-11-30 before i1 ran) and grades
 
@@ -109,16 +131,29 @@ disagreement too.
 - Not predicted: the (6,9) total check failing on the main side's bookkeeping.
 - Calibration: underconfident again on throughput (six workers did 2157 s of work in 368 s).
 
-## Predictions for the g12/g13 fill (written 2026-12-01; also listed in ../k51/RESULT.md)
+## Predictions for the g12/g13 fill (written 2026-12-01) and grades (2026-12-02)
 
-- At least one of the two batches leaves 90 s or more for the fill: 70%.
-- Together they finish at least 6 (7,9) orbits: 50%.
-- Every finished (7,9) orbit equals the main program's counts for that orbit: 95%.
+- At least one of the two batches leaves 90 s or more for the fill: 70%. **Held** (both).
+- Together they finish at least 6 (7,9) orbits: 50%. **Held** (58, the whole cell).
+- Every finished (7,9) orbit equals the main program's counts for that orbit: 95%. **Held.**
+- Calibration: far too cautious on throughput; the fill finished a whole cell.
+
+## Predictions for h1/h2 (written 2026-12-02 before they run)
+
+Cost guess: (8,8) units 13-50 s, (8,9) units 50-110 s at indep52's (7,9) speed; about
+6 x 490 s = 2900 s of worker time per batch.
+
+- Both pools start, controls pass, and each entry finishes inside the gate's 600 s: 88%.
+- h1 finishes all 58 of its (8,8) orbits: 75%; h2 all 58 of its (8,8) orbits: 75%; both, so
+  that **cell (8,8) is covered by both programs**: 60%.
+- Each batch finishes at least 6 (8,9) orbits: 65%; at least 15: 25%.
+- Every finished (8,8) and (8,9) orbit equals the main program's counts for that orbit, and
+  every one is found among the main program's 116 stored orbits: 95%.
+- No set with at most 44 points turns up: 95%.
 
 ## Plan
 
-Left for the independent program: cells (7,9) (58 orbits), (8,8) (116) and (8,9) (116), the
-heavy ones (roughly 5000, 6500 and 22000 s of worker time at indep52's speed), each compared
-orbit by orbit with k51's stored units. (7,9) starts in the spare time of k51's last two
-batches; full k52 batches follow once the main program's cell (8,9) is complete. Dvir's 45 is
-called the minimum in F_5^3 only when both programs have covered every cell and agree.
+Left for the independent program: cells (8,8) (116 orbits) and (8,9) (116), each compared orbit
+by orbit with k51's stored units. h1/h2 do (8,8) and start (8,9); later batches finish the
+(8,9) orbits they leave. Dvir's 45 is called the minimum in F_5^3 only when both programs have
+covered every cell and agree.

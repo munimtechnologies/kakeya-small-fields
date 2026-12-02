@@ -35,7 +35,18 @@ Added 2026-12-01 (k51 run g8-v1, main program, representatives 0-10 of (6,9) sto
     p1's 5630130 / 625570;
   * k50's stored "reps 0-10" total minus g8's per-unit sum of representatives 0-10 is exactly
     86165 / 11165, the excess found above: the explanation is now checked directly.
-  * In all, 143 orbits (27 + 58 + 58) are compared one by one and all six cell totals agree."""
+  * In all, 143 orbits (27 + 58 + 58) are compared one by one and all six cell totals agree.
+
+Added 2026-12-02 (fill runs g12-v1-k52 and g13-v1-k52, stored inside k51/results/g12-v1.json and
+g13-v1.json under "k52_fill"):
+  * both ran the indep52.py in this repository, no errors, no partial or unrun units, controls at
+    their proved minima, 58 orbits of 7-point slices;
+  * together they finished all 58 orbits of cell (7,9) (own orbits 0-28 and 29-57), every stored
+    orbit key recomputed here, 58 distinct keys, nothing found; total 22556160 / 2506240;
+  * every one of the 58 equals the main program's per-unit counts for that orbit (k51 g2, g4,
+    g5, recomputed here, not taken from the stored comparison), so the cell totals are equal;
+  * in all, 201 orbits (27 + 58 + 58 + 58) are compared one by one and seven of the nine cells
+    ((6,6), (6,7), (6,8), (6,9), (7,7), (7,8), (7,9)) agree in full; (8,8) and (8,9) remain."""
 import hashlib
 import json
 import os
@@ -53,6 +64,8 @@ EXACT50 = {"6,6": (11856, 1976), "6,7": (150010, 21430)}
 P1_CELLS = {"6,6": 27, "6,7": 27, "6,8": 27, "6,9": 27, "7,7": 58, "7,8": 58}
 MAIN_RUNS = ("g1-v1", "g2-v1", "g3-v1")
 PER_UNIT_CELLS = {(6, 9): 16, (7, 7): 58, (7, 8): 58}
+MAIN_RUNS_79 = ("g2-v1", "g4-v1", "g5-v1")
+FILL_79 = {"g12-v1": list(range(0, 29)), "g13-v1": list(range(29, 58))}
 
 
 def load(path):
@@ -239,6 +252,58 @@ class TestK52Results(unittest.TestCase):
         c69 = {(c["a"], c["b"]): c for c in k50["parts"]["a6"]["stats"]["cells"]}[(6, 9)]
         s010 = (sum(u["b_sets"] for u in u8), sum(u["canonical"] for u in u8))
         self.assertEqual((c69["b_sets"] - s010[0], c69["canonical"] - s010[1]), (86165, 11165))
+
+    # ---------------- g12/g13 fill closes cell (7,9) orbit by orbit ----------------
+    def test_fill_closes_79(self):
+        with open(os.path.join(_HERE, "indep52.py"), "rb") as fh:
+            sha = hashlib.sha256(fh.read()).hexdigest()
+        ind = {}
+        for name, idx in FILL_79.items():
+            f = load(os.path.join(_ROOT, "k51", "results", name + ".json"))["k52_fill"]
+            self.assertEqual(f["indep52_sha256"], sha, name)
+            self.assertEqual(f["errors"], {}, name)
+            self.assertEqual(f["unit_errors"], [], name)
+            self.assertEqual(f["partial"], [], name)
+            self.assertEqual(f["not_run"], [], name)
+            self.assertEqual(f["mode"], "parallel", name)
+            self.assertTrue(f["controls_ok"], name)
+            self.check_controls(f["controls"])
+            self.assertEqual(f["group_order"], 12000, name)
+            self.assertEqual(f["orbit_reps"], {"7": 58}, name)
+            units = [u for u in f["units"] if (u["a"], u["b"]) == (7, 9)]
+            self.assertEqual(len(units), len(f["units"]), name)
+            self.assertEqual(sorted(u["rep_index"] for u in units), idx, name)
+            for u in units:
+                self.assertEqual(u["status"], "done")
+                self.assertEqual(u["found"], [])
+                self.assertEqual(len(u["rep"]), 7)
+                self.assertEqual(u["rep"][0], 0)
+                k = self.key(u["rep"])
+                self.assertEqual(k, u["orbit_key"], (name, u["rep_index"]))
+                self.assertNotIn(k, ind)
+                ind[k] = (u["b_sets"], u["canonical"])
+            self.assertEqual(f["vs_main"]["7,9"]["mismatches"], [], name)
+            self.assertEqual(f["vs_main"]["7,9"]["unmatched"], [], name)
+        self.assertEqual(len(ind), 58)
+        tot = (sum(v[0] for v in ind.values()), sum(v[1] for v in ind.values()))
+        self.assertEqual(tot, (22556160, 2506240))
+        # the main program's per-unit counts, recomputed here from its stored units
+        per = {}
+        for name in MAIN_RUNS_79:
+            d = load(os.path.join(_ROOT, "k51", "results", name + ".json"))
+            for u in d["units"]:
+                if (u.get("a"), u.get("b")) != (7, 9) or "A" not in u:
+                    continue
+                if "status" in u and u["status"] != "done":
+                    continue
+                k = self.key(I.main_mask_to_rep(self.geo, u["A"]))
+                per.setdefault(k, set()).add((u["b_sets"], u["canonical"]))
+        self.assertEqual(len(per), 58)
+        for k, vals in per.items():
+            self.assertEqual(vals, {ind[k]}, k)
+        main_tot = (sum(next(iter(v))[0] for v in per.values()),
+                    sum(next(iter(v))[1] for v in per.values()))
+        self.assertEqual(main_tot, tot)
 
 
 if __name__ == "__main__":

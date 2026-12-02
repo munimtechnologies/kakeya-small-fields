@@ -3,12 +3,22 @@
 Made with AI agents working in MV2's name (MV2 of Munim, Inc.). Not checked by a human
 mathematician. Code Apache-2.0, text CC BY 4.0.
 
+## Status (2026-12-02): the main program's search is complete
+
+**One program (k50/exact50.py, run by k50 and k51) has now searched every case and found no
+almost Kakeya set in F_5^3 with at most 44 points.** Dvir's construction has 45 points and
+Bukh and Chao's lower bound is 39 (arXiv:2108.00074), so if this search is right, the minimum
+is 45. We do not call it the minimum yet: a second, independently written program
+(../k52/indep52.py) must agree first. It agrees, orbit by orbit, on 7 of the 9 cells; cells
+(8,8) and (8,9) are being re-run by it (see ../k52/RESULT.md).
+
 ## Where k50 left it
 
 k50 (../k50/RESULT.md) proved with a complete exact search that an almost Kakeya set in
 F_5^3 with at most 44 points cannot have a slice with at most 5 points. Left: smallest slice
 a = 6 (cell (6,9), representatives 11-26), a = 7 (cells (7,7), (7,8), (7,9)) and a = 8 (cells
 (8,8), (8,9)), where a cell is (smallest slice, second smallest slice) with a + 4b <= 44.
+A smallest slice of 9 or more is impossible: 9 + 4 * 9 = 45 > 44.
 
 ## Method
 
@@ -49,15 +59,15 @@ orbit with this program's stored results. That part imports nothing from k50/k51
 | g9-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 41-80 | done: 17 more (8,9) units, nothing found |
 | g10-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 31-40, 58-87; 520 s window | done: 23 more (8,9) units, nothing found |
 | g11-v1 (gate, par52) | (6,6) split K = 2; (8,9) reps 88-115; 520 s window | done: 20 more (8,9) units, nothing found |
-| g12-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 71-83; 490 s main window; then k52 on (7,9) orbits 0-28 | filed 2026-12-01 |
-| g13-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 84-87, 108-115; 490 s main window; then k52 on (7,9) orbits 29-57 | filed 2026-12-01 |
-| full (compete lane) | all nine cells, 4 workers | filed 2026-11-30, never started |
+| g12-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 71-83; 490 s main window; then k52 on (7,9) orbits 0-28 | done: all 13 units finished, nothing found; k52 finished all 29 of its (7,9) orbits, all equal to this program's |
+| g13-v1 (gate, par52 + k52 fill) | (6,6) split K = 2; (8,9) reps 84-87, 108-115; 490 s main window; then k52 on (7,9) orbits 29-57 | done: all 12 units finished, **(8,9) complete, so the main search is complete**, nothing found; k52 finished its other 29 (7,9) orbits, all equal |
+| full (compete lane) | all nine cells, 4 workers | filed 2026-11-30, never started; no longer needed |
 
 A cell is finished when the union of finished units (any run) covers every representative.
 Before Dvir's 45 is called the minimum, a second, independently written program must agree;
 that program is k52/indep52.py (see ../k52/RESULT.md).
 
-## Results so far (graded 2026-12-01; re-checked by test_k51_results.py from results/)
+## Results (graded 2026-12-02; re-checked by test_k51_results.py from results/)
 
 - **g1-v1** (464 s): controls at their proved minima; k50's counts reproduced exactly
   ((6,6): 11856 / 1976, (6,7): 150010 / 21430, no set). Cell (6,9) representatives 11-26
@@ -115,29 +125,40 @@ that program is k52/indep52.py (see ../k52/RESULT.md).
   130.7 s, 2614.8 s of worker time; 529551-542808 admissible second slices, 58839-60312
   canonical). 108-113 were cut off (partial, not counted); 114-115 never started. No errors,
   no inconsistent unit. Nothing found.
+- **g12-v1** (main part 226.9 s, whole test 417.6 s, 6 workers, par52, pool up in 0.2 s):
+  controls passed; (6,6) reproduced with K = 2. (8,9) representatives **71-83 all finished**
+  (13 units, 55.1-124.6 s each, mean 88.6 s, 1152.12 s of worker time). Nothing cut off, no
+  errors, no inconsistent unit. Nothing found. The remaining time (190.1 s) went to the
+  independent program: see ../k52/RESULT.md.
+- **g13-v1** (main part 195.4 s, whole test 372.0 s, 6 workers, par52): controls passed; (6,6)
+  reproduced with K = 2. (8,9) representatives **84-87 and 108-115 all finished** (12 units,
+  70.8-100.8 s each, mean 85.9 s, 1030.39 s of worker time). Nothing cut off, no errors, no
+  inconsistent unit. Nothing found. The remaining time (174.8 s) went to the independent
+  program.
 
-**What is now proved (one program, not human-checked):** with k50 part a, an almost Kakeya
-set in F_5^3 with at most 44 points must have **exactly 44 points and slices of sizes
-8, 9, 9, 9, 9** (every cell except (8,9) is complete and empty). Only cell (8,9) is open:
-**91 of 116 representatives finished** (0-70 and 88-107), none containing such a set.
-Left: 71-87 and 108-115 (25 representatives), filed as g12 (13) and g13 (12).
+**What is now shown (one program, not human-checked):** with k50 part a, the union of finished
+units covers every representative of every one of the nine cells (6,6)-(6,9), (7,7)-(7,9),
+(8,8), (8,9), and none of them contains an almost Kakeya set with at most 44 points. So **this
+program finds no almost Kakeya set in F_5^3 with at most 44 points**; if it is right, Dvir's
+45-point construction is the smallest. Before g12/g13 it had already shown that such a set
+would need exactly 44 points and slices 8, 9, 9, 9, 9; cell (8,9) was the last case, and it is
+empty too.
 
-The independent program (k52) has covered cells (6,6), (6,7), (6,8), (6,9), (7,7), (7,8) and
-agrees **orbit by orbit on all 143 orbits** of the cells the main program stored per unit
-((6,9): 27, (7,7): 58, (7,8): 58), with all six cell totals equal; see ../k52/RESULT.md.
+**Independent check:** k52/indep52.py, which shares no code with this program, has covered
+seven cells ((6,6), (6,7), (6,8), (6,9), (7,7), (7,8), (7,9)) and agrees **orbit by orbit on
+all 201 orbits** compared ((6,9): 27, (7,7): 58, (7,8): 58, (7,9): 58), with all seven cell
+totals equal. Cells (8,8) and (8,9) (116 orbits each) are being run by it in full batches.
 
 Cost of an (8,9) unit at the gate: g7-g11 measured 72.6-226 s per whole unit (means 135, 130,
-133, 105, 131 s). With six workers a 460 s window finished 16-17 units and a 520 s window
-20-23; the rest of each window goes to units cut off at the deadline (never counted). With 12-13
-units per batch, g12 and g13 should finish their main units in roughly 300-450 s, which is why
-the remaining time is handed to the independent program.
+133, 105, 131 s); g12 and g13 were cheaper (means 88.6 and 85.9 s), with the batch only running
+13 or 12 units and the fill afterwards.
 
 ## Predictions (written 2026-11-30 before any k51 run) and grades
 
 - Controls pass and the (6,6), (6,7) counts match k50 exactly: 95%. **Held.**
 - g1 finishes cell (6,9): 75%. **Held.** Also finishes cell (7,7): 35%. **Held.**
 - Some (8,9) unit takes over 60 s at the gate: 50%. **Held** (representative 0 > 100 s).
-- No set with at most 44 points turns up anywhere: 85%. Pending (only (8,9) left).
+- No set with at most 44 points turns up anywhere: 85%. **Held** (search complete, 2026-12-02).
 
 ## Predictions for g3/g4 and grades
 
@@ -187,13 +208,20 @@ the remaining time is handed to the independent program.
 - Calibration: the miss was on the cheap side. Costs per representative vary about 2.6-fold
   (72.6-188.9 s within g10 alone), so a batch mean is less predictable than the count of units.
 
-## Predictions for g12/g13 (written 2026-12-01 before they run)
+## Predictions for g12/g13 (written 2026-12-01 before they ran) and grades (2026-12-02)
 
 - Both pools start, controls pass, (6,6) reproduces with K = 2, and each entry finishes
-  inside the gate's 600 s: 88% (each test now runs two pools in a row).
-- g12 finishes all 13 of its (8,9) representatives: 75%. g13 finishes all 12: 78%.
-  Both, so that **cell (8,9) and with it the main program's search are complete**: 60%.
-- No set with at most 44 points turns up in g12 or g13: 92%.
-- At least one batch hands 90 s or more to the independent program: 70%; together they
-  finish at least 6 (7,9) orbits of k52: 50%; every finished k52 (7,9) orbit equals the main
-  program's counts for that orbit: 95% (given it finishes any).
+  inside the gate's 600 s: 88% (each test now runs two pools in a row). **Held** (417.6 s and
+  372.0 s for the whole tests).
+- g12 finishes all 13 of its (8,9) representatives: 75%. **Held.** g13 finishes all 12: 78%.
+  **Held.** Both, so that cell (8,9) and with it the main program's search are complete: 60%.
+  **Held.**
+- No set with at most 44 points turns up in g12 or g13: 92%. **Held.**
+- At least one batch hands 90 s or more to the independent program: 70%. **Held** (both did:
+  190.1 s and 174.8 s). Together they finish at least 6 (7,9) orbits of k52: 50%. **Held**
+  (all 58). Every finished k52 (7,9) orbit equals the main program's counts for that orbit:
+  95%. **Held** (58 of 58).
+- Calibration: the "main part in roughly 300-450 s" estimate was too high again; it took 227 s
+  and 195 s, because these units averaged 86-89 s against 105-135 s in g7-g11. The 50% call on
+  the fill was much too low: the independent program finished a whole cell in the spare time.
+  Both misses were on the cheap side, which still counts as a miss.
