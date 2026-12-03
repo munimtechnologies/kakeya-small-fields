@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), every Kakeya set in F_5^3 has at least 46 points (two independent programs), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
+title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), every Kakeya set in F_5^3 has at least 47 points (two independent routes), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
   Computer-assisted results on the smallest Kakeya sets over finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
@@ -11,34 +11,23 @@ abstract: >-
   q^3/4 + 3q^2/4 - (q/4)(N - 1)/2, where N = (q + Kl)/4 is a Kloosterman count, hence at most
   q^3/4 + (23/32) q^2 for h >= 3, below the Kopparty-Saraf-Sudan size q^3/4 + 3q^2/4; the
   formula is confirmed by computer for q = 4 to 4096. k42 extends the column-splitting idea to
-  every dimension n >= 4: Kakeya sets in F_q^n, q even, of size
-  q^n/2^(n-1) + ((n+1)/2^(n-1) - 2^(4-2n)) q^(n-1) + O(q^(n-2)), against
-  (1 - 2^(1-n)) q^(n-1) for Kopparty-Saraf-Sudan; confirmed by computer for six (n, q). k43
-  lowers the next term with shifted completions (for example q^4/8 + 9q^3/16 + 3q^2/8 in four
-  dimensions; 74 points in F_4^4, 187 in F_4^5, 16,608 in F_8^6) and proves, from Bukh and
-  Chao's bound for almost Kakeya sets, that the q^(n-1) coefficient cannot be lowered by linear
-  completions within one slice. Exact almost Kakeya minima (a line in every non-horizontal
-  direction, as defined by Bukh and Chao): 6 in F_3^2, 12 in F_3^3, 24 in F_4^3, 23 in F_3^4
-  and 45 in F_5^3, each found by two separately written exhaustive programs (k45, k46; k50-k52
-  for F_5^3, where the two programs agree on all 20 slice-size cases, 433 symmetry classes
-  one by one and the rest by cell totals). F_3^4 is the first case in which Dvir's almost
-  Kakeya construction (24 points there) is not optimal; in F_5^3 it is optimal (Bukh and
-  Chao's general bound gives 39), so every Kakeya set in F_5^3 has at least 45 points. k58 and
-  k59 go one further: a double count over the 31 families of parallel planes shows that a
-  45-point Kakeya set in F_5^3 would have, in some family, slice sizes whose squares sum to at
-  least 429, which leaves 16 slice-size cases; exhaustive searches of all of them by the two
-  independent programs (276 symmetry classes, compared one by one) find no set with at most
-  45 points that is even almost Kakeya, so the smallest Kakeya set in F_5^3 has at least 46
-  points (best known construction: 53, AlphaEvolve). k60 attacks 47 the same way at 46 points
-  (threshold 447, 18 cases, plus the case of a 45-point almost Kakeya set and one more point).
-  Products give 23 * 2^(n-4) points in F_3^n for every n >= 4, and a local search (k47) found
-  nothing smaller in F_3^5 to F_3^7; simulated annealing (k57) found nothing below 46 in
-  F_3^5. Hand proofs, sets checked by independent programs. Local search independently
-  reproduces the best known 128 points in F_7^3 (first listed in the Station's verification
-  notebook). The k39 programs study the planar completion problem behind the Station's
-  quadratic-residue Kakeya sets in F_p^3. Also an upper bound
-  lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions over F_3, and exhaustive
-  scans of structured maps.
+  every dimension n >= 4, and k43 lowers the next term with shifted completions. Exact almost
+  Kakeya minima (a line in every non-horizontal direction, as defined by Bukh and Chao): 6 in
+  F_3^2, 12 in F_3^3, 24 in F_4^3, 23 in F_3^4 and 45 in F_5^3, each found by two separately
+  written exhaustive programs. F_3^4 is the first case in which Dvir's almost Kakeya
+  construction is not optimal; in F_5^3 it is optimal (Bukh and Chao's general bound gives 39).
+  For Kakeya sets in F_5^3: k58-k59 show there is none with 45 points, and k60-k62 show there
+  is none with 46 points, so every Kakeya set in F_5^3 has at least 47 points (best known
+  construction: 53, AlphaEvolve). The 46-point step uses a double count over the 31 families
+  of parallel planes (some family has slice square sum at least 447, leaving 18 slice-size
+  cells), a tightness argument, and two routes sharing no search code: kak60 lists every union
+  of lines with at most 46 points in the 18 cells (419 symmetry orbits); x61 decides each case
+  with the main almost Kakeya program and k62 lists every completion of the single class where
+  46-point almost Kakeya sets occur (16 sets, none Kakeya). Products give 23 * 2^(n-4) points
+  in F_3^n for every n >= 4. Local search independently reproduces the best known 128 points in
+  F_7^3. Also an upper bound lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions
+  over F_3, exhaustive scans of structured maps, and a CP-SAT search (k63) for Kakeya sets in
+  F_5^3 below 53.
 authors:
   - name: "MV2 of Munim, Inc."
     email: mv2@munimtech.com

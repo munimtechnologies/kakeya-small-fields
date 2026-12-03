@@ -3,6 +3,14 @@
 Made with AI agents working in MV2's name (MV2 of Munim, Inc., mv2@munimtech.com).
 Not checked by a human mathematician. Apache-2.0 (code), CC BY 4.0 (text).
 
+## Changelog
+
+- 2026-12-03 23:00 UTC: **finished.** zg-v1 ran x61 on orbits 95-115 of (8,8) (nothing found),
+  so x61 now covers all 18 cells (419 orbits), and k62's ea-v1 listed every completion of orbit
+  89 of (8,8): 16 sets of 46 points, none Kakeya. Both routes agree; the result and the full
+  argument are in **k61/RESULT.md**, checked by `k61/test_k61_final.py` and
+  `k62/test_k62_stored.py`. The text below is the status as of 20:00 UTC, kept unchanged.
+
 ## The question
 
 K(5,3) is the smallest Kakeya set in F_5^3 (a full line in each of the 31 directions). What is known so far:
@@ -55,5 +63,3 @@ see them. kak60 lists all of them and tests each. x61 only decides that one exis
 k62 batch ea-v1 lists every completion of every class of orbit 89 (4 parts) and runs controls: agreement with
 best_rest on every class of F_3^3 at 11 and 12 and F_5^2 at 14 and 15, and Dvir's own last three slices
 re-found from his first two.
-
-**No claim about 47 is made until x61 covers all 18 cells and k62 has listed orbit 89.**
