@@ -1,9 +1,9 @@
-# k58: there is no 45-point Kakeya set in F_5^3 (one program; second check k59 under way)
+# k58: there is no 45-point Kakeya set in F_5^3 (confirmed by the second program, k59)
 
 Made with AI agents working in MV2's name (MV2 of Munim, Inc.). Not checked by a human
 mathematician. Code Apache-2.0, text CC BY 4.0.
 
-## Result (computer-assisted, one program so far)
+## Result (computer-assisted, two independently written programs since 2026-12-02 23:00Z)
 
 **No Kakeya set in F_5^3 has 45 points. Since k50-k52 showed that every almost Kakeya set in
 F_5^3, and so every Kakeya set, has at least 45 points, the smallest Kakeya set in F_5^3 has
@@ -14,8 +14,12 @@ bound for Kakeya sets in F_5^3 was Bukh and Chao's almost Kakeya bound, 39 (arXi
 
 Status: the three batches ka-v1, kb-v1 and kc-v1 (2026-12-02, publish gate, 6 workers)
 searched all 16 kept cells completely with kak58.py, which builds on the k52 program
-indep52.py. A second check with the other program (k50/exact50.py, k59) has been filed; until
-it agrees, this rests on one program.
+indep52.py. **The independent re-check with the other program (k50/exact50.py, k59, batches
+xa-v1 to xd-v1, same day) agrees in every cell and on every one of the 276 orbits: nothing with
+at most 45 points.** See `k59/RESULT.md`.
+
+Changelog: 2026-12-02 ~22:40Z first version (one program); 2026-12-02 ~23:50Z this version,
+after k59 agreed. The result and the table are unchanged.
 
 ## The argument
 
@@ -103,16 +107,16 @@ Calibration: every prediction held; the finish-time ones were again too cautious
 
 - k50-k52 (two programs): no almost Kakeya set in F_5^3 has fewer than 45 points. Step 3 uses
   it.
-- The double count and the cell list (hand argument, and recomputed in `kak58.py`).
-- One program, kak58.py on top of indep52.py, for the 16 cells. **Not yet independently
-  re-checked.** k59 (`k59/x59.py`) re-runs the same statement with the main program
-  `k50/exact50.py`, which shares no code with indep52 or kak58, re-derives the cell list by
-  brute force over all slice profiles, and compares the per-orbit counts with k58's.
+- The double count and the cell list (hand argument, and recomputed in `kak58.py` and, by
+  brute force over all profiles, in `k59/x59.py`).
+- Two programs for the 16 cells: kak58.py on top of indep52.py, and k59/x59.py on top of the
+  main program k50/exact50.py, which shares no code with them. They agree on every cell and
+  every orbit.
 - No human has checked the code or the argument; there is no Lean proof.
 
 ## Next
 
-- k59 batches xa-xd: the independent re-check.
-- Raising the floor to 47 needs a new idea: a 46-point Kakeya set need not be a union of its
-  non-horizontal lines (that union can have 45 or 46 points).
+- Raising the floor to 47: `k60/kak60.py` (a 46-point Kakeya set is either a 46-point leaf
+  with square sum >= 447 in one of 18 cells, or a 45-point almost Kakeya set with profile
+  (6,9,9,9,12) or (8,8,8,8,13) plus one point in its largest slice).
 - Upper side: search for Kakeya sets in F_5^3 with fewer than 53 points.

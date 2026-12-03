@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), no 45-point Kakeya set in F_5^3, Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
+title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), every Kakeya set in F_5^3 has at least 46 points (two independent programs), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
   Computer-assisted results on the smallest Kakeya sets over finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
@@ -23,13 +23,14 @@ abstract: >-
   for F_5^3, where the two programs agree on all 20 slice-size cases, 433 symmetry classes
   one by one and the rest by cell totals). F_3^4 is the first case in which Dvir's almost
   Kakeya construction (24 points there) is not optimal; in F_5^3 it is optimal (Bukh and
-  Chao's general bound gives 39), so every Kakeya set in F_5^3 has at least 45 points. k58
-  goes one further: a double count over the 31 families of parallel planes shows that a
+  Chao's general bound gives 39), so every Kakeya set in F_5^3 has at least 45 points. k58 and
+  k59 go one further: a double count over the 31 families of parallel planes shows that a
   45-point Kakeya set in F_5^3 would have, in some family, slice sizes whose squares sum to at
-  least 429, which leaves 16 slice-size cases; an exhaustive search of all of them (one
-  program so far; an independent re-check with the other program, k59, is under way) finds no
-  set with at most 45 points that is even almost Kakeya, so the smallest Kakeya set in F_5^3
-  has at least 46 points.
+  least 429, which leaves 16 slice-size cases; exhaustive searches of all of them by the two
+  independent programs (276 symmetry classes, compared one by one) find no set with at most
+  45 points that is even almost Kakeya, so the smallest Kakeya set in F_5^3 has at least 46
+  points (best known construction: 53, AlphaEvolve). k60 attacks 47 the same way at 46 points
+  (threshold 447, 18 cases, plus the case of a 45-point almost Kakeya set and one more point).
   Products give 23 * 2^(n-4) points in F_3^n for every n >= 4, and a local search (k47) found
   nothing smaller in F_3^5 to F_3^7; simulated annealing (k57) found nothing below 46 in
   F_3^5. Hand proofs, sets checked by independent programs. Local search independently

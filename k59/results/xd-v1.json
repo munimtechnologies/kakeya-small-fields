@@ -1,0 +1,1386 @@
+{
+ "label": "xd-v1",
+ "runner": "k59/x59",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "q": 5,
+ "m": 2,
+ "T": 45,
+ "errors": {},
+ "plan": [
+  [
+   7,
+   8,
+   [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ]
+  ]
+ ],
+ "exact50_sha256": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+ "x59_sha256": "bfcab7f3d163134c0b798c37365061855b66abaedda409d9997fe1ff13c92ff2",
+ "orbit_reps": {
+  "7": 58
+ },
+ "orbit_seconds": 4.55,
+ "mode": "parallel",
+ "pool": {
+  "workers": 6,
+  "startup_seconds": 0.15
+ },
+ "units": [
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 29,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "b_sets": 101032,
+   "canonical": 12629,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 99079,
+   "status": "done",
+   "seconds": 11.95,
+   "pid": 35540
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 30,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "b_sets": 98496,
+   "canonical": 12312,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 145702,
+   "status": "done",
+   "seconds": 13.32,
+   "pid": 9664
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 31,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "b_sets": 103264,
+   "canonical": 12908,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 71084,
+   "status": "done",
+   "seconds": 9.53,
+   "pid": 36984
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 32,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "b_sets": 103296,
+   "canonical": 12912,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 59792,
+   "status": "done",
+   "seconds": 12.04,
+   "pid": 14360
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 33,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "b_sets": 116624,
+   "canonical": 14578,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 146150,
+   "status": "done",
+   "seconds": 15.27,
+   "pid": 9388
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 34,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "b_sets": 99912,
+   "canonical": 12489,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 97666,
+   "status": "done",
+   "seconds": 11.76,
+   "pid": 26912
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 35,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "b_sets": 105776,
+   "canonical": 13222,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 115958,
+   "status": "done",
+   "seconds": 10.61,
+   "pid": 36984
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 36,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "b_sets": 104536,
+   "canonical": 13067,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 108955,
+   "status": "done",
+   "seconds": 10.5,
+   "pid": 26912
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 37,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "b_sets": 100240,
+   "canonical": 12530,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 77878,
+   "status": "done",
+   "seconds": 9.98,
+   "pid": 35540
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 38,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "b_sets": 102032,
+   "canonical": 12754,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 90419,
+   "status": "done",
+   "seconds": 10.66,
+   "pid": 14360
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 39,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "b_sets": 118816,
+   "canonical": 14852,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 107829,
+   "status": "done",
+   "seconds": 12.78,
+   "pid": 9664
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 40,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "b_sets": 104176,
+   "canonical": 13022,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 91143,
+   "status": "done",
+   "seconds": 9.94,
+   "pid": 9388
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 41,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "b_sets": 109976,
+   "canonical": 13747,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 136421,
+   "status": "done",
+   "seconds": 13.45,
+   "pid": 36984
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 42,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "b_sets": 101456,
+   "canonical": 12682,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 83316,
+   "status": "done",
+   "seconds": 12.27,
+   "pid": 35540
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 43,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "b_sets": 109496,
+   "canonical": 13687,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 106398,
+   "status": "done",
+   "seconds": 12.18,
+   "pid": 26912
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 44,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "b_sets": 98112,
+   "canonical": 12264,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 109019,
+   "status": "done",
+   "seconds": 11.63,
+   "pid": 14360
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 45,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "b_sets": 95648,
+   "canonical": 11956,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 84694,
+   "status": "done",
+   "seconds": 11.11,
+   "pid": 9388
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 46,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "b_sets": 103432,
+   "canonical": 12929,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 97520,
+   "status": "done",
+   "seconds": 10.51,
+   "pid": 9664
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 47,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "b_sets": 99784,
+   "canonical": 12473,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 140651,
+   "status": "done",
+   "seconds": 12.63,
+   "pid": 36984
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 48,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "b_sets": 101824,
+   "canonical": 12728,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 97212,
+   "status": "done",
+   "seconds": 12.96,
+   "pid": 35540
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 49,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "b_sets": 96336,
+   "canonical": 12042,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 75904,
+   "status": "done",
+   "seconds": 10.33,
+   "pid": 14360
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 50,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "b_sets": 106976,
+   "canonical": 13372,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 114876,
+   "status": "done",
+   "seconds": 12.86,
+   "pid": 26912
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 51,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "b_sets": 95744,
+   "canonical": 11968,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 96173,
+   "status": "done",
+   "seconds": 10.32,
+   "pid": 9388
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 52,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "b_sets": 141072,
+   "canonical": 17634,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 185573,
+   "status": "done",
+   "seconds": 16.8,
+   "pid": 9664
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 53,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "b_sets": 91248,
+   "canonical": 11406,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 117699,
+   "status": "done",
+   "seconds": 10.48,
+   "pid": 14360
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 54,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "b_sets": 106360,
+   "canonical": 13295,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 199877,
+   "status": "done",
+   "seconds": 15.6,
+   "pid": 36984
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 55,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "b_sets": 97920,
+   "canonical": 12240,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 138637,
+   "status": "done",
+   "seconds": 12.6,
+   "pid": 9388
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 56,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "b_sets": 93384,
+   "canonical": 11673,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 74401,
+   "status": "done",
+   "seconds": 10.36,
+   "pid": 35540
+  },
+  {
+   "kind": "unit",
+   "a": 7,
+   "b": 8,
+   "rep_index": 57,
+   "A": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "b_sets": 91160,
+   "canonical": 11395,
+   "found": 0,
+   "found_examples": [],
+   "nodes": 60497,
+   "status": "done",
+   "seconds": 8.87,
+   "pid": 26912
+  }
+ ],
+ "partial": [],
+ "unit_errors": [],
+ "not_run": [],
+ "cells": {
+  "7,8": {
+   "a": 7,
+   "b": 8,
+   "reps_total": 58,
+   "reps_planned": 29,
+   "reps_done": 29,
+   "planned_done": true,
+   "complete": false,
+   "b_sets": 2998128,
+   "canonical": 374766,
+   "found": 0,
+   "seconds": 343.3,
+   "k58_orbits": 58,
+   "signature_subset_of_k58": true,
+   "signature_equal_k58": false
+  }
+ },
+ "found_examples": [],
+ "check": {
+  "orbit_counts_ok": true,
+  "found_total": 0,
+  "complete_cells": [],
+  "planned_done_cells": [
+   "7,8"
+  ],
+  "known_mismatch": [],
+  "k58_signature_mismatch": [],
+  "found_literal_ok": true
+ },
+ "seconds": 66.7,
+ "k58_reports": {
+  "ka-v1": {
+   "sha256": "9ae4841806a9dba97bc46d1ed69aa78acaa3146e032657818613c108d04191c6",
+   "leaves_total": 0,
+   "units": 133
+  },
+  "kb-v1": {
+   "sha256": "cd7a96a540b45a5b631c41d41c914b7cb8790cb131cb3cff3ddf436e89c5e22b",
+   "leaves_total": 0,
+   "units": 85
+  },
+  "kc-v1": {
+   "sha256": "a3c28e9733497d0fd1518396916a4bf3fb36258a1c394d375acf8ada93d0b0a1",
+   "leaves_total": 0,
+   "units": 58
+  }
+ }
+}
