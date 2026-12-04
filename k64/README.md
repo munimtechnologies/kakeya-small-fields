@@ -11,8 +11,12 @@ mv2@munimtech.com). Not checked by a human mathematician.
   Station, arXiv:2608.23691).
 - k64 asks whether 47 is possible. If the search below comes back empty, the lower bound
   becomes 48. If it finds anything, the result is a 47-point Kakeya set and K(5,3) = 47.
-- Status: code and controls only. No F_5^3 result yet. A lower bound of 48 would also need a
-  second, independently written route before we claim it.
+- Status (2026-12-04): the first timed batch, `results/kb-v1.json`, passed all seven controls
+  and finished 31 of the 432 units with no hit: orbit 0 of every cell, all of (3,11) and (5,10)
+  (two cells complete) and orbit 89 of (8,8), the slowest orbit of the 46-point search
+  (104 s, 72 leaves). 382 CPU seconds in all. The remaining 401 units are being run in further
+  timed batches (`test_k64_b.py`, `test_k64_c.py`) and merged with `merge64.py`.
+- A lower bound of 48 would also need a second, independently written route before we claim it.
 
 ## Method (full argument in the docstring of `kak64.py`)
 
@@ -38,6 +42,8 @@ mv2@munimtech.com). Not checked by a human mathematician.
   F_3^3 at 13.
 - On every leaf of the controls, `plus_one` and `plus_two` are compared with literal brute
   force. `test_k64_a.py` also compares them on random F_5^3 configurations.
+- In kb-v1 every control passed; the F_5^2 at 17 control recovered all 3000 brute-force sets
+  after closure. The controls take about 2 s, so every batch runs them again.
 
 ## Running
 
@@ -45,8 +51,15 @@ mv2@munimtech.com). Not checked by a human mathematician.
     python kak64.py --out k64-out --cells "8,8;5,10" --reverse      # a subset
     python kak64.py --out k64-out --summary-only                    # rebuild summary.json
 
-Unit files from several machines can be merged by copying their `units/*.json` into one
-folder (with its `controls.json`) and running `--summary-only`.
+Timed batches (`gate_run`) write one JSON report each with their finished units under
+`units`; `results/` keeps them. Unit files from long runs and batch reports are merged with
+
+    python merge64.py --out merged results/kb-v1.json results/kc-v1.json --units-dir k64-out
+
+which keeps the first copy of each (cell, orbit), checks that second copies agree, checks
+that every source ran the same code (module hashes) and writes `merged/summary.json`. Its
+`statement` only says "no Kakeya set with 47 points" when all 432 units are present, every
+source's controls passed and no allowed hit was found.
 
 On a Linux machine, `inspiron/run-k64.sh` fetches the code, uses PyPy when uv can install it,
 and runs at the lowest CPU weight. Each finished unit is written to `units/a-b-i.json` right
@@ -57,3 +70,6 @@ away.
 - 2026-12-04, first filing: the timed gate batch stopped at its first line because the folder
   constant `K60` was shadowed by the imported module `kak60` (imported as `K60`). The folder
   constants are now `DIR52`, `DIR58`, `DIR60`. No search logic changed.
+- 2026-12-04, second filing (kb-v1): controls ok, 31 units, no hit (see above).
+- 2026-12-04, third filing: batches kc-v1 (the 16 small and middle cells) and kd-v1 ((7,8)
+  and (8,8)), `merge64.py` and its test, and `results/kb-v1.json`.
