@@ -1,0 +1,235 @@
+{
+ "job": "r2-48",
+ "rc": 0,
+ "error": null,
+ "seconds": 2995.6,
+ "T": 48,
+ "statement": "no Kakeya set in F_5^3 with 48 points in any of the 22 cells (route 2, route48 at KMAX 3); so K(5,3) >= 49",
+ "controls_ok": true,
+ "unit_files": 495,
+ "totals": {
+  "b_sets": 64692138,
+  "canonical": 7589116,
+  "survivors": 145,
+  "survivor_without_union": 0,
+  "unions": 1052,
+  "states": 1660792,
+  "k0": 972,
+  "k1": 64,
+  "k2": 16,
+  "out_of_range": 0,
+  "candidates": 19628,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_not_almost": 0,
+  "horizontal_mismatch": 0,
+  "k3": 0,
+  "seconds": 11957.88,
+  "cells_complete": 22,
+  "units_done": 495,
+  "units_total": 495
+ },
+ "cells": {
+  "3,9": {
+   "done": 2,
+   "of": 2,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "3,10": {
+   "done": 2,
+   "of": 2,
+   "canonical": 132,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "3,11": {
+   "done": 2,
+   "of": 2,
+   "canonical": 1373,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,7": {
+   "done": 5,
+   "of": 5,
+   "canonical": 1,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,8": {
+   "done": 5,
+   "of": 5,
+   "canonical": 36,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,9": {
+   "done": 5,
+   "of": 5,
+   "canonical": 1203,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,10": {
+   "done": 5,
+   "of": 5,
+   "canonical": 15817,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,11": {
+   "done": 5,
+   "of": 5,
+   "canonical": 74538,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,5": {
+   "done": 11,
+   "of": 11,
+   "canonical": 135,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,6": {
+   "done": 11,
+   "of": 11,
+   "canonical": 1275,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,7": {
+   "done": 11,
+   "of": 11,
+   "canonical": 6772,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,8": {
+   "done": 11,
+   "of": 11,
+   "canonical": 28361,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,9": {
+   "done": 11,
+   "of": 11,
+   "canonical": 108891,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,10": {
+   "done": 11,
+   "of": 11,
+   "canonical": 335275,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,6": {
+   "done": 27,
+   "of": 27,
+   "canonical": 1976,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,7": {
+   "done": 27,
+   "of": 27,
+   "canonical": 21430,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 2
+   }
+  },
+  "6,8": {
+   "done": 27,
+   "of": 27,
+   "canonical": 151524,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,9": {
+   "done": 27,
+   "of": 27,
+   "canonical": 625570,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 4
+   }
+  },
+  "7,7": {
+   "done": 58,
+   "of": 58,
+   "canonical": 156601,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 6
+   }
+  },
+  "7,8": {
+   "done": 58,
+   "of": 58,
+   "canonical": 809536,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 2
+   }
+  },
+  "7,9": {
+   "done": 58,
+   "of": 58,
+   "canonical": 2506240,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "47": 2,
+    "48": 45
+   }
+  },
+  "8,8": {
+   "done": 116,
+   "of": 116,
+   "canonical": 2742430,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "46": 16,
+    "47": 62,
+    "48": 913
+   }
+  }
+ },
+ "hits": [],
+ "tarball": "kakeya-r2-48.tar.gz",
+ "tarball_sha256": "26a98767837b33dafc3bbd15b2e7cb6bdf2e6699fa726626dd87532e2b8369cb",
+ "module_hashes": {
+  "exact50_sha256": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+  "route48_sha256": "59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4",
+  "route2_48_sha256": "03ddeb053689835f7962e542dff6dccb770eaa244817501cb9dcbb85c4ed3343"
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}

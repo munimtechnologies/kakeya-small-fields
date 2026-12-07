@@ -1,0 +1,239 @@
+{
+ "job": "r1-48",
+ "rc": 0,
+ "error": null,
+ "seconds": 3758.6,
+ "T": 48,
+ "statement": "no Kakeya set in F_5^3 with 48 points in any of the 22 cells (route 1, kak67); so K(5,3) >= 49",
+ "controls_ok": true,
+ "unit_files": 495,
+ "totals": {
+  "b_sets": 64692138,
+  "canonical": 7589116,
+  "leaves": 926,
+  "k0": 846,
+  "k1": 64,
+  "k2": 16,
+  "out_of_range": 0,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_mismatch": 0,
+  "literal_not_almost": 0,
+  "plus_one_checked": 0,
+  "plus_one_mismatch": 0,
+  "plus_two_checked": 0,
+  "plus_two_mismatch": 0,
+  "k3": 0,
+  "plus_three_checked": 0,
+  "plus_three_mismatch": 0,
+  "seconds": 15022.3,
+  "cells_complete": 22,
+  "units_done": 495,
+  "units_total": 495
+ },
+ "cells": {
+  "3,9": {
+   "done": 2,
+   "of": 2,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "3,10": {
+   "done": 2,
+   "of": 2,
+   "canonical": 132,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "3,11": {
+   "done": 2,
+   "of": 2,
+   "canonical": 1373,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,7": {
+   "done": 5,
+   "of": 5,
+   "canonical": 1,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,8": {
+   "done": 5,
+   "of": 5,
+   "canonical": 36,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,9": {
+   "done": 5,
+   "of": 5,
+   "canonical": 1203,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,10": {
+   "done": 5,
+   "of": 5,
+   "canonical": 15817,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "4,11": {
+   "done": 5,
+   "of": 5,
+   "canonical": 74538,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,5": {
+   "done": 11,
+   "of": 11,
+   "canonical": 135,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,6": {
+   "done": 11,
+   "of": 11,
+   "canonical": 1275,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,7": {
+   "done": 11,
+   "of": 11,
+   "canonical": 6772,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,8": {
+   "done": 11,
+   "of": 11,
+   "canonical": 28361,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,9": {
+   "done": 11,
+   "of": 11,
+   "canonical": 108891,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "5,10": {
+   "done": 11,
+   "of": 11,
+   "canonical": 335275,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,6": {
+   "done": 27,
+   "of": 27,
+   "canonical": 1976,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,7": {
+   "done": 27,
+   "of": 27,
+   "canonical": 21430,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 2
+   }
+  },
+  "6,8": {
+   "done": 27,
+   "of": 27,
+   "canonical": 151524,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {}
+  },
+  "6,9": {
+   "done": 27,
+   "of": 27,
+   "canonical": 625570,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 4
+   }
+  },
+  "7,7": {
+   "done": 58,
+   "of": 58,
+   "canonical": 156601,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 6
+   }
+  },
+  "7,8": {
+   "done": 58,
+   "of": 58,
+   "canonical": 809536,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "48": 2
+   }
+  },
+  "7,9": {
+   "done": 58,
+   "of": 58,
+   "canonical": 2506240,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "47": 2,
+    "48": 45
+   }
+  },
+  "8,8": {
+   "done": 116,
+   "of": 116,
+   "canonical": 2742430,
+   "hits": 0,
+   "allowed": 0,
+   "by_total": {
+    "46": 16,
+    "47": 62,
+    "48": 787
+   }
+  }
+ },
+ "hits": [],
+ "tarball": "kakeya-r1-48.tar.gz",
+ "tarball_sha256": "b86ec05dde1de9977a4b5d34efa9ef4a34bad9e9a3bea5c3fd4408323bdf9503",
+ "module_hashes": {
+  "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+  "kak58_sha256": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+  "kak60_sha256": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+  "kak64_sha256": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+  "kak67_sha256": "db23f94db73e889f44cb584a2dbaf8dde451f98f0d59dbdc1a3acf334abf1f03"
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}
