@@ -1,0 +1,307 @@
+{
+ "job": "kakeya-r1-50est",
+ "route": 1,
+ "T": 50,
+ "cells_arg": "",
+ "rc": 4,
+ "error": null,
+ "seconds": 1154.5,
+ "statement": "cost sample only; no claim",
+ "controls_ok": true,
+ "reps_count": {
+  "3": 2,
+  "4": 5,
+  "5": 11,
+  "6": 27,
+  "7": 58,
+  "8": 116
+ },
+ "unit_files": 46,
+ "partial_files": 4,
+ "totals": {
+  "b_sets": 8089609,
+  "canonical": 831981,
+  "leaves": 1005,
+  "k0": 942,
+  "k1": 61,
+  "k2": 2,
+  "out_of_range": 0,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_mismatch": 0,
+  "literal_not_almost": 0,
+  "plus_one_checked": 0,
+  "plus_one_mismatch": 0,
+  "plus_two_checked": 0,
+  "plus_two_mismatch": 0,
+  "k3": 0,
+  "plus_three_checked": 0,
+  "plus_three_mismatch": 0,
+  "k4": 0,
+  "plus_four_checked": 0,
+  "plus_four_mismatch": 0,
+  "k5": 0,
+  "plus_five_checked": 0,
+  "plus_five_mismatch": 0,
+  "k6": 0,
+  "plus_six_checked": 0,
+  "plus_six_mismatch": 0,
+  "k7": 0,
+  "plus_seven_checked": 0,
+  "plus_seven_mismatch": 0,
+  "kakeya_leaves": 0,
+  "seconds": 1516.86,
+  "cells_complete": 3,
+  "units_done": 46,
+  "units_total": 649
+ },
+ "cells": {
+  "3,9": {
+   "done": 2,
+   "of": 2,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.01,
+   "by_total": {}
+  },
+  "3,10": {
+   "done": 2,
+   "of": 2,
+   "canonical": 132,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.08,
+   "by_total": {}
+  },
+  "3,11": {
+   "done": 2,
+   "of": 2,
+   "canonical": 1373,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.53,
+   "by_total": {}
+  },
+  "4,7": {
+   "done": 2,
+   "of": 5,
+   "canonical": 1,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.0,
+   "by_total": {}
+  },
+  "4,8": {
+   "done": 2,
+   "of": 5,
+   "canonical": 18,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.02,
+   "by_total": {}
+  },
+  "4,9": {
+   "done": 2,
+   "of": 5,
+   "canonical": 252,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.16,
+   "by_total": {}
+  },
+  "4,10": {
+   "done": 2,
+   "of": 5,
+   "canonical": 6296,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 2.09,
+   "by_total": {}
+  },
+  "4,11": {
+   "done": 2,
+   "of": 5,
+   "canonical": 31328,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 10.88,
+   "by_total": {}
+  },
+  "5,5": {
+   "done": 2,
+   "of": 11,
+   "canonical": 130,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.03,
+   "by_total": {}
+  },
+  "5,6": {
+   "done": 2,
+   "of": 11,
+   "canonical": 1254,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.26,
+   "by_total": {}
+  },
+  "5,7": {
+   "done": 2,
+   "of": 11,
+   "canonical": 6288,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 1.43,
+   "by_total": {}
+  },
+  "5,8": {
+   "done": 2,
+   "of": 11,
+   "canonical": 20913,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 5.29,
+   "by_total": {}
+  },
+  "5,9": {
+   "done": 2,
+   "of": 11,
+   "canonical": 53474,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 13.82,
+   "by_total": {}
+  },
+  "5,10": {
+   "done": 2,
+   "of": 11,
+   "canonical": 113048,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 43.47,
+   "by_total": {}
+  },
+  "5,11": {
+   "done": 2,
+   "of": 11,
+   "canonical": 198316,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 178.81,
+   "by_total": {}
+  },
+  "6,6": {
+   "done": 2,
+   "of": 27,
+   "canonical": 1276,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.28,
+   "by_total": {}
+  },
+  "6,7": {
+   "done": 2,
+   "of": 27,
+   "canonical": 6747,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 1.57,
+   "by_total": {}
+  },
+  "6,8": {
+   "done": 2,
+   "of": 27,
+   "canonical": 25231,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 10.65,
+   "by_total": {}
+  },
+  "6,9": {
+   "done": 2,
+   "of": 27,
+   "canonical": 71234,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 81.47,
+   "by_total": {}
+  },
+  "6,10": {
+   "done": 2,
+   "of": 27,
+   "canonical": 153725,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 600.28,
+   "by_total": {}
+  },
+  "7,7": {
+   "done": 2,
+   "of": 58,
+   "canonical": 8731,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 2.21,
+   "by_total": {
+    "48": 2,
+    "49": 5,
+    "50": 85
+   }
+  },
+  "7,8": {
+   "done": 2,
+   "of": 58,
+   "canonical": 35145,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 29.73,
+   "by_total": {
+    "49": 52,
+    "50": 172
+   }
+  },
+  "7,9": {
+   "done": 2,
+   "of": 58,
+   "canonical": 97069,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 533.79,
+   "by_total": {
+    "49": 4,
+    "50": 685
+   }
+  },
+  "8,8": {
+   "done": 0,
+   "of": 116,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "8,9": {
+   "done": 0,
+   "of": 116,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  }
+ },
+ "hits": [],
+ "tarball": "kakeya-r1-50est.tar.gz",
+ "tarball_sha256": "49731d3de57d1a66d6b6eba78d98e4ec4e39014f82e302004764070bd25cf304",
+ "module_hashes": {
+  "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+  "kak58_sha256": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+  "kak60_sha256": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+  "kak64_sha256": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+  "kak68_sha256": "591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3"
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}

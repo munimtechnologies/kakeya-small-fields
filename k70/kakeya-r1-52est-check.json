@@ -1,0 +1,365 @@
+{
+ "job": "kakeya-r1-52est",
+ "route": 1,
+ "T": 52,
+ "cells_arg": "",
+ "rc": 4,
+ "error": null,
+ "seconds": 3607.7,
+ "statement": "cost sample only; no claim",
+ "controls_ok": true,
+ "reps_count": {
+  "3": 2,
+  "4": 5,
+  "5": 11,
+  "6": 27,
+  "7": 58,
+  "8": 116,
+  "9": 207
+ },
+ "unit_files": 47,
+ "partial_files": 13,
+ "totals": {
+  "b_sets": 7712766,
+  "canonical": 766593,
+  "leaves": 26551,
+  "k0": 23265,
+  "k1": 2970,
+  "k2": 257,
+  "out_of_range": 0,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_mismatch": 0,
+  "literal_not_almost": 0,
+  "plus_one_checked": 0,
+  "plus_one_mismatch": 0,
+  "plus_two_checked": 0,
+  "plus_two_mismatch": 0,
+  "k3": 57,
+  "plus_three_checked": 0,
+  "plus_three_mismatch": 0,
+  "k4": 2,
+  "plus_four_checked": 0,
+  "plus_four_mismatch": 0,
+  "k5": 0,
+  "plus_five_checked": 0,
+  "plus_five_mismatch": 0,
+  "k6": 0,
+  "plus_six_checked": 0,
+  "plus_six_mismatch": 0,
+  "k7": 0,
+  "plus_seven_checked": 0,
+  "plus_seven_mismatch": 0,
+  "kakeya_leaves": 0,
+  "seconds": 1486.9,
+  "cells_complete": 4,
+  "units_done": 47,
+  "units_total": 948
+ },
+ "cells": {
+  "3,9": {
+   "done": 2,
+   "of": 2,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.01,
+   "by_total": {}
+  },
+  "3,10": {
+   "done": 2,
+   "of": 2,
+   "canonical": 132,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.08,
+   "by_total": {}
+  },
+  "3,11": {
+   "done": 2,
+   "of": 2,
+   "canonical": 1373,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.59,
+   "by_total": {}
+  },
+  "3,12": {
+   "done": 2,
+   "of": 2,
+   "canonical": 6945,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 2.73,
+   "by_total": {}
+  },
+  "4,7": {
+   "done": 2,
+   "of": 5,
+   "canonical": 1,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.0,
+   "by_total": {}
+  },
+  "4,8": {
+   "done": 2,
+   "of": 5,
+   "canonical": 18,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.03,
+   "by_total": {}
+  },
+  "4,9": {
+   "done": 2,
+   "of": 5,
+   "canonical": 252,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.22,
+   "by_total": {}
+  },
+  "4,10": {
+   "done": 2,
+   "of": 5,
+   "canonical": 6296,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 2.79,
+   "by_total": {}
+  },
+  "4,11": {
+   "done": 2,
+   "of": 5,
+   "canonical": 31328,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 11.32,
+   "by_total": {}
+  },
+  "4,12": {
+   "done": 2,
+   "of": 5,
+   "canonical": 83003,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 31.34,
+   "by_total": {}
+  },
+  "5,5": {
+   "done": 2,
+   "of": 11,
+   "canonical": 130,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.04,
+   "by_total": {}
+  },
+  "5,6": {
+   "done": 2,
+   "of": 11,
+   "canonical": 1254,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.4,
+   "by_total": {}
+  },
+  "5,7": {
+   "done": 2,
+   "of": 11,
+   "canonical": 6288,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 1.98,
+   "by_total": {}
+  },
+  "5,8": {
+   "done": 2,
+   "of": 11,
+   "canonical": 20913,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 6.79,
+   "by_total": {}
+  },
+  "5,9": {
+   "done": 2,
+   "of": 11,
+   "canonical": 53474,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 15.4,
+   "by_total": {}
+  },
+  "5,10": {
+   "done": 2,
+   "of": 11,
+   "canonical": 113048,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 76.99,
+   "by_total": {
+    "52": 480
+   }
+  },
+  "5,11": {
+   "done": 2,
+   "of": 11,
+   "canonical": 198316,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 644.24,
+   "by_total": {
+    "51": 320,
+    "52": 1872
+   }
+  },
+  "6,6": {
+   "done": 2,
+   "of": 27,
+   "canonical": 1276,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0.28,
+   "by_total": {}
+  },
+  "6,7": {
+   "done": 2,
+   "of": 27,
+   "canonical": 6747,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 1.76,
+   "by_total": {}
+  },
+  "6,8": {
+   "done": 2,
+   "of": 27,
+   "canonical": 25231,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 20.78,
+   "by_total": {
+    "51": 216,
+    "52": 1198
+   }
+  },
+  "6,9": {
+   "done": 2,
+   "of": 27,
+   "canonical": 71234,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 351.13,
+   "by_total": {
+    "51": 24,
+    "52": 7240
+   }
+  },
+  "6,10": {
+   "done": 1,
+   "of": 27,
+   "canonical": 95458,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 204.83,
+   "by_total": {}
+  },
+  "6,11": {
+   "done": 0,
+   "of": 27,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "7,7": {
+   "done": 2,
+   "of": 58,
+   "canonical": 8731,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 3.78,
+   "by_total": {
+    "48": 2,
+    "49": 5,
+    "50": 85,
+    "51": 352,
+    "52": 1493
+   }
+  },
+  "7,8": {
+   "done": 2,
+   "of": 58,
+   "canonical": 35145,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 109.39,
+   "by_total": {
+    "49": 52,
+    "50": 172,
+    "51": 2058,
+    "52": 10982
+   }
+  },
+  "7,9": {
+   "done": 0,
+   "of": 58,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "7,10": {
+   "done": 0,
+   "of": 58,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "8,8": {
+   "done": 0,
+   "of": 116,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "8,9": {
+   "done": 0,
+   "of": 116,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  },
+  "9,9": {
+   "done": 0,
+   "of": 207,
+   "canonical": 0,
+   "hits": 0,
+   "allowed": 0,
+   "seconds": 0,
+   "by_total": {}
+  }
+ },
+ "hits": [],
+ "tarball": "kakeya-r1-52est.tar.gz",
+ "tarball_sha256": "4aa07075962aca99520f0a8c1d360b031cc1909d3c4d8cf07b8d6ea00aa81ee8",
+ "module_hashes": {
+  "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+  "kak58_sha256": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+  "kak60_sha256": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+  "kak64_sha256": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+  "kak68_sha256": "591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3"
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}
