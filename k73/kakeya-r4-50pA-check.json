@@ -1,0 +1,1654 @@
+{
+ "job": "kakeya-r4-50pA",
+ "route": 4,
+ "pruned_route": true,
+ "T": 50,
+ "cells_arg": "8,9+8,8",
+ "sample": 0,
+ "unit_cap": 0.0,
+ "rc": 4,
+ "error": null,
+ "seconds": 4437.7,
+ "statement": "not established by this run",
+ "controls_ok": true,
+ "controls_pruned": {
+  "F3_2_T6": true,
+  "F3_2_T7": true,
+  "F3_2_T8": true,
+  "F3_3_T12": true,
+  "F3_3_T13": true,
+  "F3_2_T9": true,
+  "F5_2_T16": true,
+  "F5_2_T17": true,
+  "F5_2_T18": true,
+  "F5_2_T19": true,
+  "F3_3_T15": true,
+  "F3_3_T16": true
+ },
+ "controls_cuts": {
+  "F3_2_T6": 0,
+  "F3_2_T7": 0,
+  "F3_2_T8": 0,
+  "F3_3_T12": 0,
+  "F3_3_T13": 0,
+  "F3_2_T9": 0,
+  "F5_2_T16": 1,
+  "F5_2_T17": 0,
+  "F5_2_T18": 0,
+  "F5_2_T19": 0,
+  "F3_3_T15": 0,
+  "F3_3_T16": 0
+ },
+ "reps_count": {
+  "3": 2,
+  "4": 5,
+  "5": 11,
+  "6": 27,
+  "7": 58,
+  "8": 116
+ },
+ "unit_files": 232,
+ "partial_files": 0,
+ "units_pruned_all": true,
+ "totals": {
+  "b_sets": 84528599,
+  "canonical": 9696781,
+  "survivors": 629,
+  "survivor_without_union": 0,
+  "unions": 1894,
+  "states": 13889784,
+  "k0": 1561,
+  "k1": 243,
+  "k2": 52,
+  "out_of_range": 0,
+  "candidates": 561995,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_not_almost": 0,
+  "horizontal_mismatch": 0,
+  "k3": 38,
+  "k4": 0,
+  "k5": 0,
+  "k6": 0,
+  "k7": 0,
+  "seconds": 17535.12,
+  "cells_complete": 2,
+  "units_done": 232,
+  "units_total": 649,
+  "prune_cuts": 1196927515,
+  "all_pruned": true
+ },
+ "cells": {
+  "3,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 2,
+   "complete": false,
+   "by_total": {}
+  },
+  "3,10": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 2,
+   "complete": false,
+   "by_total": {}
+  },
+  "3,11": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 2,
+   "complete": false,
+   "by_total": {}
+  },
+  "4,7": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 5,
+   "complete": false,
+   "by_total": {}
+  },
+  "4,8": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 5,
+   "complete": false,
+   "by_total": {}
+  },
+  "4,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 5,
+   "complete": false,
+   "by_total": {}
+  },
+  "4,10": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 5,
+   "complete": false,
+   "by_total": {}
+  },
+  "4,11": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 5,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,5": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,6": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,7": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,8": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,10": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "5,11": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 11,
+   "complete": false,
+   "by_total": {}
+  },
+  "6,6": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 27,
+   "complete": false,
+   "by_total": {}
+  },
+  "6,7": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 27,
+   "complete": false,
+   "by_total": {}
+  },
+  "6,8": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 27,
+   "complete": false,
+   "by_total": {}
+  },
+  "6,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 27,
+   "complete": false,
+   "by_total": {}
+  },
+  "6,10": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 27,
+   "complete": false,
+   "by_total": {}
+  },
+  "7,7": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 58,
+   "complete": false,
+   "by_total": {}
+  },
+  "7,8": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 58,
+   "complete": false,
+   "by_total": {}
+  },
+  "7,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "survivors": 0,
+   "unions": 0,
+   "states": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "prune_cuts": 0,
+   "reps_done": 0,
+   "reps_total": 58,
+   "complete": false,
+   "by_total": {}
+  },
+  "8,8": {
+   "b_sets": 21939440,
+   "canonical": 2742430,
+   "survivors": 599,
+   "unions": 1864,
+   "states": 13576066,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 5411.42,
+   "prune_cuts": 255330227,
+   "reps_done": 116,
+   "reps_total": 116,
+   "complete": true,
+   "by_total": {
+    "47": 38,
+    "48": 52,
+    "49": 243,
+    "50": 1531
+   }
+  },
+  "8,9": {
+   "b_sets": 62589159,
+   "canonical": 6954351,
+   "survivors": 30,
+   "unions": 30,
+   "states": 313718,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 12123.7,
+   "prune_cuts": 941597288,
+   "reps_done": 116,
+   "reps_total": 116,
+   "complete": true,
+   "by_total": {
+    "50": 30
+   }
+  }
+ },
+ "done_units": {
+  "8-8-0": {
+   "s": 185.9,
+   "pruned": true,
+   "cuts": 6284070
+  },
+  "8-8-1": {
+   "s": 13.68,
+   "pruned": true,
+   "cuts": 498577
+  },
+  "8-8-10": {
+   "s": 47.29,
+   "pruned": true,
+   "cuts": 2345912
+  },
+  "8-8-100": {
+   "s": 45.17,
+   "pruned": true,
+   "cuts": 2165969
+  },
+  "8-8-101": {
+   "s": 92.57,
+   "pruned": true,
+   "cuts": 4850290
+  },
+  "8-8-102": {
+   "s": 46.44,
+   "pruned": true,
+   "cuts": 2282055
+  },
+  "8-8-103": {
+   "s": 52.41,
+   "pruned": true,
+   "cuts": 2736557
+  },
+  "8-8-104": {
+   "s": 36.79,
+   "pruned": true,
+   "cuts": 1776609
+  },
+  "8-8-105": {
+   "s": 67.54,
+   "pruned": true,
+   "cuts": 3500605
+  },
+  "8-8-106": {
+   "s": 61.59,
+   "pruned": true,
+   "cuts": 3127145
+  },
+  "8-8-107": {
+   "s": 44.23,
+   "pruned": true,
+   "cuts": 2075758
+  },
+  "8-8-108": {
+   "s": 45.38,
+   "pruned": true,
+   "cuts": 2203209
+  },
+  "8-8-109": {
+   "s": 43.32,
+   "pruned": true,
+   "cuts": 2168768
+  },
+  "8-8-11": {
+   "s": 48.46,
+   "pruned": true,
+   "cuts": 2364568
+  },
+  "8-8-110": {
+   "s": 51.38,
+   "pruned": true,
+   "cuts": 2518285
+  },
+  "8-8-111": {
+   "s": 53.08,
+   "pruned": true,
+   "cuts": 2688295
+  },
+  "8-8-112": {
+   "s": 61.96,
+   "pruned": true,
+   "cuts": 3063482
+  },
+  "8-8-113": {
+   "s": 46.64,
+   "pruned": true,
+   "cuts": 2270356
+  },
+  "8-8-114": {
+   "s": 54.73,
+   "pruned": true,
+   "cuts": 2854411
+  },
+  "8-8-115": {
+   "s": 97.02,
+   "pruned": true,
+   "cuts": 5762086
+  },
+  "8-8-12": {
+   "s": 54.26,
+   "pruned": true,
+   "cuts": 2709554
+  },
+  "8-8-13": {
+   "s": 50.7,
+   "pruned": true,
+   "cuts": 2495947
+  },
+  "8-8-14": {
+   "s": 86.97,
+   "pruned": true,
+   "cuts": 4316033
+  },
+  "8-8-15": {
+   "s": 71.63,
+   "pruned": true,
+   "cuts": 3660418
+  },
+  "8-8-16": {
+   "s": 43.11,
+   "pruned": true,
+   "cuts": 2084378
+  },
+  "8-8-17": {
+   "s": 24.98,
+   "pruned": true,
+   "cuts": 1112412
+  },
+  "8-8-18": {
+   "s": 35.29,
+   "pruned": true,
+   "cuts": 1688387
+  },
+  "8-8-19": {
+   "s": 37.64,
+   "pruned": true,
+   "cuts": 1781744
+  },
+  "8-8-2": {
+   "s": 16.54,
+   "pruned": true,
+   "cuts": 607367
+  },
+  "8-8-20": {
+   "s": 16.63,
+   "pruned": true,
+   "cuts": 698905
+  },
+  "8-8-21": {
+   "s": 15.11,
+   "pruned": true,
+   "cuts": 611884
+  },
+  "8-8-22": {
+   "s": 19.17,
+   "pruned": true,
+   "cuts": 826703
+  },
+  "8-8-23": {
+   "s": 25.34,
+   "pruned": true,
+   "cuts": 1126451
+  },
+  "8-8-24": {
+   "s": 15.56,
+   "pruned": true,
+   "cuts": 612960
+  },
+  "8-8-25": {
+   "s": 32.59,
+   "pruned": true,
+   "cuts": 1556650
+  },
+  "8-8-26": {
+   "s": 32.12,
+   "pruned": true,
+   "cuts": 1466647
+  },
+  "8-8-27": {
+   "s": 28.04,
+   "pruned": true,
+   "cuts": 1214188
+  },
+  "8-8-28": {
+   "s": 22.34,
+   "pruned": true,
+   "cuts": 952051
+  },
+  "8-8-29": {
+   "s": 42.78,
+   "pruned": true,
+   "cuts": 2089310
+  },
+  "8-8-3": {
+   "s": 29.32,
+   "pruned": true,
+   "cuts": 1218344
+  },
+  "8-8-30": {
+   "s": 39.15,
+   "pruned": true,
+   "cuts": 1945092
+  },
+  "8-8-31": {
+   "s": 29.25,
+   "pruned": true,
+   "cuts": 1421466
+  },
+  "8-8-32": {
+   "s": 19.1,
+   "pruned": true,
+   "cuts": 804483
+  },
+  "8-8-33": {
+   "s": 30.87,
+   "pruned": true,
+   "cuts": 1431462
+  },
+  "8-8-34": {
+   "s": 25.21,
+   "pruned": true,
+   "cuts": 1100731
+  },
+  "8-8-35": {
+   "s": 27.81,
+   "pruned": true,
+   "cuts": 1289475
+  },
+  "8-8-36": {
+   "s": 29.35,
+   "pruned": true,
+   "cuts": 1328727
+  },
+  "8-8-37": {
+   "s": 27.07,
+   "pruned": true,
+   "cuts": 1203787
+  },
+  "8-8-38": {
+   "s": 45.96,
+   "pruned": true,
+   "cuts": 2184282
+  },
+  "8-8-39": {
+   "s": 41.66,
+   "pruned": true,
+   "cuts": 2049047
+  },
+  "8-8-4": {
+   "s": 8.45,
+   "pruned": true,
+   "cuts": 200948
+  },
+  "8-8-40": {
+   "s": 25.53,
+   "pruned": true,
+   "cuts": 1149361
+  },
+  "8-8-41": {
+   "s": 20.65,
+   "pruned": true,
+   "cuts": 869798
+  },
+  "8-8-42": {
+   "s": 23.39,
+   "pruned": true,
+   "cuts": 1006569
+  },
+  "8-8-43": {
+   "s": 13.61,
+   "pruned": true,
+   "cuts": 504214
+  },
+  "8-8-44": {
+   "s": 29.74,
+   "pruned": true,
+   "cuts": 1340119
+  },
+  "8-8-45": {
+   "s": 18.52,
+   "pruned": true,
+   "cuts": 734204
+  },
+  "8-8-46": {
+   "s": 27.37,
+   "pruned": true,
+   "cuts": 1244320
+  },
+  "8-8-47": {
+   "s": 28.66,
+   "pruned": true,
+   "cuts": 1360389
+  },
+  "8-8-48": {
+   "s": 32.34,
+   "pruned": true,
+   "cuts": 1562276
+  },
+  "8-8-49": {
+   "s": 42.25,
+   "pruned": true,
+   "cuts": 2027911
+  },
+  "8-8-5": {
+   "s": 9.91,
+   "pruned": true,
+   "cuts": 304098
+  },
+  "8-8-50": {
+   "s": 31.0,
+   "pruned": true,
+   "cuts": 1426199
+  },
+  "8-8-51": {
+   "s": 28.45,
+   "pruned": true,
+   "cuts": 1322714
+  },
+  "8-8-52": {
+   "s": 18.87,
+   "pruned": true,
+   "cuts": 755979
+  },
+  "8-8-53": {
+   "s": 30.55,
+   "pruned": true,
+   "cuts": 1409027
+  },
+  "8-8-54": {
+   "s": 21.85,
+   "pruned": true,
+   "cuts": 933386
+  },
+  "8-8-55": {
+   "s": 30.77,
+   "pruned": true,
+   "cuts": 1414978
+  },
+  "8-8-56": {
+   "s": 36.58,
+   "pruned": true,
+   "cuts": 1688988
+  },
+  "8-8-57": {
+   "s": 17.81,
+   "pruned": true,
+   "cuts": 723536
+  },
+  "8-8-58": {
+   "s": 63.31,
+   "pruned": true,
+   "cuts": 3015091
+  },
+  "8-8-59": {
+   "s": 62.35,
+   "pruned": true,
+   "cuts": 2979032
+  },
+  "8-8-6": {
+   "s": 210.29,
+   "pruned": true,
+   "cuts": 9410487
+  },
+  "8-8-60": {
+   "s": 90.98,
+   "pruned": true,
+   "cuts": 4183887
+  },
+  "8-8-61": {
+   "s": 59.19,
+   "pruned": true,
+   "cuts": 2759838
+  },
+  "8-8-62": {
+   "s": 130.7,
+   "pruned": true,
+   "cuts": 6416880
+  },
+  "8-8-63": {
+   "s": 10.4,
+   "pruned": true,
+   "cuts": 342460
+  },
+  "8-8-64": {
+   "s": 25.32,
+   "pruned": true,
+   "cuts": 1096212
+  },
+  "8-8-65": {
+   "s": 18.02,
+   "pruned": true,
+   "cuts": 677386
+  },
+  "8-8-66": {
+   "s": 22.61,
+   "pruned": true,
+   "cuts": 1023877
+  },
+  "8-8-67": {
+   "s": 26.68,
+   "pruned": true,
+   "cuts": 1182006
+  },
+  "8-8-68": {
+   "s": 37.23,
+   "pruned": true,
+   "cuts": 1640456
+  },
+  "8-8-69": {
+   "s": 13.2,
+   "pruned": true,
+   "cuts": 485211
+  },
+  "8-8-7": {
+   "s": 54.4,
+   "pruned": true,
+   "cuts": 2737290
+  },
+  "8-8-70": {
+   "s": 18.7,
+   "pruned": true,
+   "cuts": 824692
+  },
+  "8-8-71": {
+   "s": 120.0,
+   "pruned": true,
+   "cuts": 6004138
+  },
+  "8-8-72": {
+   "s": 80.3,
+   "pruned": true,
+   "cuts": 3854790
+  },
+  "8-8-73": {
+   "s": 61.66,
+   "pruned": true,
+   "cuts": 2926372
+  },
+  "8-8-74": {
+   "s": 76.73,
+   "pruned": true,
+   "cuts": 3736394
+  },
+  "8-8-75": {
+   "s": 48.99,
+   "pruned": true,
+   "cuts": 2442004
+  },
+  "8-8-76": {
+   "s": 50.26,
+   "pruned": true,
+   "cuts": 2358063
+  },
+  "8-8-77": {
+   "s": 38.84,
+   "pruned": true,
+   "cuts": 1861378
+  },
+  "8-8-78": {
+   "s": 83.6,
+   "pruned": true,
+   "cuts": 4042251
+  },
+  "8-8-79": {
+   "s": 39.09,
+   "pruned": true,
+   "cuts": 1817719
+  },
+  "8-8-8": {
+   "s": 35.36,
+   "pruned": true,
+   "cuts": 1728276
+  },
+  "8-8-80": {
+   "s": 87.25,
+   "pruned": true,
+   "cuts": 4322969
+  },
+  "8-8-81": {
+   "s": 68.22,
+   "pruned": true,
+   "cuts": 3446757
+  },
+  "8-8-82": {
+   "s": 62.17,
+   "pruned": true,
+   "cuts": 3067711
+  },
+  "8-8-83": {
+   "s": 62.04,
+   "pruned": true,
+   "cuts": 2964273
+  },
+  "8-8-84": {
+   "s": 65.1,
+   "pruned": true,
+   "cuts": 3110754
+  },
+  "8-8-85": {
+   "s": 38.42,
+   "pruned": true,
+   "cuts": 1840443
+  },
+  "8-8-86": {
+   "s": 37.62,
+   "pruned": true,
+   "cuts": 1692115
+  },
+  "8-8-87": {
+   "s": 58.45,
+   "pruned": true,
+   "cuts": 2867861
+  },
+  "8-8-88": {
+   "s": 52.96,
+   "pruned": true,
+   "cuts": 2439799
+  },
+  "8-8-89": {
+   "s": 103.47,
+   "pruned": true,
+   "cuts": 4935922
+  },
+  "8-8-9": {
+   "s": 44.91,
+   "pruned": true,
+   "cuts": 2279996
+  },
+  "8-8-90": {
+   "s": 68.28,
+   "pruned": true,
+   "cuts": 3141192
+  },
+  "8-8-91": {
+   "s": 82.4,
+   "pruned": true,
+   "cuts": 3972191
+  },
+  "8-8-92": {
+   "s": 48.26,
+   "pruned": true,
+   "cuts": 2160893
+  },
+  "8-8-93": {
+   "s": 53.49,
+   "pruned": true,
+   "cuts": 2450645
+  },
+  "8-8-94": {
+   "s": 28.67,
+   "pruned": true,
+   "cuts": 1258994
+  },
+  "8-8-95": {
+   "s": 79.26,
+   "pruned": true,
+   "cuts": 3882032
+  },
+  "8-8-96": {
+   "s": 66.35,
+   "pruned": true,
+   "cuts": 3209587
+  },
+  "8-8-97": {
+   "s": 44.42,
+   "pruned": true,
+   "cuts": 2144630
+  },
+  "8-8-98": {
+   "s": 48.32,
+   "pruned": true,
+   "cuts": 2321922
+  },
+  "8-8-99": {
+   "s": 25.72,
+   "pruned": true,
+   "cuts": 1168445
+  },
+  "8-9-0": {
+   "s": 270.88,
+   "pruned": true,
+   "cuts": 22119745
+  },
+  "8-9-1": {
+   "s": 55.85,
+   "pruned": true,
+   "cuts": 2754589
+  },
+  "8-9-10": {
+   "s": 112.5,
+   "pruned": true,
+   "cuts": 9311195
+  },
+  "8-9-100": {
+   "s": 97.75,
+   "pruned": true,
+   "cuts": 8178004
+  },
+  "8-9-101": {
+   "s": 175.08,
+   "pruned": true,
+   "cuts": 16387670
+  },
+  "8-9-102": {
+   "s": 103.41,
+   "pruned": true,
+   "cuts": 8836875
+  },
+  "8-9-103": {
+   "s": 122.63,
+   "pruned": true,
+   "cuts": 10861937
+  },
+  "8-9-104": {
+   "s": 90.08,
+   "pruned": true,
+   "cuts": 7381033
+  },
+  "8-9-105": {
+   "s": 137.14,
+   "pruned": true,
+   "cuts": 12391244
+  },
+  "8-9-106": {
+   "s": 131.19,
+   "pruned": true,
+   "cuts": 11648470
+  },
+  "8-9-107": {
+   "s": 93.61,
+   "pruned": true,
+   "cuts": 7820609
+  },
+  "8-9-108": {
+   "s": 101.49,
+   "pruned": true,
+   "cuts": 8613991
+  },
+  "8-9-109": {
+   "s": 104.53,
+   "pruned": true,
+   "cuts": 9025068
+  },
+  "8-9-11": {
+   "s": 109.29,
+   "pruned": true,
+   "cuts": 8911962
+  },
+  "8-9-110": {
+   "s": 111.96,
+   "pruned": true,
+   "cuts": 9705218
+  },
+  "8-9-111": {
+   "s": 120.1,
+   "pruned": true,
+   "cuts": 10509845
+  },
+  "8-9-112": {
+   "s": 124.78,
+   "pruned": true,
+   "cuts": 10840936
+  },
+  "8-9-113": {
+   "s": 100.19,
+   "pruned": true,
+   "cuts": 8375956
+  },
+  "8-9-114": {
+   "s": 122.13,
+   "pruned": true,
+   "cuts": 10799066
+  },
+  "8-9-115": {
+   "s": 196.5,
+   "pruned": true,
+   "cuts": 18759789
+  },
+  "8-9-12": {
+   "s": 123.29,
+   "pruned": true,
+   "cuts": 10478761
+  },
+  "8-9-13": {
+   "s": 103.6,
+   "pruned": true,
+   "cuts": 8636556
+  },
+  "8-9-14": {
+   "s": 145.39,
+   "pruned": true,
+   "cuts": 12722683
+  },
+  "8-9-15": {
+   "s": 139.02,
+   "pruned": true,
+   "cuts": 11773199
+  },
+  "8-9-16": {
+   "s": 99.88,
+   "pruned": true,
+   "cuts": 7896895
+  },
+  "8-9-17": {
+   "s": 63.41,
+   "pruned": true,
+   "cuts": 4575799
+  },
+  "8-9-18": {
+   "s": 88.28,
+   "pruned": true,
+   "cuts": 6493813
+  },
+  "8-9-19": {
+   "s": 91.98,
+   "pruned": true,
+   "cuts": 6667801
+  },
+  "8-9-2": {
+   "s": 63.29,
+   "pruned": true,
+   "cuts": 3253847
+  },
+  "8-9-20": {
+   "s": 58.07,
+   "pruned": true,
+   "cuts": 3654869
+  },
+  "8-9-21": {
+   "s": 52.61,
+   "pruned": true,
+   "cuts": 3134108
+  },
+  "8-9-22": {
+   "s": 63.42,
+   "pruned": true,
+   "cuts": 3780215
+  },
+  "8-9-23": {
+   "s": 77.77,
+   "pruned": true,
+   "cuts": 4971864
+  },
+  "8-9-24": {
+   "s": 55.17,
+   "pruned": true,
+   "cuts": 3035208
+  },
+  "8-9-25": {
+   "s": 89.2,
+   "pruned": true,
+   "cuts": 6265537
+  },
+  "8-9-26": {
+   "s": 83.17,
+   "pruned": true,
+   "cuts": 5844900
+  },
+  "8-9-27": {
+   "s": 70.26,
+   "pruned": true,
+   "cuts": 4792305
+  },
+  "8-9-28": {
+   "s": 58.76,
+   "pruned": true,
+   "cuts": 3893175
+  },
+  "8-9-29": {
+   "s": 108.54,
+   "pruned": true,
+   "cuts": 7760021
+  },
+  "8-9-3": {
+   "s": 75.78,
+   "pruned": true,
+   "cuts": 4487937
+  },
+  "8-9-30": {
+   "s": 110.78,
+   "pruned": true,
+   "cuts": 7785941
+  },
+  "8-9-31": {
+   "s": 95.72,
+   "pruned": true,
+   "cuts": 6577844
+  },
+  "8-9-32": {
+   "s": 68.16,
+   "pruned": true,
+   "cuts": 4116446
+  },
+  "8-9-33": {
+   "s": 90.86,
+   "pruned": true,
+   "cuts": 6212445
+  },
+  "8-9-34": {
+   "s": 77.48,
+   "pruned": true,
+   "cuts": 5006002
+  },
+  "8-9-35": {
+   "s": 84.55,
+   "pruned": true,
+   "cuts": 5645473
+  },
+  "8-9-36": {
+   "s": 85.92,
+   "pruned": true,
+   "cuts": 5731762
+  },
+  "8-9-37": {
+   "s": 78.97,
+   "pruned": true,
+   "cuts": 5111194
+  },
+  "8-9-38": {
+   "s": 115.51,
+   "pruned": true,
+   "cuts": 8182816
+  },
+  "8-9-39": {
+   "s": 113.04,
+   "pruned": true,
+   "cuts": 8043058
+  },
+  "8-9-4": {
+   "s": 33.08,
+   "pruned": true,
+   "cuts": 1378281
+  },
+  "8-9-40": {
+   "s": 79.5,
+   "pruned": true,
+   "cuts": 5011837
+  },
+  "8-9-41": {
+   "s": 65.83,
+   "pruned": true,
+   "cuts": 3936780
+  },
+  "8-9-42": {
+   "s": 74.01,
+   "pruned": true,
+   "cuts": 4655431
+  },
+  "8-9-43": {
+   "s": 47.86,
+   "pruned": true,
+   "cuts": 2615817
+  },
+  "8-9-44": {
+   "s": 82.8,
+   "pruned": true,
+   "cuts": 5504270
+  },
+  "8-9-45": {
+   "s": 57.52,
+   "pruned": true,
+   "cuts": 3300867
+  },
+  "8-9-46": {
+   "s": 77.42,
+   "pruned": true,
+   "cuts": 4977928
+  },
+  "8-9-47": {
+   "s": 84.5,
+   "pruned": true,
+   "cuts": 5732114
+  },
+  "8-9-48": {
+   "s": 91.67,
+   "pruned": true,
+   "cuts": 6552972
+  },
+  "8-9-49": {
+   "s": 105.64,
+   "pruned": true,
+   "cuts": 7901443
+  },
+  "8-9-5": {
+   "s": 37.22,
+   "pruned": true,
+   "cuts": 1744500
+  },
+  "8-9-50": {
+   "s": 82.33,
+   "pruned": true,
+   "cuts": 5828173
+  },
+  "8-9-51": {
+   "s": 88.88,
+   "pruned": true,
+   "cuts": 5895929
+  },
+  "8-9-52": {
+   "s": 60.03,
+   "pruned": true,
+   "cuts": 3337861
+  },
+  "8-9-53": {
+   "s": 91.36,
+   "pruned": true,
+   "cuts": 5720076
+  },
+  "8-9-54": {
+   "s": 71.96,
+   "pruned": true,
+   "cuts": 4207695
+  },
+  "8-9-55": {
+   "s": 94.6,
+   "pruned": true,
+   "cuts": 6016296
+  },
+  "8-9-56": {
+   "s": 98.21,
+   "pruned": true,
+   "cuts": 6298611
+  },
+  "8-9-57": {
+   "s": 61.23,
+   "pruned": true,
+   "cuts": 3375604
+  },
+  "8-9-58": {
+   "s": 139.92,
+   "pruned": true,
+   "cuts": 9953692
+  },
+  "8-9-59": {
+   "s": 151.46,
+   "pruned": true,
+   "cuts": 10853872
+  },
+  "8-9-6": {
+   "s": 327.94,
+   "pruned": true,
+   "cuts": 29426869
+  },
+  "8-9-60": {
+   "s": 173.09,
+   "pruned": true,
+   "cuts": 12552306
+  },
+  "8-9-61": {
+   "s": 131.99,
+   "pruned": true,
+   "cuts": 9280071
+  },
+  "8-9-62": {
+   "s": 227.25,
+   "pruned": true,
+   "cuts": 18302647
+  },
+  "8-9-63": {
+   "s": 41.13,
+   "pruned": true,
+   "cuts": 1833667
+  },
+  "8-9-64": {
+   "s": 76.46,
+   "pruned": true,
+   "cuts": 4606435
+  },
+  "8-9-65": {
+   "s": 55.28,
+   "pruned": true,
+   "cuts": 2887967
+  },
+  "8-9-66": {
+   "s": 79.29,
+   "pruned": true,
+   "cuts": 4863458
+  },
+  "8-9-67": {
+   "s": 77.6,
+   "pruned": true,
+   "cuts": 5215238
+  },
+  "8-9-68": {
+   "s": 91.83,
+   "pruned": true,
+   "cuts": 6575947
+  },
+  "8-9-69": {
+   "s": 42.93,
+   "pruned": true,
+   "cuts": 2459301
+  },
+  "8-9-7": {
+   "s": 128.76,
+   "pruned": true,
+   "cuts": 10157808
+  },
+  "8-9-70": {
+   "s": 63.67,
+   "pruned": true,
+   "cuts": 4501229
+  },
+  "8-9-71": {
+   "s": 204.67,
+   "pruned": true,
+   "cuts": 18207465
+  },
+  "8-9-72": {
+   "s": 132.08,
+   "pruned": true,
+   "cuts": 11208613
+  },
+  "8-9-73": {
+   "s": 117.69,
+   "pruned": true,
+   "cuts": 9711748
+  },
+  "8-9-74": {
+   "s": 143.5,
+   "pruned": true,
+   "cuts": 12071993
+  },
+  "8-9-75": {
+   "s": 107.86,
+   "pruned": true,
+   "cuts": 8712092
+  },
+  "8-9-76": {
+   "s": 108.51,
+   "pruned": true,
+   "cuts": 8923196
+  },
+  "8-9-77": {
+   "s": 91.26,
+   "pruned": true,
+   "cuts": 7181094
+  },
+  "8-9-78": {
+   "s": 148.65,
+   "pruned": true,
+   "cuts": 12949519
+  },
+  "8-9-79": {
+   "s": 90.11,
+   "pruned": true,
+   "cuts": 7013699
+  },
+  "8-9-8": {
+   "s": 91.61,
+   "pruned": true,
+   "cuts": 6599789
+  },
+  "8-9-80": {
+   "s": 159.21,
+   "pruned": true,
+   "cuts": 14029439
+  },
+  "8-9-81": {
+   "s": 146.49,
+   "pruned": true,
+   "cuts": 12551436
+  },
+  "8-9-82": {
+   "s": 131.92,
+   "pruned": true,
+   "cuts": 10890779
+  },
+  "8-9-83": {
+   "s": 129.42,
+   "pruned": true,
+   "cuts": 10562413
+  },
+  "8-9-84": {
+   "s": 125.83,
+   "pruned": true,
+   "cuts": 10483793
+  },
+  "8-9-85": {
+   "s": 96.43,
+   "pruned": true,
+   "cuts": 7589810
+  },
+  "8-9-86": {
+   "s": 86.72,
+   "pruned": true,
+   "cuts": 6715921
+  },
+  "8-9-87": {
+   "s": 120.53,
+   "pruned": true,
+   "cuts": 10284458
+  },
+  "8-9-88": {
+   "s": 103.17,
+   "pruned": true,
+   "cuts": 8827181
+  },
+  "8-9-89": {
+   "s": 174.72,
+   "pruned": true,
+   "cuts": 16523113
+  },
+  "8-9-9": {
+   "s": 109.55,
+   "pruned": true,
+   "cuts": 8878483
+  },
+  "8-9-90": {
+   "s": 128.62,
+   "pruned": true,
+   "cuts": 11407020
+  },
+  "8-9-91": {
+   "s": 147.38,
+   "pruned": true,
+   "cuts": 13431757
+  },
+  "8-9-92": {
+   "s": 93.77,
+   "pruned": true,
+   "cuts": 7859577
+  },
+  "8-9-93": {
+   "s": 105.36,
+   "pruned": true,
+   "cuts": 8876885
+  },
+  "8-9-94": {
+   "s": 72.21,
+   "pruned": true,
+   "cuts": 5587233
+  },
+  "8-9-95": {
+   "s": 148.11,
+   "pruned": true,
+   "cuts": 13481248
+  },
+  "8-9-96": {
+   "s": 125.14,
+   "pruned": true,
+   "cuts": 10938325
+  },
+  "8-9-97": {
+   "s": 103.44,
+   "pruned": true,
+   "cuts": 8717315
+  },
+  "8-9-98": {
+   "s": 104.73,
+   "pruned": true,
+   "cuts": 8948210
+  },
+  "8-9-99": {
+   "s": 67.79,
+   "pruned": true,
+   "cuts": 5205016
+  }
+ },
+ "partial_units": {},
+ "hits": [],
+ "tarball": "kakeya-r4-50pA.tar.gz",
+ "tarball_sha256": "fa83a9eae50d6c3f394092da4d098185fa41043622b63b747dea8d183e8ac1b3",
+ "module_hashes": {
+  "exact50_sha256": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+  "route48_sha256": "59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4",
+  "route2_t_sha256": "7defe31d2ac55f399b959965ccd8a87ba150cbaf9baad68f02c56663efa4491c",
+  "route4_sha256": "f7f0dfe2c09163eb42e080eee4d5668be78a66c7f5a8e7a0b2601ebfd7cd4f67"
+ },
+ "fetched": {
+  "base": "https://raw.githubusercontent.com/munimtechnologies/kakeya-small-fields/main/",
+  "sha256": {
+   "k50/exact50.py": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+   "k52/indep52.py": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+   "k58/kak58.py": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+   "k60/kak60.py": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+   "k64/kak64.py": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+   "k65/route48.py": "59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4",
+   "k68/kak68.py": "591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3",
+   "k68/route2_t.py": "7defe31d2ac55f399b959965ccd8a87ba150cbaf9baad68f02c56663efa4491c",
+   "k71/kak71.py": "d05f87ca33afbfd36ea211e50d8967e074745e1b6ff1d446d53e06ac29042988"
+  },
+  "failed": []
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}
