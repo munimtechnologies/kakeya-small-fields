@@ -1,0 +1,2511 @@
+{
+ "job": "kakeya-r3-50pB",
+ "route": 3,
+ "pruned_route": true,
+ "T": 50,
+ "cells_arg": "3,9+3,10+3,11+4,7+4,8+4,9+4,10+4,11+5,5+5,6+5,7+5,8+5,9+5,10+5,11+6,6+6,7+6,8+6,9+6,10+7,7+7,8+7,9",
+ "sample": 0,
+ "unit_cap": 0.0,
+ "rc": 4,
+ "error": null,
+ "seconds": 7054.4,
+ "statement": "not established by this run",
+ "controls_ok": true,
+ "controls_pruned": null,
+ "controls_cuts": null,
+ "reps_count": {
+  "3": 2,
+  "4": 5,
+  "5": 11,
+  "6": 27,
+  "7": 58,
+  "8": 116
+ },
+ "unit_files": 417,
+ "partial_files": 0,
+ "units_pruned_all": true,
+ "totals": {
+  "b_sets": 67618533,
+  "canonical": 7257945,
+  "leaves": 9675,
+  "k0": 9085,
+  "k1": 539,
+  "k2": 49,
+  "out_of_range": 0,
+  "hits_total": 0,
+  "hits_allowed": 0,
+  "hits_literal_fail": 0,
+  "literal_mismatch": 0,
+  "literal_not_almost": 0,
+  "plus_one_checked": 0,
+  "plus_one_mismatch": 0,
+  "plus_two_checked": 0,
+  "plus_two_mismatch": 0,
+  "k3": 2,
+  "plus_three_checked": 0,
+  "plus_three_mismatch": 0,
+  "k4": 0,
+  "plus_four_checked": 0,
+  "plus_four_mismatch": 0,
+  "k5": 0,
+  "plus_five_checked": 0,
+  "plus_five_mismatch": 0,
+  "k6": 0,
+  "plus_six_checked": 0,
+  "plus_six_mismatch": 0,
+  "k7": 0,
+  "plus_seven_checked": 0,
+  "plus_seven_mismatch": 0,
+  "kakeya_leaves": 0,
+  "seconds": 28186.51,
+  "cells_complete": 23,
+  "units_done": 417,
+  "units_total": 649
+ },
+ "cells": {
+  "3,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.02,
+   "reps_done": 2,
+   "reps_total": 2,
+   "complete": true,
+   "by_total": {}
+  },
+  "3,10": {
+   "b_sets": 1256,
+   "canonical": 132,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.14,
+   "reps_done": 2,
+   "reps_total": 2,
+   "complete": true,
+   "by_total": {}
+  },
+  "3,11": {
+   "b_sets": 15103,
+   "canonical": 1373,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.7,
+   "reps_done": 2,
+   "reps_total": 2,
+   "complete": true,
+   "by_total": {}
+  },
+  "4,7": {
+   "b_sets": 7,
+   "canonical": 1,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.0,
+   "reps_done": 5,
+   "reps_total": 5,
+   "complete": true,
+   "by_total": {}
+  },
+  "4,8": {
+   "b_sets": 288,
+   "canonical": 36,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.12,
+   "reps_done": 5,
+   "reps_total": 5,
+   "complete": true,
+   "by_total": {}
+  },
+  "4,9": {
+   "b_sets": 10827,
+   "canonical": 1203,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.95,
+   "reps_done": 5,
+   "reps_total": 5,
+   "complete": true,
+   "by_total": {}
+  },
+  "4,10": {
+   "b_sets": 157890,
+   "canonical": 15817,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 9.48,
+   "reps_done": 5,
+   "reps_total": 5,
+   "complete": true,
+   "by_total": {}
+  },
+  "4,11": {
+   "b_sets": 819918,
+   "canonical": 74538,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 50.6,
+   "reps_done": 5,
+   "reps_total": 5,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,5": {
+   "b_sets": 631,
+   "canonical": 135,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0.11,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,6": {
+   "b_sets": 7650,
+   "canonical": 1275,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 1.02,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,7": {
+   "b_sets": 47404,
+   "canonical": 6772,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 5.45,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,8": {
+   "b_sets": 226888,
+   "canonical": 28361,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 20.75,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,9": {
+   "b_sets": 980019,
+   "canonical": 108891,
+   "leaves": 4,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 73.91,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {
+    "50": 4
+   }
+  },
+  "5,10": {
+   "b_sets": 3351974,
+   "canonical": 335275,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 324.09,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "5,11": {
+   "b_sets": 8310159,
+   "canonical": 755469,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 944.31,
+   "reps_done": 11,
+   "reps_total": 11,
+   "complete": true,
+   "by_total": {}
+  },
+  "6,6": {
+   "b_sets": 11856,
+   "canonical": 1976,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 1.9,
+   "reps_done": 27,
+   "reps_total": 27,
+   "complete": true,
+   "by_total": {}
+  },
+  "6,7": {
+   "b_sets": 150010,
+   "canonical": 21430,
+   "leaves": 80,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 18.81,
+   "reps_done": 27,
+   "reps_total": 27,
+   "complete": true,
+   "by_total": {
+    "48": 2,
+    "49": 14,
+    "50": 64
+   }
+  },
+  "6,8": {
+   "b_sets": 1212192,
+   "canonical": 151524,
+   "leaves": 850,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 177.54,
+   "reps_done": 27,
+   "reps_total": 27,
+   "complete": true,
+   "by_total": {
+    "49": 77,
+    "50": 773
+   }
+  },
+  "6,9": {
+   "b_sets": 5630130,
+   "canonical": 625570,
+   "leaves": 3594,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 1728.2,
+   "reps_done": 27,
+   "reps_total": 27,
+   "complete": true,
+   "by_total": {
+    "48": 4,
+    "49": 120,
+    "50": 3470
+   }
+  },
+  "6,10": {
+   "b_sets": 16555676,
+   "canonical": 1655790,
+   "leaves": 1406,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 9531.21,
+   "reps_done": 27,
+   "reps_total": 27,
+   "complete": true,
+   "by_total": {
+    "48": 12,
+    "49": 58,
+    "50": 1336
+   }
+  },
+  "7,7": {
+   "b_sets": 1096207,
+   "canonical": 156601,
+   "leaves": 1290,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 318.96,
+   "reps_done": 58,
+   "reps_total": 58,
+   "complete": true,
+   "by_total": {
+    "48": 6,
+    "49": 114,
+    "50": 1170
+   }
+  },
+  "7,8": {
+   "b_sets": 6476288,
+   "canonical": 809536,
+   "leaves": 1633,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 2902.04,
+   "reps_done": 58,
+   "reps_total": 58,
+   "complete": true,
+   "by_total": {
+    "48": 2,
+    "49": 78,
+    "50": 1553
+   }
+  },
+  "7,9": {
+   "b_sets": 22556160,
+   "canonical": 2506240,
+   "leaves": 818,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 12076.2,
+   "reps_done": 58,
+   "reps_total": 58,
+   "complete": true,
+   "by_total": {
+    "47": 2,
+    "48": 23,
+    "49": 78,
+    "50": 715
+   }
+  },
+  "8,8": {
+   "b_sets": 0,
+   "canonical": 0,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "reps_done": 0,
+   "reps_total": 116,
+   "complete": false,
+   "by_total": {}
+  },
+  "8,9": {
+   "b_sets": 0,
+   "canonical": 0,
+   "leaves": 0,
+   "hits_total": 0,
+   "hits_allowed": 0,
+   "seconds": 0,
+   "reps_done": 0,
+   "reps_total": 116,
+   "complete": false,
+   "by_total": {}
+  }
+ },
+ "done_units": {
+  "3-10-0": {
+   "s": 0.13,
+   "pruned": true,
+   "cuts": null
+  },
+  "3-10-1": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "3-11-0": {
+   "s": 0.58,
+   "pruned": true,
+   "cuts": null
+  },
+  "3-11-1": {
+   "s": 0.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "3-9-0": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "3-9-1": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-10-0": {
+   "s": 2.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-10-1": {
+   "s": 1.61,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-10-2": {
+   "s": 2.59,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-10-3": {
+   "s": 1.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-10-4": {
+   "s": 1.28,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-11-0": {
+   "s": 13.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-11-1": {
+   "s": 9.41,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-11-2": {
+   "s": 13.09,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-11-3": {
+   "s": 6.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-11-4": {
+   "s": 7.75,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-7-0": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-7-1": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-7-2": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-7-3": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-7-4": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-8-0": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-8-1": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-8-2": {
+   "s": 0.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-8-3": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-8-4": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-9-0": {
+   "s": 0.08,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-9-1": {
+   "s": 0.17,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-9-2": {
+   "s": 0.4,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-9-3": {
+   "s": 0.09,
+   "pruned": true,
+   "cuts": null
+  },
+  "4-9-4": {
+   "s": 0.21,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-0": {
+   "s": 77.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-1": {
+   "s": 22.83,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-10": {
+   "s": 17.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-2": {
+   "s": 37.68,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-3": {
+   "s": 30.1,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-4": {
+   "s": 20.17,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-5": {
+   "s": 22.78,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-6": {
+   "s": 20.43,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-7": {
+   "s": 25.84,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-8": {
+   "s": 23.21,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-10-9": {
+   "s": 26.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-0": {
+   "s": 221.97,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-1": {
+   "s": 57.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-10": {
+   "s": 69.87,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-2": {
+   "s": 96.76,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-3": {
+   "s": 81.46,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-4": {
+   "s": 51.09,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-5": {
+   "s": 68.29,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-6": {
+   "s": 59.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-7": {
+   "s": 77.66,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-8": {
+   "s": 66.66,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-11-9": {
+   "s": 93.75,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-0": {
+   "s": 0.1,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-1": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-10": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-2": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-3": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-4": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-5": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-6": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-7": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-8": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-5-9": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-0": {
+   "s": 0.94,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-1": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-10": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-2": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-3": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-4": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-5": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-6": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-7": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-8": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-6-9": {
+   "s": 0.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-0": {
+   "s": 4.78,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-1": {
+   "s": 0.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-10": {
+   "s": 0.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-2": {
+   "s": 0.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-3": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-4": {
+   "s": 0.08,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-5": {
+   "s": 0.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-6": {
+   "s": 0.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-7": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-8": {
+   "s": 0.13,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-7-9": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-0": {
+   "s": 14.17,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-1": {
+   "s": 1.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-10": {
+   "s": 0.34,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-2": {
+   "s": 1.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-3": {
+   "s": 0.41,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-4": {
+   "s": 0.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-5": {
+   "s": 0.35,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-6": {
+   "s": 0.32,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-7": {
+   "s": 0.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-8": {
+   "s": 1.2,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-8-9": {
+   "s": 0.65,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-0": {
+   "s": 30.13,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-1": {
+   "s": 6.22,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-10": {
+   "s": 2.7,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-2": {
+   "s": 7.51,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-3": {
+   "s": 3.88,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-4": {
+   "s": 3.29,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-5": {
+   "s": 2.84,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-6": {
+   "s": 2.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-7": {
+   "s": 4.41,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-8": {
+   "s": 5.44,
+   "pruned": true,
+   "cuts": null
+  },
+  "5-9-9": {
+   "s": 4.53,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-0": {
+   "s": 107.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-1": {
+   "s": 269.67,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-10": {
+   "s": 696.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-11": {
+   "s": 303.95,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-12": {
+   "s": 266.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-13": {
+   "s": 385.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-14": {
+   "s": 493.9,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-15": {
+   "s": 204.34,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-16": {
+   "s": 405.15,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-17": {
+   "s": 150.46,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-18": {
+   "s": 241.83,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-19": {
+   "s": 237.36,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-2": {
+   "s": 92.91,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-20": {
+   "s": 293.74,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-21": {
+   "s": 566.82,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-22": {
+   "s": 309.11,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-23": {
+   "s": 114.32,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-24": {
+   "s": 199.25,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-25": {
+   "s": 123.64,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-26": {
+   "s": 611.89,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-3": {
+   "s": 126.66,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-4": {
+   "s": 113.85,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-5": {
+   "s": 159.14,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-6": {
+   "s": 1154.81,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-7": {
+   "s": 1004.13,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-8": {
+   "s": 154.47,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-10-9": {
+   "s": 743.55,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-0": {
+   "s": 0.99,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-1": {
+   "s": 0.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-10": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-11": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-12": {
+   "s": 0.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-13": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-14": {
+   "s": 0.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-15": {
+   "s": 0.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-16": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-17": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-18": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-19": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-2": {
+   "s": 0.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-20": {
+   "s": 0.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-21": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-22": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-23": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-24": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-25": {
+   "s": 0.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-26": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-3": {
+   "s": 0.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-4": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-5": {
+   "s": 0.11,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-6": {
+   "s": 0.1,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-7": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-8": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-6-9": {
+   "s": 0.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-0": {
+   "s": 5.17,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-1": {
+   "s": 0.73,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-10": {
+   "s": 0.44,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-11": {
+   "s": 0.48,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-12": {
+   "s": 0.42,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-13": {
+   "s": 0.46,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-14": {
+   "s": 0.78,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-15": {
+   "s": 0.51,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-16": {
+   "s": 0.21,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-17": {
+   "s": 0.26,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-18": {
+   "s": 0.24,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-19": {
+   "s": 0.33,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-2": {
+   "s": 0.68,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-20": {
+   "s": 0.2,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-21": {
+   "s": 0.58,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-22": {
+   "s": 0.38,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-23": {
+   "s": 0.35,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-24": {
+   "s": 0.3,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-25": {
+   "s": 0.19,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-26": {
+   "s": 0.51,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-3": {
+   "s": 0.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-4": {
+   "s": 0.72,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-5": {
+   "s": 1.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-6": {
+   "s": 1.63,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-7": {
+   "s": 0.63,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-8": {
+   "s": 0.51,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-7-9": {
+   "s": 0.48,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-0": {
+   "s": 17.71,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-1": {
+   "s": 6.22,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-10": {
+   "s": 6.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-11": {
+   "s": 6.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-12": {
+   "s": 5.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-13": {
+   "s": 6.79,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-14": {
+   "s": 10.31,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-15": {
+   "s": 5.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-16": {
+   "s": 5.75,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-17": {
+   "s": 4.29,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-18": {
+   "s": 4.46,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-19": {
+   "s": 4.25,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-2": {
+   "s": 4.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-20": {
+   "s": 4.24,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-21": {
+   "s": 8.9,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-22": {
+   "s": 4.78,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-23": {
+   "s": 3.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-24": {
+   "s": 4.75,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-25": {
+   "s": 3.49,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-26": {
+   "s": 8.66,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-3": {
+   "s": 3.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-4": {
+   "s": 5.3,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-5": {
+   "s": 6.33,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-6": {
+   "s": 14.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-7": {
+   "s": 8.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-8": {
+   "s": 4.64,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-8-9": {
+   "s": 7.47,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-0": {
+   "s": 36.19,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-1": {
+   "s": 54.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-10": {
+   "s": 47.81,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-11": {
+   "s": 52.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-12": {
+   "s": 47.46,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-13": {
+   "s": 79.71,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-14": {
+   "s": 109.88,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-15": {
+   "s": 50.41,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-16": {
+   "s": 73.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-17": {
+   "s": 36.5,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-18": {
+   "s": 41.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-19": {
+   "s": 36.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-2": {
+   "s": 22.99,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-20": {
+   "s": 54.9,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-21": {
+   "s": 114.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-22": {
+   "s": 62.92,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-23": {
+   "s": 21.59,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-24": {
+   "s": 48.14,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-25": {
+   "s": 28.48,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-26": {
+   "s": 116.33,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-3": {
+   "s": 35.07,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-4": {
+   "s": 45.26,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-5": {
+   "s": 46.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-6": {
+   "s": 183.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-7": {
+   "s": 149.42,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-8": {
+   "s": 53.24,
+   "pruned": true,
+   "cuts": null
+  },
+  "6-9-9": {
+   "s": 80.44,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-0": {
+   "s": 7.68,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-1": {
+   "s": 5.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-10": {
+   "s": 4.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-11": {
+   "s": 5.19,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-12": {
+   "s": 8.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-13": {
+   "s": 3.82,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-14": {
+   "s": 3.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-15": {
+   "s": 3.4,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-16": {
+   "s": 4.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-17": {
+   "s": 3.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-18": {
+   "s": 2.87,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-19": {
+   "s": 2.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-2": {
+   "s": 5.11,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-20": {
+   "s": 12.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-21": {
+   "s": 14.18,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-22": {
+   "s": 7.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-23": {
+   "s": 9.28,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-24": {
+   "s": 9.73,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-25": {
+   "s": 7.52,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-26": {
+   "s": 3.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-27": {
+   "s": 6.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-28": {
+   "s": 6.32,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-29": {
+   "s": 4.59,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-3": {
+   "s": 11.79,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-30": {
+   "s": 5.24,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-31": {
+   "s": 3.77,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-32": {
+   "s": 3.26,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-33": {
+   "s": 8.21,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-34": {
+   "s": 4.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-35": {
+   "s": 4.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-36": {
+   "s": 4.89,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-37": {
+   "s": 2.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-38": {
+   "s": 3.33,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-39": {
+   "s": 6.39,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-4": {
+   "s": 4.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-40": {
+   "s": 3.64,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-41": {
+   "s": 6.08,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-42": {
+   "s": 4.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-43": {
+   "s": 6.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-44": {
+   "s": 4.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-45": {
+   "s": 4.71,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-46": {
+   "s": 6.14,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-47": {
+   "s": 5.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-48": {
+   "s": 5.36,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-49": {
+   "s": 4.68,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-5": {
+   "s": 3.65,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-50": {
+   "s": 8.12,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-51": {
+   "s": 3.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-52": {
+   "s": 14.9,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-53": {
+   "s": 3.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-54": {
+   "s": 8.79,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-55": {
+   "s": 4.58,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-56": {
+   "s": 2.16,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-57": {
+   "s": 2.11,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-6": {
+   "s": 3.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-7": {
+   "s": 3.47,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-8": {
+   "s": 3.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-7-9": {
+   "s": 3.34,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-0": {
+   "s": 31.71,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-1": {
+   "s": 16.5,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-10": {
+   "s": 32.31,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-11": {
+   "s": 38.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-12": {
+   "s": 52.05,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-13": {
+   "s": 12.94,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-14": {
+   "s": 11.95,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-15": {
+   "s": 17.69,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-16": {
+   "s": 24.65,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-17": {
+   "s": 17.31,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-18": {
+   "s": 22.26,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-19": {
+   "s": 24.01,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-2": {
+   "s": 15.87,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-20": {
+   "s": 65.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-21": {
+   "s": 134.69,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-22": {
+   "s": 50.4,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-23": {
+   "s": 64.44,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-24": {
+   "s": 79.2,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-25": {
+   "s": 89.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-26": {
+   "s": 44.38,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-27": {
+   "s": 68.73,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-28": {
+   "s": 79.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-29": {
+   "s": 56.6,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-3": {
+   "s": 111.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-30": {
+   "s": 75.28,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-31": {
+   "s": 42.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-32": {
+   "s": 26.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-33": {
+   "s": 104.04,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-34": {
+   "s": 58.65,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-35": {
+   "s": 78.77,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-36": {
+   "s": 67.35,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-37": {
+   "s": 39.22,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-38": {
+   "s": 39.57,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-39": {
+   "s": 68.79,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-4": {
+   "s": 18.08,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-40": {
+   "s": 41.97,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-41": {
+   "s": 70.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-42": {
+   "s": 40.52,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-43": {
+   "s": 51.43,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-44": {
+   "s": 43.67,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-45": {
+   "s": 28.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-46": {
+   "s": 39.9,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-47": {
+   "s": 69.18,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-48": {
+   "s": 38.1,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-49": {
+   "s": 26.38,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-5": {
+   "s": 27.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-50": {
+   "s": 66.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-51": {
+   "s": 39.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-52": {
+   "s": 172.37,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-53": {
+   "s": 47.25,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-54": {
+   "s": 120.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-55": {
+   "s": 60.82,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-56": {
+   "s": 25.72,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-57": {
+   "s": 18.3,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-6": {
+   "s": 19.59,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-7": {
+   "s": 27.4,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-8": {
+   "s": 24.11,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-8-9": {
+   "s": 24.85,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-0": {
+   "s": 214.34,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-1": {
+   "s": 76.89,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-10": {
+   "s": 149.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-11": {
+   "s": 169.53,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-12": {
+   "s": 229.0,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-13": {
+   "s": 54.36,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-14": {
+   "s": 63.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-15": {
+   "s": 92.19,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-16": {
+   "s": 105.3,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-17": {
+   "s": 74.87,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-18": {
+   "s": 91.88,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-19": {
+   "s": 106.23,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-2": {
+   "s": 88.85,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-20": {
+   "s": 293.37,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-21": {
+   "s": 480.91,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-22": {
+   "s": 240.86,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-23": {
+   "s": 304.32,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-24": {
+   "s": 271.64,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-25": {
+   "s": 307.59,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-26": {
+   "s": 134.56,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-27": {
+   "s": 302.24,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-28": {
+   "s": 349.38,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-29": {
+   "s": 239.07,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-3": {
+   "s": 584.78,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-30": {
+   "s": 297.14,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-31": {
+   "s": 151.15,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-32": {
+   "s": 81.96,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-33": {
+   "s": 351.8,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-34": {
+   "s": 195.93,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-35": {
+   "s": 263.79,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-36": {
+   "s": 248.65,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-37": {
+   "s": 145.02,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-38": {
+   "s": 164.03,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-39": {
+   "s": 241.51,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-4": {
+   "s": 126.99,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-40": {
+   "s": 165.19,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-41": {
+   "s": 274.63,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-42": {
+   "s": 170.09,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-43": {
+   "s": 229.49,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-44": {
+   "s": 223.1,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-45": {
+   "s": 140.55,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-46": {
+   "s": 187.93,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-47": {
+   "s": 328.06,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-48": {
+   "s": 167.98,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-49": {
+   "s": 131.56,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-5": {
+   "s": 180.17,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-50": {
+   "s": 252.66,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-51": {
+   "s": 154.93,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-52": {
+   "s": 539.81,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-53": {
+   "s": 220.97,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-54": {
+   "s": 464.29,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-55": {
+   "s": 270.18,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-56": {
+   "s": 123.58,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-57": {
+   "s": 79.26,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-6": {
+   "s": 99.38,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-7": {
+   "s": 141.84,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-8": {
+   "s": 112.62,
+   "pruned": true,
+   "cuts": null
+  },
+  "7-9-9": {
+   "s": 124.79,
+   "pruned": true,
+   "cuts": null
+  }
+ },
+ "partial_units": {},
+ "hits": [],
+ "tarball": "kakeya-r3-50pB.tar.gz",
+ "tarball_sha256": "847a12ee2f39dc157001492ee85d4306be895ef48ddb29d7e179e5a00fbfc50d",
+ "module_hashes": {
+  "indep52_sha256": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+  "kak58_sha256": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+  "kak60_sha256": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+  "kak64_sha256": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+  "kak68_sha256": "591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3"
+ },
+ "fetched": {
+  "base": "https://raw.githubusercontent.com/munimtechnologies/kakeya-small-fields/main/",
+  "sha256": {
+   "k50/exact50.py": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+   "k52/indep52.py": "47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587",
+   "k58/kak58.py": "c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d",
+   "k60/kak60.py": "0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267",
+   "k64/kak64.py": "280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f",
+   "k65/route48.py": "59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4",
+   "k68/kak68.py": "591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3",
+   "k68/route2_t.py": "7defe31d2ac55f399b959965ccd8a87ba150cbaf9baad68f02c56663efa4491c",
+   "k71/kak71.py": "d05f87ca33afbfd36ea211e50d8967e074745e1b6ff1d446d53e06ac29042988"
+  },
+  "failed": []
+ },
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}

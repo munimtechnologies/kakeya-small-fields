@@ -1,0 +1,99 @@
+{
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "ortools": "9.15.6755",
+ "global": {
+  "F3^2": {
+   "status": "OPTIMAL",
+   "seconds": 0.01,
+   "size": 7,
+   "bound": 7.0,
+   "literal_kakeya": true,
+   "want": 7,
+   "ok": true
+  },
+  "F5^2": {
+   "status": "OPTIMAL",
+   "seconds": 0.02,
+   "size": 17,
+   "bound": 17.0,
+   "literal_kakeya": true,
+   "want": 17,
+   "ok": true
+  },
+  "F3^3": {
+   "status": "OPTIMAL",
+   "seconds": 0.07,
+   "size": 13,
+   "bound": 13.0,
+   "literal_kakeya": true,
+   "want": 13,
+   "ok": true
+  }
+ },
+ "unit_model": {
+  "F3^3_T12": {
+   "cells": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "counts": {
+    "INFEASIBLE": 3
+   },
+   "hits": [],
+   "ok": true
+  },
+  "F3^3_T13": {
+   "cells": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "counts": {
+    "INFEASIBLE": 4,
+    "OPTIMAL": 1
+   },
+   "hits": [
+    "3-4-1"
+   ],
+   "ok": true
+  }
+ },
+ "cell_counts": {
+  "48": {
+   "got": 22,
+   "want": 22,
+   "thr": 485
+  },
+  "49": {
+   "got": 24,
+   "want": 24,
+   "thr": 505
+  },
+  "50": {
+   "got": 25,
+   "want": 25,
+   "thr": 525
+  },
+  "52": {
+   "got": 30,
+   "want": 30,
+   "thr": 566
+  }
+ },
+ "ok": true
+}

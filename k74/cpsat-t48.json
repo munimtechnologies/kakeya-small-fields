@@ -1,0 +1,1462 @@
+{
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "runner": "k73/cpsat_kakeya (route 5 experiment)",
+ "q": 5,
+ "T": 48,
+ "thr": 485,
+ "cells_all": [
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   8,
+   8
+  ]
+ ],
+ "cells_run": [
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   8,
+   8
+  ]
+ ],
+ "pick": "all",
+ "limit_seconds": 90.0,
+ "workers": 4,
+ "ortools": "9.15.6755",
+ "units_planned": 495,
+ "units": {
+  "3-9-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.06,
+   "conflicts": 1288,
+   "branches": 3970
+  },
+  "3-9-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.06,
+   "conflicts": 1746,
+   "branches": 4465
+  },
+  "3-10-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 3363,
+   "branches": 11642
+  },
+  "3-10-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 3083,
+   "branches": 9007
+  },
+  "3-11-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.57,
+   "conflicts": 21708,
+   "branches": 54886
+  },
+  "3-11-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.25,
+   "conflicts": 12501,
+   "branches": 30652
+  },
+  "4-7-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 858,
+   "branches": 5464
+  },
+  "4-7-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 691,
+   "branches": 5107
+  },
+  "4-8-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 4366,
+   "branches": 11238
+  },
+  "4-8-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 4061,
+   "branches": 11359
+  },
+  "4-9-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.22,
+   "conflicts": 11224,
+   "branches": 27195
+  },
+  "4-9-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.44,
+   "conflicts": 15837,
+   "branches": 48139
+  },
+  "4-10-0": {
+   "status": "INFEASIBLE",
+   "seconds": 60.66,
+   "conflicts": 408565,
+   "branches": 1124983
+  },
+  "4-10-4": {
+   "status": "INFEASIBLE",
+   "seconds": 16.81,
+   "conflicts": 199392,
+   "branches": 676300
+  },
+  "4-11-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 620175,
+   "branches": 1623036
+  },
+  "4-11-4": {
+   "status": "UNKNOWN",
+   "seconds": 90.11,
+   "conflicts": 613930,
+   "branches": 1547218
+  },
+  "5-5-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.13,
+   "conflicts": 1255,
+   "branches": 8223
+  },
+  "5-5-10": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 0,
+   "branches": 1386
+  },
+  "5-6-0": {
+   "status": "INFEASIBLE",
+   "seconds": 0.77,
+   "conflicts": 11851,
+   "branches": 65169
+  },
+  "5-6-10": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 1469,
+   "branches": 7148
+  },
+  "5-7-0": {
+   "status": "INFEASIBLE",
+   "seconds": 5.4,
+   "conflicts": 86551,
+   "branches": 338576
+  },
+  "5-7-10": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 3333,
+   "branches": 8609
+  },
+  "5-8-0": {
+   "status": "INFEASIBLE",
+   "seconds": 7.12,
+   "conflicts": 148438,
+   "branches": 502096
+  },
+  "5-8-10": {
+   "status": "INFEASIBLE",
+   "seconds": 1.8,
+   "conflicts": 37218,
+   "branches": 154734
+  },
+  "5-9-0": {
+   "status": "INFEASIBLE",
+   "seconds": 33.72,
+   "conflicts": 727631,
+   "branches": 1653486
+  },
+  "5-9-10": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 561062,
+   "branches": 1702051
+  },
+  "5-10-0": {
+   "status": "INFEASIBLE",
+   "seconds": 43.06,
+   "conflicts": 905564,
+   "branches": 1946246
+  },
+  "5-10-10": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 600899,
+   "branches": 1675119
+  },
+  "6-6-0": {
+   "status": "INFEASIBLE",
+   "seconds": 1.82,
+   "conflicts": 29942,
+   "branches": 134108
+  },
+  "6-6-26": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 3918,
+   "branches": 12551
+  },
+  "6-7-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 677805,
+   "branches": 2079282
+  },
+  "6-7-26": {
+   "status": "INFEASIBLE",
+   "seconds": 34.72,
+   "conflicts": 280649,
+   "branches": 823113
+  },
+  "6-8-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.03,
+   "conflicts": 848027,
+   "branches": 2292807
+  },
+  "6-8-26": {
+   "status": "UNKNOWN",
+   "seconds": 90.27,
+   "conflicts": 620487,
+   "branches": 1806826
+  },
+  "6-9-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 912179,
+   "branches": 2435491
+  },
+  "6-9-26": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 780587,
+   "branches": 2117104
+  },
+  "7-7-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.06,
+   "conflicts": 750734,
+   "branches": 1909896
+  },
+  "7-7-57": {
+   "status": "UNKNOWN",
+   "seconds": 90.14,
+   "conflicts": 519610,
+   "branches": 1512109
+  },
+  "7-8-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 12667,
+   "branches": 1109903
+  },
+  "7-8-57": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 27185,
+   "branches": 601277
+  },
+  "7-9-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 15613,
+   "branches": 1116080
+  },
+  "7-9-57": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 237185,
+   "branches": 966715
+  },
+  "8-8-0": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 12692,
+   "branches": 1076849
+  },
+  "8-8-115": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 836528,
+   "branches": 2263376
+  },
+  "4-7-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.06,
+   "conflicts": 1029,
+   "branches": 5495
+  },
+  "4-7-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1375,
+   "branches": 5984
+  },
+  "4-7-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1742,
+   "branches": 6363
+  },
+  "4-8-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 3818,
+   "branches": 9903
+  },
+  "4-8-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 3876,
+   "branches": 10399
+  },
+  "4-8-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 3809,
+   "branches": 9742
+  },
+  "4-9-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.19,
+   "conflicts": 9247,
+   "branches": 25214
+  },
+  "4-9-2": {
+   "status": "INFEASIBLE",
+   "seconds": 1.62,
+   "conflicts": 35801,
+   "branches": 148263
+  },
+  "4-9-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.17,
+   "conflicts": 7726,
+   "branches": 20033
+  },
+  "4-10-1": {
+   "status": "INFEASIBLE",
+   "seconds": 18.46,
+   "conflicts": 203385,
+   "branches": 752921
+  },
+  "4-10-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 14502,
+   "branches": 1561425
+  },
+  "4-10-3": {
+   "status": "INFEASIBLE",
+   "seconds": 5.12,
+   "conflicts": 100751,
+   "branches": 358881
+  },
+  "4-11-1": {
+   "status": "UNKNOWN",
+   "seconds": 90.11,
+   "conflicts": 551955,
+   "branches": 1492835
+  },
+  "4-11-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 549579,
+   "branches": 1417985
+  },
+  "4-11-3": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 501625,
+   "branches": 1325817
+  },
+  "5-5-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 510,
+   "branches": 6814
+  },
+  "5-5-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 0,
+   "branches": 1414
+  },
+  "5-5-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 468,
+   "branches": 6731
+  },
+  "5-5-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 0,
+   "branches": 1414
+  },
+  "5-5-5": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 584,
+   "branches": 6898
+  },
+  "5-5-6": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 0,
+   "branches": 1414
+  },
+  "5-5-7": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 490,
+   "branches": 6729
+  },
+  "5-5-8": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 488,
+   "branches": 7023
+  },
+  "5-5-9": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 0,
+   "branches": 1414
+  },
+  "5-6-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1116,
+   "branches": 6817
+  },
+  "5-6-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1345,
+   "branches": 7116
+  },
+  "5-6-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1974,
+   "branches": 7998
+  },
+  "5-6-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.08,
+   "conflicts": 1025,
+   "branches": 6677
+  },
+  "5-6-5": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1647,
+   "branches": 7485
+  },
+  "5-6-6": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 224,
+   "branches": 5658
+  },
+  "5-6-7": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1191,
+   "branches": 6937
+  },
+  "5-6-8": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 750,
+   "branches": 6301
+  },
+  "5-6-9": {
+   "status": "INFEASIBLE",
+   "seconds": 0.07,
+   "conflicts": 1510,
+   "branches": 7302
+  },
+  "5-7-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.17,
+   "conflicts": 6233,
+   "branches": 17896
+  },
+  "5-7-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.26,
+   "conflicts": 5495,
+   "branches": 21961
+  },
+  "5-7-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 3486,
+   "branches": 8839
+  },
+  "5-7-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.19,
+   "conflicts": 4793,
+   "branches": 13646
+  },
+  "5-7-5": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 3380,
+   "branches": 8706
+  },
+  "5-7-6": {
+   "status": "INFEASIBLE",
+   "seconds": 0.14,
+   "conflicts": 3782,
+   "branches": 9007
+  },
+  "5-7-7": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 3297,
+   "branches": 8561
+  },
+  "5-7-8": {
+   "status": "INFEASIBLE",
+   "seconds": 0.23,
+   "conflicts": 6855,
+   "branches": 20835
+  },
+  "5-7-9": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 3983,
+   "branches": 16031
+  },
+  "5-8-1": {
+   "status": "INFEASIBLE",
+   "seconds": 8.68,
+   "conflicts": 112517,
+   "branches": 431037
+  },
+  "5-8-2": {
+   "status": "INFEASIBLE",
+   "seconds": 62.1,
+   "conflicts": 396316,
+   "branches": 1217034
+  },
+  "5-8-3": {
+   "status": "INFEASIBLE",
+   "seconds": 3.92,
+   "conflicts": 67339,
+   "branches": 286932
+  },
+  "5-8-4": {
+   "status": "INFEASIBLE",
+   "seconds": 5.57,
+   "conflicts": 73720,
+   "branches": 308155
+  },
+  "5-8-5": {
+   "status": "INFEASIBLE",
+   "seconds": 2.6,
+   "conflicts": 50665,
+   "branches": 209621
+  },
+  "5-8-6": {
+   "status": "INFEASIBLE",
+   "seconds": 1.05,
+   "conflicts": 25259,
+   "branches": 128972
+  },
+  "5-8-7": {
+   "status": "INFEASIBLE",
+   "seconds": 11.3,
+   "conflicts": 127985,
+   "branches": 530154
+  },
+  "5-8-8": {
+   "status": "INFEASIBLE",
+   "seconds": 18.93,
+   "conflicts": 189247,
+   "branches": 732968
+  },
+  "5-8-9": {
+   "status": "INFEASIBLE",
+   "seconds": 10.63,
+   "conflicts": 115237,
+   "branches": 515369
+  },
+  "5-9-1": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 677109,
+   "branches": 2025652
+  },
+  "5-9-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 659533,
+   "branches": 1922218
+  },
+  "5-9-3": {
+   "status": "UNKNOWN",
+   "seconds": 90.18,
+   "conflicts": 694473,
+   "branches": 1895408
+  },
+  "5-9-4": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 591389,
+   "branches": 1791723
+  },
+  "5-9-5": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 580584,
+   "branches": 1734128
+  },
+  "5-9-6": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 559370,
+   "branches": 1826795
+  },
+  "5-9-7": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 666027,
+   "branches": 1958468
+  },
+  "5-9-8": {
+   "status": "UNKNOWN",
+   "seconds": 90.21,
+   "conflicts": 631678,
+   "branches": 1839875
+  },
+  "5-9-9": {
+   "status": "UNKNOWN",
+   "seconds": 90.11,
+   "conflicts": 632442,
+   "branches": 1912918
+  },
+  "5-10-1": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 683266,
+   "branches": 2000909
+  },
+  "5-10-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 649234,
+   "branches": 1861507
+  },
+  "5-10-3": {
+   "status": "UNKNOWN",
+   "seconds": 90.22,
+   "conflicts": 563336,
+   "branches": 1713095
+  },
+  "5-10-4": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 583895,
+   "branches": 1748460
+  },
+  "5-10-5": {
+   "status": "UNKNOWN",
+   "seconds": 90.1,
+   "conflicts": 534192,
+   "branches": 1704344
+  },
+  "5-10-6": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 511821,
+   "branches": 1621101
+  },
+  "5-10-7": {
+   "status": "UNKNOWN",
+   "seconds": 90.04,
+   "conflicts": 606720,
+   "branches": 1824999
+  },
+  "5-10-8": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 549110,
+   "branches": 1666615
+  },
+  "5-10-9": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 464290,
+   "branches": 1442497
+  },
+  "6-6-1": {
+   "status": "INFEASIBLE",
+   "seconds": 0.19,
+   "conflicts": 3285,
+   "branches": 9825
+  },
+  "6-6-2": {
+   "status": "INFEASIBLE",
+   "seconds": 0.23,
+   "conflicts": 3112,
+   "branches": 9391
+  },
+  "6-6-3": {
+   "status": "INFEASIBLE",
+   "seconds": 0.18,
+   "conflicts": 2986,
+   "branches": 9213
+  },
+  "6-6-4": {
+   "status": "INFEASIBLE",
+   "seconds": 0.21,
+   "conflicts": 3990,
+   "branches": 10689
+  },
+  "6-6-5": {
+   "status": "INFEASIBLE",
+   "seconds": 0.43,
+   "conflicts": 4323,
+   "branches": 19228
+  },
+  "6-6-6": {
+   "status": "INFEASIBLE",
+   "seconds": 4.39,
+   "conflicts": 17370,
+   "branches": 101849
+  },
+  "6-6-7": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 2184,
+   "branches": 8063
+  },
+  "6-6-8": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 2341,
+   "branches": 8516
+  },
+  "6-6-9": {
+   "status": "INFEASIBLE",
+   "seconds": 0.16,
+   "conflicts": 3205,
+   "branches": 10379
+  },
+  "6-6-10": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 2107,
+   "branches": 8071
+  },
+  "6-6-11": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 2423,
+   "branches": 9401
+  },
+  "6-6-12": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 2892,
+   "branches": 9254
+  },
+  "6-6-13": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 3096,
+   "branches": 9297
+  },
+  "6-6-14": {
+   "status": "INFEASIBLE",
+   "seconds": 0.28,
+   "conflicts": 5348,
+   "branches": 50756
+  },
+  "6-6-15": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 3962,
+   "branches": 12528
+  },
+  "6-6-16": {
+   "status": "INFEASIBLE",
+   "seconds": 0.1,
+   "conflicts": 2453,
+   "branches": 8366
+  },
+  "6-6-17": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 3073,
+   "branches": 9267
+  },
+  "6-6-18": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 2300,
+   "branches": 8110
+  },
+  "6-6-19": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 3206,
+   "branches": 9385
+  },
+  "6-6-20": {
+   "status": "INFEASIBLE",
+   "seconds": 0.13,
+   "conflicts": 3318,
+   "branches": 9519
+  },
+  "6-6-21": {
+   "status": "INFEASIBLE",
+   "seconds": 0.16,
+   "conflicts": 3159,
+   "branches": 10646
+  },
+  "6-6-22": {
+   "status": "INFEASIBLE",
+   "seconds": 0.13,
+   "conflicts": 3955,
+   "branches": 11406
+  },
+  "6-6-23": {
+   "status": "INFEASIBLE",
+   "seconds": 0.11,
+   "conflicts": 2124,
+   "branches": 7835
+  },
+  "6-6-24": {
+   "status": "INFEASIBLE",
+   "seconds": 0.12,
+   "conflicts": 2787,
+   "branches": 9264
+  },
+  "6-6-25": {
+   "status": "INFEASIBLE",
+   "seconds": 0.09,
+   "conflicts": 1043,
+   "branches": 6404
+  },
+  "6-7-1": {
+   "status": "INFEASIBLE",
+   "seconds": 32.89,
+   "conflicts": 210383,
+   "branches": 745479
+  },
+  "6-7-2": {
+   "status": "INFEASIBLE",
+   "seconds": 13.71,
+   "conflicts": 106767,
+   "branches": 437273
+  },
+  "6-7-3": {
+   "status": "INFEASIBLE",
+   "seconds": 7.85,
+   "conflicts": 83973,
+   "branches": 282200
+  },
+  "6-7-4": {
+   "status": "INFEASIBLE",
+   "seconds": 6.83,
+   "conflicts": 70458,
+   "branches": 372340
+  },
+  "6-7-5": {
+   "status": "INFEASIBLE",
+   "seconds": 88.45,
+   "conflicts": 408281,
+   "branches": 1310962
+  },
+  "6-7-6": {
+   "status": "UNKNOWN",
+   "seconds": 90.06,
+   "conflicts": 404950,
+   "branches": 1111355
+  },
+  "6-7-7": {
+   "status": "INFEASIBLE",
+   "seconds": 47.12,
+   "conflicts": 271591,
+   "branches": 878220
+  },
+  "6-7-8": {
+   "status": "INFEASIBLE",
+   "seconds": 45.71,
+   "conflicts": 226550,
+   "branches": 858798
+  },
+  "6-7-9": {
+   "status": "INFEASIBLE",
+   "seconds": 46.55,
+   "conflicts": 274198,
+   "branches": 847699
+  },
+  "6-7-10": {
+   "status": "INFEASIBLE",
+   "seconds": 21.96,
+   "conflicts": 141081,
+   "branches": 582859
+  },
+  "6-7-11": {
+   "status": "INFEASIBLE",
+   "seconds": 33.43,
+   "conflicts": 202723,
+   "branches": 746433
+  },
+  "6-7-12": {
+   "status": "INFEASIBLE",
+   "seconds": 25.09,
+   "conflicts": 138668,
+   "branches": 552501
+  },
+  "6-7-13": {
+   "status": "INFEASIBLE",
+   "seconds": 31.76,
+   "conflicts": 162207,
+   "branches": 619620
+  },
+  "6-7-14": {
+   "status": "UNKNOWN",
+   "seconds": 90.18,
+   "conflicts": 408083,
+   "branches": 1090132
+  },
+  "6-7-15": {
+   "status": "INFEASIBLE",
+   "seconds": 32.2,
+   "conflicts": 225879,
+   "branches": 788651
+  },
+  "6-7-16": {
+   "status": "INFEASIBLE",
+   "seconds": 5.63,
+   "conflicts": 56512,
+   "branches": 368695
+  },
+  "6-7-17": {
+   "status": "INFEASIBLE",
+   "seconds": 3.53,
+   "conflicts": 56408,
+   "branches": 243332
+  },
+  "6-7-18": {
+   "status": "INFEASIBLE",
+   "seconds": 3.11,
+   "conflicts": 49893,
+   "branches": 286768
+  },
+  "6-7-19": {
+   "status": "INFEASIBLE",
+   "seconds": 9.5,
+   "conflicts": 78896,
+   "branches": 383531
+  },
+  "6-7-20": {
+   "status": "INFEASIBLE",
+   "seconds": 8.18,
+   "conflicts": 76446,
+   "branches": 316206
+  },
+  "6-7-21": {
+   "status": "INFEASIBLE",
+   "seconds": 72.07,
+   "conflicts": 343679,
+   "branches": 1035834
+  },
+  "6-7-22": {
+   "status": "INFEASIBLE",
+   "seconds": 14.34,
+   "conflicts": 127500,
+   "branches": 514503
+  },
+  "6-7-23": {
+   "status": "INFEASIBLE",
+   "seconds": 1.97,
+   "conflicts": 32089,
+   "branches": 154610
+  },
+  "6-7-24": {
+   "status": "INFEASIBLE",
+   "seconds": 10.78,
+   "conflicts": 89001,
+   "branches": 394617
+  },
+  "6-7-25": {
+   "status": "INFEASIBLE",
+   "seconds": 0.67,
+   "conflicts": 13563,
+   "branches": 67394
+  },
+  "6-8-1": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 643709,
+   "branches": 1850817
+  },
+  "6-8-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.05,
+   "conflicts": 575029,
+   "branches": 1768519
+  },
+  "6-8-3": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 551349,
+   "branches": 1697874
+  },
+  "6-8-4": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 572643,
+   "branches": 1690872
+  },
+  "6-8-5": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 600782,
+   "branches": 1704346
+  },
+  "6-8-6": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 668739,
+   "branches": 1816059
+  },
+  "6-8-7": {
+   "status": "UNKNOWN",
+   "seconds": 90.09,
+   "conflicts": 570184,
+   "branches": 1571198
+  },
+  "6-8-8": {
+   "status": "UNKNOWN",
+   "seconds": 90.05,
+   "conflicts": 515778,
+   "branches": 1531850
+  },
+  "6-8-9": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 504301,
+   "branches": 1536573
+  },
+  "6-8-10": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 487362,
+   "branches": 1477977
+  },
+  "6-8-11": {
+   "status": "UNKNOWN",
+   "seconds": 90.2,
+   "conflicts": 10409,
+   "branches": 789077
+  },
+  "6-8-12": {
+   "status": "UNKNOWN",
+   "seconds": 90.04,
+   "conflicts": 467084,
+   "branches": 1429296
+  },
+  "6-8-13": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 9310,
+   "branches": 698746
+  },
+  "6-8-14": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 523572,
+   "branches": 1487554
+  },
+  "6-8-15": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 475032,
+   "branches": 1463272
+  },
+  "6-8-16": {
+   "status": "UNKNOWN",
+   "seconds": 90.05,
+   "conflicts": 457107,
+   "branches": 1361862
+  },
+  "6-8-17": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 500085,
+   "branches": 1498689
+  },
+  "6-8-18": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 512550,
+   "branches": 1581995
+  },
+  "6-8-19": {
+   "status": "UNKNOWN",
+   "seconds": 90.54,
+   "conflicts": 14298,
+   "branches": 722616
+  },
+  "6-8-20": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 454414,
+   "branches": 1434366
+  },
+  "6-8-21": {
+   "status": "UNKNOWN",
+   "seconds": 90.33,
+   "conflicts": 10585,
+   "branches": 777226
+  },
+  "6-8-22": {
+   "status": "UNKNOWN",
+   "seconds": 90.28,
+   "conflicts": 11489,
+   "branches": 759957
+  },
+  "6-8-23": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 500891,
+   "branches": 1624784
+  },
+  "6-8-24": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 21164,
+   "branches": 477151
+  },
+  "6-8-25": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 489827,
+   "branches": 1182201
+  },
+  "6-9-1": {
+   "status": "UNKNOWN",
+   "seconds": 90.07,
+   "conflicts": 623977,
+   "branches": 1674866
+  },
+  "6-9-2": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 492396,
+   "branches": 1440941
+  },
+  "6-9-3": {
+   "status": "UNKNOWN",
+   "seconds": 90.05,
+   "conflicts": 588516,
+   "branches": 1714286
+  },
+  "6-9-4": {
+   "status": "UNKNOWN",
+   "seconds": 90.12,
+   "conflicts": 607384,
+   "branches": 1737870
+  },
+  "6-9-5": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 641279,
+   "branches": 1724512
+  },
+  "6-9-6": {
+   "status": "UNKNOWN",
+   "seconds": 90.03,
+   "conflicts": 8916,
+   "branches": 969977
+  },
+  "6-9-7": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 536889,
+   "branches": 1495351
+  },
+  "6-9-8": {
+   "status": "UNKNOWN",
+   "seconds": 90.25,
+   "conflicts": 393706,
+   "branches": 1125504
+  },
+  "6-9-9": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 585873,
+   "branches": 1560883
+  },
+  "6-9-10": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 8297,
+   "branches": 1010842
+  },
+  "6-9-11": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 558266,
+   "branches": 1615782
+  },
+  "6-9-12": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 633968,
+   "branches": 1683131
+  },
+  "6-9-13": {
+   "status": "UNKNOWN",
+   "seconds": 90.16,
+   "conflicts": 650278,
+   "branches": 1754032
+  },
+  "6-9-14": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 12384,
+   "branches": 1012441
+  },
+  "6-9-15": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 704142,
+   "branches": 1899948
+  },
+  "6-9-16": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 590675,
+   "branches": 1640346
+  },
+  "6-9-17": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 611219,
+   "branches": 1787916
+  },
+  "6-9-18": {
+   "status": "UNKNOWN",
+   "seconds": 90.17,
+   "conflicts": 579718,
+   "branches": 1600734
+  },
+  "6-9-19": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 608391,
+   "branches": 1757913
+  },
+  "6-9-20": {
+   "status": "UNKNOWN",
+   "seconds": 90.02,
+   "conflicts": 10093,
+   "branches": 1067048
+  },
+  "6-9-21": {
+   "status": "UNKNOWN",
+   "seconds": 90.01,
+   "conflicts": 580153,
+   "branches": 1622952
+  },
+  "6-9-22": {
+   "status": "UNKNOWN",
+   "seconds": 56.8,
+   "conflicts": 472118,
+   "branches": 1342553
+  }
+ },
+ "counts": {
+  "INFEASIBLE": 122,
+  "UNKNOWN": 88
+ },
+ "budget_hit": true,
+ "seconds_total": 8825.4,
+ "hits": [],
+ "statement": "sample only; no claim"
+}
