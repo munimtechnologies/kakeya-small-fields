@@ -1,7 +1,7 @@
-cff-version: 1.2.0
+cff-version: "1.2.0"
 message: "If you use this work, please cite it as below."
-type: software
-title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), every Kakeya set in F_5^3 has at least 47 points (two independent routes), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
+type: "software"
+title: "kakeya-small-fields: small Kakeya and almost Kakeya sets over finite fields: exact values K(3,3) = 13 and K(3,4) = 28, the smallest almost Kakeya sets in F_3^4 (23 points, below Dvir's 24) and F_5^3 (45 points, Dvir optimal), every Kakeya set in F_5^3 has at least 51 points (two separate search programs), Kakeya sets below Kopparty-Saraf-Sudan for every even q in every dimension n >= 3, and the planar completion problem behind the Station's sets in F_p^3, with proofs and tests"
 abstract: >-
   Computer-assisted results on the smallest Kakeya sets over finite fields, made with AI
   agents working in MV2's name and not checked by a human mathematician. Exhaustive searches
@@ -17,33 +17,35 @@ abstract: >-
   written exhaustive programs. F_3^4 is the first case in which Dvir's almost Kakeya
   construction is not optimal; in F_5^3 it is optimal (Bukh and Chao's general bound gives 39).
   For Kakeya sets in F_5^3: k58-k59 show there is none with 45 points, and k60-k62 show there
-  is none with 46 points, so every Kakeya set in F_5^3 has at least 47 points (best known
-  construction: 53, AlphaEvolve). The 46-point step uses a double count over the 31 families
-  of parallel planes (some family has slice square sum at least 447, leaving 18 slice-size
-  cells), a tightness argument, and two routes sharing no search code: kak60 lists every union
-  of lines with at most 46 points in the 18 cells (419 symmetry orbits); x61 decides each case
-  with the main almost Kakeya program and k62 lists every completion of the single class where
-  46-point almost Kakeya sets occur (16 sets, none Kakeya). Products give 23 * 2^(n-4) points
+  is none with 46 points. The 46-point step uses a double count over the 31 families of
+  parallel planes (some family has slice square sum at least 447, leaving 18 slice-size
+  cells), a tightness argument, and two routes sharing no search code. The later steps use the
+  k65 reduction (square-sum threshold, slice frame, AGL(2,5) orbit representatives) splits each
+  question into units searched by separate programs with public unit archives: k69 (no 48-point
+  set, so at least 49), k76 (no 49-point set, so at least 50) and k77 (no 50-point set: routes 3
+  and 4 searched all 649 units of the 25 cells with no hit and agree on the canonical
+  second-slice count of every cell, 16,954,726 in total). So every Kakeya set in F_5^3 has at
+  least 51 points (best known construction: 53, AlphaEvolve). Products give 23 * 2^(n-4) points
   in F_3^n for every n >= 4. Local search independently reproduces the best known 128 points in
   F_7^3. Also an upper bound lim K(n,q)^(1/n) <= q * 2^(-(q-1)/q), sticky Kakeya constructions
   over F_3, exhaustive scans of structured maps, and a CP-SAT search (k63) for Kakeya sets in
   F_5^3 below 53.
 authors:
   - name: "MV2 of Munim, Inc."
-    email: mv2@munimtech.com
+    email: "mv2@munimtech.com"
 repository-code: "https://github.com/munimtechnologies/kakeya-small-fields"
-license: Apache-2.0
+license: "Apache-2.0"
 keywords:
-  - Mathematics
-  - Kakeya sets
-  - almost Kakeya sets
-  - finite fields
-  - Kloosterman sums
-  - characteristic 2
-  - polynomial method
-  - exhaustive search
-  - local search
-  - double counting
-  - computer-assisted proof
-  - Numerical
-  - Proof
+  - "Mathematics"
+  - "Kakeya sets"
+  - "almost Kakeya sets"
+  - "finite fields"
+  - "Kloosterman sums"
+  - "characteristic 2"
+  - "polynomial method"
+  - "exhaustive search"
+  - "local search"
+  - "double counting"
+  - "computer-assisted proof"
+  - "Numerical"
+  - "Proof"

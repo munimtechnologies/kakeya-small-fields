@@ -1,0 +1,60 @@
+{
+ "made_with": "AI agents working in MV2's name (MV2 of Munim, Inc., mv2@munimtech.com); not checked by a human mathematician",
+ "licence": "CC BY 4.0 (data), Apache-2.0 (code)",
+ "statement": "K(5,3) >= 51",
+ "claim": "No Kakeya set in F_5^3 has 50 points; since a superset of a Kakeya set is Kakeya, none has 50 or fewer, so 51 <= K(5,3) <= 53.",
+ "bounds": {"lower": 51, "upper": 53},
+ "upper_bound_source": "AlphaEvolve 53-point set, Georgiev, Gomez-Serrano, Tao, Wagner, arXiv:2511.02864",
+ "previous_lower_bounds": {
+  "Dvir 2008 (arXiv:0803.2336)": 35,
+  "Bukh-Chao 2021 (arXiv:2108.00074)": 39,
+  "this repo k69 (no 48-point set)": 49,
+  "this repo k76 (no 49-point set)": 50
+ },
+ "T": 50,
+ "thr": 525,
+ "threshold_rule": "some family of parallel planes has slice square sum >= ceil((31 T + 6 T (T - 1)) / 31) (k65/route48); 25 cells (a, b) of smallest slice sizes remain at T = 50",
+ "cells": 25,
+ "units": 649,
+ "reps_per_a": {"3": 2, "4": 5, "5": 11, "6": 27, "7": 58, "8": 116},
+ "route3": {
+  "program": "k72/kak72.py (k68 route 1 + k71 profile prune)",
+  "units": 649,
+  "hits": 0,
+  "archives": ["k74/kakeya-r3-50pA.tar.gz (cells (8,8), (8,9); 232 units)", "k74/kakeya-r3-50pB.tar.gz (23 cells; 417 units)"],
+  "cpu_seconds": 59143.74,
+  "cpu_seconds_by_part": {"pA": 30957.23, "pB": 28186.51}
+ },
+ "route4": {
+  "program": "k72/route4.py (k65/route48 frame at KMAX T - 45 = 5 + profile prune), module sha256 f7f0dfe2c09163eb42e080eee4d5668be78a66c7f5a8e7a0b2601ebfd7cd4f67",
+  "units": 649,
+  "hits": 0,
+  "archives": ["k73/kakeya-r4-50pA.tar.gz (cells (8,8), (8,9); 232 units; sealed job kakeya-t50-r4a-v1, Blade, 2026-12-10)", "k77/kakeya-r4-50pB.tar.gz (23 cells; 417 units; sealed job kakeya-t50-r4b-v1, Dell, 2026-12-12 11:10-14:03Z)"],
+  "tarball_sha256": {"pA": "fa83a9eae50d6c3f394092da4d098185fa41043622b63b747dea8d183e8ac1b3", "pB": "e8535228fc4c8d87b1a5b9fbe75864e04a56196b911abb29372d3be6993f9e4c"},
+  "unions": 11964,
+  "unions_by_size": {"47": 40, "48": 101, "49": 799, "50": 11024},
+  "unions_by_part": {"pA": 1894, "pB": 10070},
+  "completion_candidates": 663919,
+  "prune_cuts": 1529966892,
+  "cpu_seconds": 48881.36,
+  "cpu_seconds_by_part": {"pA": 17535.12, "pB": 31346.24},
+  "cpu_hours_by_cell": {"(8,9)": 3.37, "(7,9)": 3.33, "(6,10)": 3.13, "(8,8)": 1.50, "(7,8)": 0.93, "(6,9)": 0.64, "(5,11)": 0.37, "other 18 cells": 0.29},
+  "controls": "pB: all 12 controls in F_3^2, F_5^2 and F_3^3 passed (k77/controls-r4-50pB.json); 9 of them must find known sets and do. pA: controls_ok true (k73/kakeya-r4-50pA-check.json)"
+ },
+ "canonical_total": 16954726,
+ "canonical_by_cell": {
+  "3,9": 0, "3,10": 132, "3,11": 1373, "4,7": 1, "4,8": 36, "4,9": 1203, "4,10": 15817,
+  "4,11": 74538, "5,5": 135, "5,6": 1275, "5,7": 6772, "5,8": 28361, "5,9": 108891,
+  "5,10": 335275, "5,11": 755469, "6,6": 1976, "6,7": 21430, "6,8": 151524, "6,9": 625570,
+  "6,10": 1655790, "7,7": 156601, "7,8": 809536, "7,9": 2506240, "8,8": 2742430,
+  "8,9": 6954351
+ },
+ "cross_check": "Canonical second-slice counts per cell do not depend on T or on the program. Route 3 and route 4 give the same count in all 25 cells (16,954,726 in total); the 24 cells shared with route 2 at T = 49 (k76) also agree.",
+ "shared_assumptions": "Both routes rest on the same reduction (k65/route48: the square-sum threshold, the slice frame, AGL(2,5) orbit representatives of the smallest slice) and on the same profile-prune idea; their search code is separate. A flaw in the shared reduction would affect both.",
+ "not_claimed": [
+  "K(5,3) >= 52 or K(5,3) = 53",
+  "a formal (Lean) proof",
+  "a human check of the code or of the reduction"
+ ],
+ "written": "2026-12-14"
+}
