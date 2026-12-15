@@ -1,0 +1,16 @@
+{
+ "kind": "unit",
+ "a": 9,
+ "b": 9,
+ "rep_index": 0,
+ "status": "partial",
+ "seconds": 16735.44,
+ "steps": 990820352,
+ "T": 52,
+ "thr": 566,
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "runner": "k72/kak72 (k71 leaves71 in every worker)",
+ "finished_at": "2026-12-15T15:58:04Z",
+ "pruned": true,
+ "pid": 52
+}

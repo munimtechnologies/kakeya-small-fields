@@ -1,0 +1,29 @@
+2026-12-15T11:18:54Z k68 start T=52 thr=566 kmax=7 cells=1/30 workers=4 hours=5.0 sample=3 cap=16200 python=cpython 3.12.15
+2026-12-15T11:18:54Z orbit reps a=3: 2 (0s)
+2026-12-15T11:18:54Z orbit reps a=4: 5 (0s)
+2026-12-15T11:18:54Z orbit reps a=5: 11 (0s)
+2026-12-15T11:18:55Z orbit reps a=6: 27 (0s)
+2026-12-15T11:18:56Z orbit reps a=7: 58 (1s)
+2026-12-15T11:18:58Z orbit reps a=8: 116 (3s)
+2026-12-15T11:19:04Z orbit reps a=9: 207 (6s)
+2026-12-15T11:19:04Z burnside orbits a=9: 207
+2026-12-15T11:19:04Z controls: running 12 cases
+2026-12-15T11:19:08Z control F3_2_T6 ok=True hits=0 allowed=0 kinds={'A': 0, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=None closure_eq=None s=0.0
+2026-12-15T11:19:08Z control F3_2_T7 ok=True hits=1 allowed=1 kinds={'A': 1, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=36 closure_eq=True s=0.01
+2026-12-15T11:19:08Z control F3_2_T8 ok=True hits=3 allowed=3 kinds={'A': 0, 'B': 3, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=9 closure_eq=True s=0.01
+2026-12-15T11:19:08Z control F5_2_T16 ok=True hits=0 allowed=0 kinds={'A': 0, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=None closure_eq=None s=0.0
+2026-12-15T11:19:08Z control F5_2_T17 ok=True hits=4 allowed=4 kinds={'A': 0, 'B': 4, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=3000 closure_eq=True s=2.32
+2026-12-15T11:19:08Z control F3_3_T12 ok=True hits=0 allowed=0 kinds={'A': 0, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=None closure_eq=None s=0.0
+2026-12-15T11:19:08Z control F3_3_T13 ok=True hits=2 allowed=2 kinds={'A': 2, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=None closure_eq=None s=0.02
+2026-12-15T11:19:08Z control F3_2_T9 ok=True hits=3 allowed=3 kinds={'A': 0, 'B': 0, 'C': 3, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=1 closure_eq=True s=0.01
+2026-12-15T11:19:08Z control F5_2_T18 ok=True hits=12 allowed=12 kinds={'A': 0, 'B': 0, 'C': 12, 'D': 0, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=0 k4=0 p3=0 p4=0 brute=22000 closure_eq=True s=1.11
+2026-12-15T11:19:08Z control F3_3_T15 ok=True hits=1431 allowed=1431 kinds={'A': 279, 'B': 480, 'C': 212, 'D': 460, 'E': 0, 'F': 0, 'G': 0, 'H': 0} k3=46 k4=0 p3=46 p4=0 brute=None closure_eq=None s=0.99
+2026-12-15T11:19:08Z control F5_2_T19 ok=True hits=252 allowed=92 kinds={'A': 0, 'B': 6, 'C': 168, 'D': 48, 'E': 30, 'F': 0, 'G': 0, 'H': 0} k3=6 k4=2 p3=6 p4=2 brute=47000 closure_eq=True s=1.13
+2026-12-15T11:19:08Z control F3_3_T16 ok=True hits=4706 allowed=4706 kinds={'A': 0, 'B': 1296, 'C': 1404, 'D': 1776, 'E': 230, 'F': 0, 'G': 0, 'H': 0} k3=198 k4=46 p3=198 p4=46 brute=None closure_eq=None s=2.66
+2026-12-15T11:19:08Z controls ok
+2026-12-15T11:19:08Z units to run: 4 (cells 1)
+2026-12-15T15:58:04Z unit 9,9 #2 partial 16735s b_sets=None canonical=None leaves=None k=None/None/None/None/None/None/None/None hits=None allowed=None
+2026-12-15T15:58:04Z unit 9,9 #206 partial 16735s b_sets=None canonical=None leaves=None k=None/None/None/None/None/None/None/None hits=None allowed=None
+2026-12-15T15:58:04Z unit 9,9 #1 partial 16735s b_sets=None canonical=None leaves=None k=None/None/None/None/None/None/None/None hits=None allowed=None
+2026-12-15T15:58:04Z unit 9,9 #0 partial 16735s b_sets=None canonical=None leaves=None k=None/None/None/None/None/None/None/None hits=None allowed=None
+2026-12-15T15:58:04Z units done 0/948, partial files 4, cells complete 0/30, leaves 0, hits 0 (allowed 0): cost sample only; no claim

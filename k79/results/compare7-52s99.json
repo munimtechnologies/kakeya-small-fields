@@ -1,0 +1,25 @@
+{
+ "r3": "/out/kakeya-r3-52s99",
+ "r7": "/out/kakeya-r7-52s99",
+ "units_route3": [],
+ "units_route7": [
+  "9-9-0",
+  "9-9-1",
+  "9-9-2",
+  "9-9-206"
+ ],
+ "units_compared": 0,
+ "rows": [],
+ "steps3_total": 0,
+ "steps7_total": 0,
+ "steps_ratio_total": null,
+ "canonical_all_equal": false,
+ "leaves_never_more": false,
+ "steps_never_more": false,
+ "hits_route3": 0,
+ "hits_route7": 0,
+ "check3": true,
+ "check7": true,
+ "statement": "cost sample only (no claim)",
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician"
+}
