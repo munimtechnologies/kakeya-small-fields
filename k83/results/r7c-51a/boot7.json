@@ -1,0 +1,11 @@
+{
+ "base": "https://raw.githubusercontent.com/munimtechnologies/kakeya-small-fields/main/",
+ "sha256": {
+  "k79/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+  "k79/route7.py": "36e2ff5797402c5514dfdbfff3ade450d2f13de36e05f7eca24b702d3f0af2be",
+  "k79/test_route7.py": "9b2d9c6d832bbc009268924cf841b6738a8f051b0187d0139ebe85e5f5869937",
+  "k79/container/run7.py": "2c4b53654e58ee5f8377f93eac7bf6f5613becdc03da688680ea19cd834451c4",
+  "k79/container/compare7.py": "7d2c06b28a89537df84e08bd7d8d4b64fffc5d0435fa295bd7c38bb9f448116f"
+ },
+ "failed": []
+}

@@ -1,0 +1,202 @@
+{
+ "made_with": "AI agents working in MV2's name; not checked by a human mathematician",
+ "T": 51,
+ "started_at": "2026-12-16T22:06:10Z",
+ "pair": [
+  {
+   "a": 9,
+   "b": 9,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ],
+   "T": 51,
+   "b_sets": 15096,
+   "canonical": 2000,
+   "pairs": 2000,
+   "mismatch": 0,
+   "non_none": 0,
+   "py_seconds": 41.52,
+   "c_seconds": 1.19,
+   "py_nodes": 9709206,
+   "c_nodes": 9709206,
+   "examples": [],
+   "stopped": "count"
+  },
+  {
+   "a": 8,
+   "b": 8,
+   "rep_index": 0,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "T": 51,
+   "b_sets": 6944,
+   "canonical": 2000,
+   "pairs": 2000,
+   "mismatch": 0,
+   "non_none": 16,
+   "py_seconds": 95.88,
+   "c_seconds": 1.35,
+   "py_nodes": 22122438,
+   "c_nodes": 22122438,
+   "examples": [],
+   "stopped": "count"
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "rep_index": 1,
+   "rep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10
+   ],
+   "T": 51,
+   "b_sets": 13683,
+   "canonical": 2000,
+   "pairs": 2000,
+   "mismatch": 0,
+   "non_none": 0,
+   "py_seconds": 1.52,
+   "c_seconds": 0.4,
+   "py_nodes": 280569,
+   "c_nodes": 280569,
+   "examples": [],
+   "stopped": "count"
+  }
+ ],
+ "units": [
+  {
+   "a": 9,
+   "b": 9,
+   "rep_index": 0,
+   "ref_found": true,
+   "equal": true,
+   "diffs": {},
+   "c_seconds": 76.15,
+   "py_seconds": 10974.12,
+   "speedup": 144.1,
+   "kernel": "k82",
+   "kernel_c_calls": 74330,
+   "kernel_fallback": 0,
+   "nodes": 1178123957,
+   "error": null
+  },
+  {
+   "a": 9,
+   "b": 9,
+   "rep_index": 45,
+   "ref_found": true,
+   "equal": true,
+   "diffs": {},
+   "c_seconds": 28.83,
+   "py_seconds": 2168.36,
+   "speedup": 75.2,
+   "kernel": "k82",
+   "kernel_c_calls": 70703,
+   "kernel_fallback": 0,
+   "nodes": 118887360,
+   "error": null
+  },
+  {
+   "a": 9,
+   "b": 9,
+   "rep_index": 46,
+   "ref_found": true,
+   "equal": true,
+   "diffs": {},
+   "c_seconds": 37.12,
+   "py_seconds": 4222.47,
+   "speedup": 113.8,
+   "kernel": "k82",
+   "kernel_c_calls": 70898,
+   "kernel_fallback": 0,
+   "nodes": 207200484,
+   "error": null
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "rep_index": 0,
+   "ref_found": true,
+   "equal": true,
+   "diffs": {},
+   "c_seconds": 32.28,
+   "py_seconds": 1502.64,
+   "speedup": 46.6,
+   "kernel": "k82",
+   "kernel_c_calls": 106113,
+   "kernel_fallback": 0,
+   "nodes": 114609662,
+   "error": null
+  }
+ ],
+ "errors": [],
+ "kernel": {
+  "available": true,
+  "error": null,
+  "compiler": null,
+  "built_now": false,
+  "library": "libkak82.so",
+  "kak82_c_sha256": "b4014a90bfbc127179eec7116c88eaca30b93cdc820bfbcfbc21dc6d8be2d14d",
+  "python": "3.12.15",
+  "implementation": "cpython"
+ },
+ "module_hashes": {
+  "exact50_sha256": "bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff",
+  "route48_sha256": "59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4",
+  "route2_t_sha256": "7defe31d2ac55f399b959965ccd8a87ba150cbaf9baad68f02c56663efa4491c"
+ },
+ "route4_sha256": "f7f0dfe2c09163eb42e080eee4d5668be78a66c7f5a8e7a0b2601ebfd7cd4f67",
+ "thr": 545,
+ "reps_count": {
+  "7": 58,
+  "8": 116,
+  "9": 207
+ },
+ "pool": {
+  "workers": 4,
+  "start_method": "fork",
+  "startup_seconds": 0.0,
+  "mode": "parallel"
+ },
+ "tests9": {
+  "ok": true,
+  "run": 7,
+  "skipped": 0,
+  "failures": 0,
+  "errors": 0
+ },
+ "pair_total": 6000,
+ "pair_mismatch_total": 0,
+ "gate": {
+  "kernel_ok": true,
+  "tests_ok_nothing_skipped": true,
+  "pairs_at_least_min": true,
+  "pairs_all_equal": true,
+  "units_all_equal": true,
+  "no_errors": true
+ },
+ "gate_pass": true,
+ "finished_at": "2026-12-16T22:10:00Z"
+}

@@ -1,0 +1,1 @@
+rc=0 no Kakeya set in F_5^3 with 51 points in any of the 28 cells (route 1, kak68); so K(5,3) >= 52

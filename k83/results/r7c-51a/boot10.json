@@ -1,0 +1,16 @@
+{
+ "base": "https://raw.githubusercontent.com/munimtechnologies/kakeya-small-fields/main/",
+ "sha256": {
+  "k81/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+  "k81/kak81.c": "dc6ec617984b80cb2439043db2b552f6364b6c2b36dd688ad972ca5d1306674c",
+  "k81/kern81.py": "13d2a2b1f69e701e09acb37cfaec6312fd61c9d3ad056ba1bbeb06b93f6d9a89",
+  "k81/route7c.py": "b95004f77784bbfe0fc54b90781bd2e18f3dd30519e6b0b5a11b7ecef46d7cf5",
+  "k81/test_kern81.py": "ae9c54b885801d27708abf98e2bd4857741781e8a889df26f62ac999ceae7515",
+  "k81/container/run8.py": "06bbc172765ef2b2a90f008a0a87a0ba86d1a4da35ff1a2d2f8b04e3da671afb",
+  "k81/container/compare8.py": "51f4fa27eaac54a16a1d3492e715cb2d374baeeadd4e01e191cab062a0a853ac",
+  "k81/container/tests8.py": "e7b53fbe90c89bc8c575387617112cd75e38debe6207f54bb20f6e77ffdb3c6b",
+  "k81/container/boot8.py": "9b7a1d1eb7b78a6fd702108d76dfc9ceecf444d54fe99f4b34c22829a2a45ad5"
+ },
+ "failed": [],
+ "made_with": "AI agents working in MV2's name"
+}

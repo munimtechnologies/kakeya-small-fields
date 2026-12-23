@@ -1,0 +1,1010 @@
+===== setup-01-python: python boot9.py
+k82/__init__.py sha256 6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1 recorded
+k82/kak82.c sha256 b4014a90bfbc127179eec7116c88eaca30b93cdc820bfbcfbc21dc6d8be2d14d recorded
+k82/kern82.py sha256 0273eb611855ae14c65cab076d293013cdfa8573497d30b135c540509060f359 recorded
+k82/route4c.py sha256 b7c911a895b90682f034569eda8e918185527b6d99f3230beffdee110476a7f0 recorded
+k82/test_kern82.py sha256 455d49c15074a8eee1b1b5879f4b8b4b36b6649354c6cdd177d0fbbfc560ff7b recorded
+k82/container/run9.py sha256 03c890da919ab24c6fef092c0f00900a2015399e5b213afb262818836d799e23 recorded
+k82/container/tests9.py sha256 a46b56689af0742dedc80666f124134d0b1f3e2c4dbc62d9c21923cc60430415 recorded
+k72/container/run_job.py sha256 8b429770e276c6dc00acbb55dcc4ae8e0f3684c62f936b3ddcf006d91b247486 recorded
+k72/container/fetch.py sha256 432c1e9148c1f217edc78940568e26e60af43943649f0ebe7e8e27ba67ce2985 recorded
+k72/__init__.py sha256 6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1 recorded
+k72/kak72.py sha256 87491e753b9c824e98ff9603d6ce90fbb98fcbbc7a0ee29726b6fafb265f54bd recorded
+k72/route4.py sha256 f7f0dfe2c09163eb42e080eee4d5668be78a66c7f5a8e7a0b2601ebfd7cd4f67 ok
+boot ok
+k50/exact50.py sha256 bbc661cea076fbdd3f26ed0410bfd26e20e03c497c72c6fb5a1f7620510fbeff ok
+k52/indep52.py sha256 47cb3efb5339d2930719979013793774ff152e0771ec3ceaa5397da6fe63d587 ok
+k58/kak58.py sha256 c7aa6c6d1adfc7cd7c490f9e355165183971fbcd79935b0faed7dd935012353d ok
+k60/kak60.py sha256 0fd96d97174bad753ab1cf0b49a15b9f95d273595875d8feb8361cb80107e267 ok
+k64/kak64.py sha256 280e7b350aed1e067474d59bc87068515219c4ff8c7dd370f81c763fdbe8318f ok
+k65/route48.py sha256 59e9291af0541dd0c3eef49f4bfe8f3224e3c5fcfde56de9a9a94939844261f4 ok
+k68/kak68.py sha256 591f598d70c15dc2981d5678dbf805bb041bd4c182d4e886c495b9df1dce4dd3 ok
+k68/route2_t.py sha256 7defe31d2ac55f399b959965ccd8a87ba150cbaf9baad68f02c56663efa4491c recorded
+k71/kak71.py sha256 d05f87ca33afbfd36ea211e50d8967e074745e1b6ff1d446d53e06ac29042988 recorded
+fetch ok
+boot9 ok kernel_ok=True
+
+===== run-01-python: python tests9.py /out
+TESTS9 ok=True run=7 skipped=0 failures=0 errors=0 251s
+
+===== run-02-python: python run9.py --mode check --T 51 --units 9,9,0+9,9,45+9,9,46+7,10,0 --pair-units 9,9,1+8,8,0+7,10,1 --pair-count 2000 --pair-cap 900 --pair-min 1000 --unit-hours 2 --workers 4
+pair 9,9 #1 pairs=2000 mismatch=0 non_none=0 py=41.5s c=1.2s
+pair 8,8 #0 pairs=2000 mismatch=0 non_none=16 py=95.9s c=1.4s
+pair 7,10 #1 pairs=2000 mismatch=0 non_none=0 py=1.5s c=0.4s
+unit 9,9 #0 equal=True c=76.15s py=10974.12s diffs={}
+unit 9,9 #45 equal=True c=28.83s py=2168.36s diffs={}
+unit 9,9 #46 equal=True c=37.12s py=4222.47s diffs={}
+unit 7,10 #0 equal=True c=32.28s py=1502.64s diffs={}
+K82 CHECK gate_pass=True {"kernel_ok": true, "tests_ok_nothing_skipped": true, "pairs_at_least_min": true, "pairs_all_equal": true, "units_all_equal": true, "no_errors": true}
+
+===== run-03-python: python run9.py --mode search --T 51 --tag h --cells 8,8+8,9+9,9 --workers 4 --hours 4.5 --persist /data/kakeya-r4-51h
+K82 SEARCH --route 4 --T 51 --tag h --workers 4 --hours 4.5 --out-root /out --cells 8,8+8,9+9,9 --persist /data/kakeya-r4-51h
+job kakeya-r4-51h workdir /data/kakeya-r4-51h
+2026-12-16T22:10:01Z k72 route 4 start T=51 KMAX=6 workers=4 hours=4.5 sample=0 cap=0 route4=f7f0dfe2c091 python=cpython 3.12.15
+2026-12-16T22:10:01Z thr=545 cells=28 [(3, 9), (3, 10), (3, 11), (3, 12), (4, 7), (4, 8), (4, 9), (4, 10), (4, 11), (5, 5), (5, 6), (5, 7), (5, 8), (5, 9), (5, 10), (5, 11), (6, 6), (6, 7), (6, 8), (6, 9), (6, 10), (7, 7), (7, 8), (7, 9), (7, 10), (8, 8), (8, 9), (9, 9)]
+2026-12-16T22:10:01Z profiles 3,9: [(9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T22:10:01Z profiles 3,10: [(10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T22:10:01Z profiles 3,11: [(11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T22:10:01Z profiles 3,12: [(12, 12, 12)]
+2026-12-16T22:10:01Z profiles 4,7: [(7, 8, 25), (7, 9, 24), (7, 10, 23), (7, 11, 22), (7, 12, 21), (7, 13, 20), (7, 14, 19), (7, 15, 18), (7, 16, 17), (8, 8, 24), (8, 9, 23), (8, 10, 22), (8, 11, 21), (8, 12, 20), (8, 13, 19), (8, 14, 18), (8, 15, 17), (8, 16, 16), (9, 9, 22), (9, 10, 21), (9, 11, 20), (9, 12, 19), (9, 13, 18), (9, 14, 17), (9, 15, 16), (10, 10, 20), (10, 11, 19), (10, 12, 18), (10, 13, 17), (10, 14, 16), (10, 15, 15), (11, 11, 18), (11, 12, 17), (11, 13, 16), (11, 14, 15), (12, 12, 16), (12, 13, 15), (12, 14, 14), (13, 13, 14)]
+2026-12-16T22:10:01Z profiles 4,8: [(8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T22:10:01Z profiles 4,9: [(9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T22:10:01Z profiles 4,10: [(10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T22:10:01Z profiles 4,11: [(11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T22:10:01Z profiles 5,5: [(5, 11, 25), (5, 12, 24), (5, 13, 23), (5, 14, 22), (5, 15, 21), (5, 16, 20), (5, 17, 19), (5, 18, 18), (6, 10, 25), (6, 11, 24), (6, 12, 23), (6, 13, 22), (6, 14, 21), (6, 15, 20), (6, 16, 19), (6, 17, 18), (7, 9, 25), (7, 10, 24), (7, 11, 23), (7, 12, 22), (7, 13, 21), (7, 14, 20), (7, 15, 19), (7, 16, 18), (7, 17, 17), (8, 8, 25), (8, 9, 24), (8, 10, 23), (8, 11, 22), (8, 12, 21), (8, 13, 20), (8, 14, 19), (8, 15, 18), (8, 16, 17), (9, 9, 23), (9, 10, 22), (9, 11, 21), (9, 12, 20), (9, 13, 19), (9, 14, 18), (9, 15, 17), (9, 16, 16), (10, 10, 21), (10, 11, 20), (10, 12, 19), (10, 13, 18), (10, 14, 17), (10, 15, 16), (11, 11, 19), (11, 12, 18), (11, 13, 17), (11, 14, 16), (11, 15, 15), (12, 12, 17), (12, 13, 16), (12, 14, 15), (13, 13, 15), (13, 14, 14)]
+2026-12-16T22:10:01Z profiles 5,6: [(6, 9, 25), (6, 10, 24), (6, 11, 23), (6, 12, 22), (6, 13, 21), (6, 14, 20), (6, 15, 19), (6, 16, 18), (6, 17, 17), (7, 8, 25), (7, 9, 24), (7, 10, 23), (7, 11, 22), (7, 12, 21), (7, 13, 20), (7, 14, 19), (7, 15, 18), (7, 16, 17), (8, 8, 24), (8, 9, 23), (8, 10, 22), (8, 11, 21), (8, 12, 20), (8, 13, 19), (8, 14, 18), (8, 15, 17), (8, 16, 16), (9, 9, 22), (9, 10, 21), (9, 11, 20), (9, 12, 19), (9, 13, 18), (9, 14, 17), (9, 15, 16), (10, 10, 20), (10, 11, 19), (10, 12, 18), (10, 13, 17), (10, 14, 16), (10, 15, 15), (11, 11, 18), (11, 12, 17), (11, 13, 16), (11, 14, 15), (12, 12, 16), (12, 13, 15), (12, 14, 14), (13, 13, 14)]
+2026-12-16T22:10:01Z profiles 5,7: [(7, 7, 25), (7, 8, 24), (7, 9, 23), (7, 10, 22), (7, 11, 21), (7, 12, 20), (7, 13, 19), (7, 14, 18), (7, 15, 17), (7, 16, 16), (8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T22:10:01Z profiles 5,8: [(8, 8, 22), (8, 9, 21), (8, 10, 20), (8, 11, 19), (8, 12, 18), (8, 13, 17), (8, 14, 16), (8, 15, 15), (9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T22:10:01Z profiles 5,9: [(9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T22:10:01Z profiles 5,10: [(10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T22:10:01Z profiles 5,11: [(11, 11, 13), (11, 12, 12)]
+2026-12-16T22:10:01Z profiles 6,6: [(6, 8, 25), (6, 9, 24), (6, 10, 23), (6, 11, 22), (6, 12, 21), (6, 13, 20), (6, 14, 19), (6, 15, 18), (6, 16, 17), (7, 7, 25), (7, 8, 24), (7, 9, 23), (7, 10, 22), (7, 11, 21), (7, 12, 20), (7, 13, 19), (7, 14, 18), (7, 15, 17), (7, 16, 16), (8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T22:10:01Z profiles 6,7: [(7, 7, 24), (7, 8, 23), (7, 9, 22), (7, 10, 21), (7, 11, 20), (7, 12, 19), (7, 13, 18), (7, 14, 17), (7, 15, 16), (8, 8, 22), (8, 9, 21), (8, 10, 20), (8, 11, 19), (8, 12, 18), (8, 13, 17), (8, 14, 16), (8, 15, 15), (9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T22:10:01Z profiles 6,8: [(8, 8, 21), (8, 9, 20), (8, 10, 19), (8, 11, 18), (8, 12, 17), (8, 13, 16), (8, 14, 15), (9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T22:10:01Z profiles 6,9: [(9, 9, 18), (9, 10, 17), (9, 11, 16), (9, 12, 15), (9, 13, 14), (10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T22:10:01Z profiles 6,10: [(10, 10, 15), (10, 11, 14), (10, 12, 13), (11, 11, 13), (11, 12, 12)]
+2026-12-16T22:10:01Z profiles 7,7: [(7, 7, 23), (7, 8, 22), (7, 9, 21), (7, 10, 20), (7, 11, 19), (7, 12, 18), (7, 13, 17), (7, 14, 16), (7, 15, 15), (8, 8, 21), (8, 9, 20), (8, 10, 19), (8, 11, 18), (8, 12, 17), (8, 13, 16), (8, 14, 15), (9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T22:10:01Z profiles 7,8: [(8, 8, 20), (8, 9, 19), (8, 10, 18), (8, 11, 17), (8, 12, 16), (8, 13, 15), (8, 14, 14), (9, 9, 18), (9, 10, 17), (9, 11, 16), (9, 12, 15), (9, 13, 14), (10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T22:10:01Z profiles 7,9: [(9, 9, 17), (9, 10, 16), (9, 11, 15), (9, 12, 14), (9, 13, 13), (10, 10, 15), (10, 11, 14)]
+2026-12-16T22:10:01Z profiles 7,10: [(10, 10, 14)]
+2026-12-16T22:10:01Z profiles 8,8: [(8, 8, 19), (8, 9, 18), (8, 10, 17), (8, 11, 16), (8, 12, 15), (8, 13, 14), (9, 9, 17), (9, 10, 16), (9, 11, 15), (9, 12, 14), (9, 13, 13), (10, 10, 15), (10, 11, 14)]
+2026-12-16T22:10:01Z profiles 8,9: [(9, 9, 16), (9, 10, 15)]
+2026-12-16T22:10:01Z profiles 9,9: [(9, 9, 15)]
+2026-12-16T22:10:01Z controls ok
+2026-12-16T22:10:01Z reps a=3: 2 (0s)
+2026-12-16T22:10:01Z reps a=4: 5 (0s)
+2026-12-16T22:10:01Z reps a=5: 11 (0s)
+2026-12-16T22:10:01Z reps a=6: 27 (0s)
+2026-12-16T22:10:02Z reps a=7: 58 (1s)
+2026-12-16T22:10:05Z reps a=8: 116 (3s)
+2026-12-16T22:10:14Z reps a=9: 207 (8s)
+2026-12-16T22:10:14Z units to run: 391
+2026-12-16T22:10:43Z unit 9,9 #50 done 30s canonical=70787 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=75520735 pruned=True
+2026-12-16T22:10:47Z unit 9,9 #48 done 33s canonical=70906 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=97754246 pruned=True
+2026-12-16T22:10:50Z unit 9,9 #49 done 37s canonical=70899 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=123523456 pruned=True
+2026-12-16T22:10:52Z unit 9,9 #51 done 38s canonical=70667 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=130784527 pruned=True
+2026-12-16T22:11:16Z unit 9,9 #52 done 33s canonical=70667 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=93652106 pruned=True
+2026-12-16T22:11:24Z unit 9,9 #54 done 34s canonical=70788 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=101752697 pruned=True
+2026-12-16T22:11:26Z unit 9,9 #53 done 39s canonical=70669 survivors=9 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=135398523 pruned=True
+2026-12-16T22:11:32Z unit 9,9 #55 done 41s canonical=70780 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=150034695 pruned=True
+2026-12-16T22:12:00Z unit 9,9 #56 done 44s canonical=70780 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=153450007 pruned=True
+2026-12-16T22:12:10Z unit 9,9 #59 done 37s canonical=70822 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=96002049 pruned=True
+2026-12-16T22:12:31Z unit 9,9 #57 done 66s canonical=71090 survivors=62 unions=192 k3=0 k4=0 hits=0 allowed=0 cuts=170104939 pruned=True
+2026-12-16T22:12:45Z unit 9,9 #60 done 45s canonical=70739 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=148224962 pruned=True
+2026-12-16T22:12:56Z unit 9,9 #61 done 46s canonical=70713 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=150283768 pruned=True
+2026-12-16T22:13:36Z unit 9,9 #62 done 66s canonical=71133 survivors=49 unions=123 k3=6 k4=0 hits=0 allowed=0 cuts=182080272 pruned=True
+2026-12-16T22:13:58Z unit 9,9 #64 done 63s canonical=70761 survivors=77 unions=198 k3=18 k4=0 hits=0 allowed=0 cuts=142226452 pruned=True
+2026-12-16T22:14:19Z unit 9,9 #65 done 43s canonical=70713 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=127028948 pruned=True
+2026-12-16T22:14:40Z unit 9,9 #66 done 42s canonical=70873 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=117323705 pruned=True
+2026-12-16T22:15:00Z unit 9,9 #67 done 41s canonical=70748 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=129533608 pruned=True
+2026-12-16T22:15:13Z unit 9,9 #63 done 148s canonical=70726 survivors=137 unions=465 k3=45 k4=24 hits=0 allowed=0 cuts=167792157 pruned=True
+2026-12-16T22:15:18Z unit 9,9 #68 done 39s canonical=70740 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=115606216 pruned=True
+2026-12-16T22:15:32Z unit 9,9 #69 done 32s canonical=70703 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=80721269 pruned=True
+2026-12-16T22:15:51Z unit 9,9 #58 done 265s canonical=70761 survivors=155 unions=576 k3=66 k4=39 hits=0 allowed=0 cuts=203164925 pruned=True
+2026-12-16T22:15:55Z unit 9,9 #71 done 37s canonical=70712 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=103918054 pruned=True
+2026-12-16T22:16:21Z unit 9,9 #72 done 49s canonical=70867 survivors=10 unions=21 k3=0 k4=0 hits=0 allowed=0 cuts=164703692 pruned=True
+2026-12-16T22:16:31Z unit 9,9 #70 done 78s canonical=71055 survivors=96 unions=330 k3=24 k4=0 hits=0 allowed=0 cuts=208718786 pruned=True
+2026-12-16T22:16:35Z unit 9,9 #73 done 43s canonical=70857 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=135670568 pruned=True
+2026-12-16T22:16:40Z unit 9,9 #74 done 44s canonical=70697 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=145785474 pruned=True
+2026-12-16T22:17:00Z unit 9,9 #75 done 39s canonical=70703 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=119745253 pruned=True
+2026-12-16T22:17:24Z unit 9,9 #76 done 53s canonical=71352 survivors=4 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=207785141 pruned=True
+2026-12-16T22:17:25Z unit 9,9 #77 done 50s canonical=71037 survivors=6 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=185510301 pruned=True
+2026-12-16T22:17:31Z unit 9,9 #78 done 52s canonical=71037 survivors=8 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=195152236 pruned=True
+2026-12-16T22:17:47Z unit 9,9 #79 done 47s canonical=71232 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=165844734 pruned=True
+2026-12-16T22:18:18Z unit 9,9 #82 done 47s canonical=70626 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=128342212 pruned=True
+2026-12-16T22:18:28Z unit 9,9 #81 done 64s canonical=71157 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=242813763 pruned=True
+2026-12-16T22:18:33Z unit 9,9 #80 done 69s canonical=71472 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=263959656 pruned=True
+2026-12-16T22:18:39Z unit 9,9 #83 done 52s canonical=70670 survivors=11 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=146939979 pruned=True
+2026-12-16T22:18:59Z unit 9,9 #84 done 41s canonical=70739 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=101366704 pruned=True
+2026-12-16T22:19:14Z unit 9,9 #85 done 46s canonical=70823 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=139897349 pruned=True
+2026-12-16T22:19:17Z unit 9,9 #87 done 37s canonical=70661 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=94462632 pruned=True
+2026-12-16T22:19:18Z unit 9,9 #86 done 45s canonical=70859 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=134551385 pruned=True
+2026-12-16T22:19:33Z unit 9,9 #88 done 34s canonical=70541 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=80844716 pruned=True
+2026-12-16T22:19:50Z unit 9,9 #89 done 36s canonical=70551 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=102308607 pruned=True
+2026-12-16T22:19:50Z unit 9,9 #90 done 34s canonical=70507 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=93529780 pruned=True
+2026-12-16T22:19:52Z unit 9,9 #91 done 34s canonical=70515 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=92202559 pruned=True
+2026-12-16T22:20:02Z unit 9,9 #92 done 29s canonical=70542 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=54244970 pruned=True
+2026-12-16T22:20:25Z unit 9,9 #93 done 35s canonical=70543 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=87770690 pruned=True
+2026-12-16T22:20:26Z unit 9,9 #94 done 36s canonical=70587 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=92905211 pruned=True
+2026-12-16T22:20:29Z unit 9,9 #95 done 37s canonical=70551 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=95293377 pruned=True
+2026-12-16T22:20:36Z unit 9,9 #96 done 34s canonical=70543 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=83654027 pruned=True
+2026-12-16T22:20:57Z unit 9,9 #97 done 32s canonical=70551 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=66186125 pruned=True
+2026-12-16T22:21:03Z unit 9,9 #98 done 37s canonical=70550 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=103068514 pruned=True
+2026-12-16T22:21:04Z unit 9,9 #99 done 34s canonical=70543 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=86479151 pruned=True
+2026-12-16T22:21:18Z unit 9,9 #100 done 42s canonical=70515 survivors=13 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=132598852 pruned=True
+2026-12-16T22:21:37Z unit 9,9 #102 done 34s canonical=70587 survivors=12 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=83496351 pruned=True
+2026-12-16T22:21:38Z unit 9,9 #101 done 41s canonical=70629 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=143497083 pruned=True
+2026-12-16T22:21:44Z unit 9,9 #103 done 41s canonical=70543 survivors=7 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=131041336 pruned=True
+2026-12-16T22:21:59Z unit 9,9 #104 done 41s canonical=70587 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=138931223 pruned=True
+2026-12-16T22:22:12Z unit 9,9 #106 done 34s canonical=70543 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=85450250 pruned=True
+2026-12-16T22:22:16Z unit 9,9 #105 done 39s canonical=70639 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=117829017 pruned=True
+2026-12-16T22:22:20Z unit 9,9 #107 done 36s canonical=70669 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=94445142 pruned=True
+2026-12-16T22:22:34Z unit 9,9 #108 done 35s canonical=70626 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=81387138 pruned=True
+2026-12-16T22:22:44Z unit 9,9 #109 done 32s canonical=70696 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=65276578 pruned=True
+2026-12-16T22:22:55Z unit 9,9 #111 done 35s canonical=70747 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=87933295 pruned=True
+2026-12-16T22:22:57Z unit 9,9 #110 done 41s canonical=70815 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=123754376 pruned=True
+2026-12-16T22:23:07Z unit 9,9 #112 done 33s canonical=70653 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=75078656 pruned=True
+2026-12-16T22:23:16Z unit 9,9 #113 done 32s canonical=70550 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=72349412 pruned=True
+2026-12-16T22:23:25Z unit 9,9 #115 done 28s canonical=70515 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=47866476 pruned=True
+2026-12-16T22:23:26Z unit 9,9 #114 done 31s canonical=70507 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=64570836 pruned=True
+2026-12-16T22:23:47Z unit 9,9 #116 done 40s canonical=70669 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=136446635 pruned=True
+2026-12-16T22:23:54Z unit 9,9 #117 done 38s canonical=70662 survivors=8 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=114137723 pruned=True
+2026-12-16T22:23:55Z unit 9,9 #119 done 29s canonical=70507 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=63142326 pruned=True
+2026-12-16T22:24:02Z unit 9,9 #118 done 37s canonical=70662 survivors=4 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=107659820 pruned=True
+2026-12-16T22:24:22Z unit 9,9 #122 done 27s canonical=70506 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=45302142 pruned=True
+2026-12-16T22:24:24Z unit 9,9 #121 done 30s canonical=70551 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=67470846 pruned=True
+2026-12-16T22:24:33Z unit 9,9 #120 done 46s canonical=70549 survivors=41 unions=82 k3=0 k4=0 hits=0 allowed=0 cuts=119692041 pruned=True
+2026-12-16T22:24:34Z unit 9,9 #123 done 33s canonical=70695 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=84624826 pruned=True
+2026-12-16T22:25:02Z unit 9,9 #125 done 38s canonical=70705 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=124789997 pruned=True
+2026-12-16T22:25:08Z unit 9,9 #124 done 46s canonical=70969 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=178490584 pruned=True
+2026-12-16T22:25:11Z unit 9,9 #127 done 36s canonical=70857 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=112617150 pruned=True
+2026-12-16T22:25:11Z unit 9,9 #126 done 38s canonical=70747 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=123180589 pruned=True
+2026-12-16T22:25:42Z unit 9,9 #128 done 40s canonical=70625 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=132834281 pruned=True
+2026-12-16T22:25:45Z unit 9,9 #131 done 34s canonical=70625 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=90878043 pruned=True
+2026-12-16T22:25:46Z unit 9,9 #129 done 39s canonical=70704 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=123600284 pruned=True
+2026-12-16T22:25:50Z unit 9,9 #130 done 40s canonical=70697 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=132129069 pruned=True
+2026-12-16T22:26:20Z unit 9,9 #132 done 39s canonical=70626 survivors=9 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=98133269 pruned=True
+2026-12-16T22:26:25Z unit 9,9 #135 done 35s canonical=70625 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=85353000 pruned=True
+2026-12-16T22:26:30Z unit 9,9 #134 done 43s canonical=70626 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=135143680 pruned=True
+2026-12-16T22:26:31Z unit 9,9 #133 done 46s canonical=70668 survivors=5 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=146206024 pruned=True
+2026-12-16T22:26:59Z unit 9,9 #137 done 34s canonical=70604 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=87926061 pruned=True
+2026-12-16T22:27:04Z unit 9,9 #136 done 44s canonical=70507 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=157475362 pruned=True
+2026-12-16T22:27:09Z unit 9,9 #139 done 38s canonical=70542 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=119420426 pruned=True
+2026-12-16T22:27:11Z unit 9,9 #138 done 41s canonical=70542 survivors=4 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=136993657 pruned=True
+2026-12-16T22:27:44Z unit 9,9 #140 done 45s canonical=70550 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=165997314 pruned=True
+2026-12-16T22:27:45Z unit 9,9 #141 done 41s canonical=70515 survivors=7 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=132599062 pruned=True
+2026-12-16T22:27:47Z unit 9,9 #143 done 37s canonical=70711 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=111272781 pruned=True
+2026-12-16T22:27:50Z unit 9,9 #142 done 41s canonical=70543 survivors=5 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=136491148 pruned=True
+2026-12-16T22:28:22Z unit 9,9 #144 done 38s canonical=70587 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=101481036 pruned=True
+2026-12-16T22:28:27Z unit 9,9 #146 done 40s canonical=70506 survivors=5 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=111540568 pruned=True
+2026-12-16T22:28:29Z unit 9,9 #147 done 39s canonical=70506 survivors=10 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=100817832 pruned=True
+2026-12-16T22:28:33Z unit 9,9 #145 done 48s canonical=70712 survivors=16 unions=39 k3=0 k4=0 hits=0 allowed=0 cuts=159502291 pruned=True
+2026-12-16T22:28:56Z unit 9,9 #148 done 33s canonical=70506 survivors=12 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=76212089 pruned=True
+2026-12-16T22:29:03Z unit 9,9 #151 done 30s canonical=70515 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=61168422 pruned=True
+2026-12-16T22:29:03Z unit 9,9 #150 done 35s canonical=70587 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=94260877 pruned=True
+2026-12-16T22:29:07Z unit 9,9 #149 done 40s canonical=70706 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=130860379 pruned=True
+2026-12-16T22:29:31Z unit 9,9 #152 done 36s canonical=70756 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=111719569 pruned=True
+2026-12-16T22:29:37Z unit 9,9 #153 done 35s canonical=70585 survivors=4 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=106574376 pruned=True
+2026-12-16T22:29:39Z unit 9,9 #154 done 36s canonical=70550 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=117515577 pruned=True
+2026-12-16T22:29:50Z unit 9,9 #155 done 43s canonical=70750 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=161970239 pruned=True
+2026-12-16T22:30:15Z unit 9,9 #156 done 43s canonical=70698 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=151975319 pruned=True
+2026-12-16T22:30:22Z unit 9,9 #157 done 44s canonical=70703 survivors=21 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=137609059 pruned=True
+2026-12-16T22:30:24Z unit 9,9 #158 done 44s canonical=70866 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=153054870 pruned=True
+2026-12-16T22:30:42Z unit 9,9 #159 done 52s canonical=70859 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=214534586 pruned=True
+2026-12-16T22:30:58Z unit 9,9 #160 done 43s canonical=70630 survivors=10 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=152392388 pruned=True
+2026-12-16T22:31:02Z unit 9,9 #162 done 38s canonical=70506 survivors=20 unions=21 k3=0 k4=0 hits=0 allowed=0 cuts=106398753 pruned=True
+2026-12-16T22:31:04Z unit 9,9 #161 done 43s canonical=70712 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=153649566 pruned=True
+2026-12-16T22:31:19Z unit 9,9 #163 done 37s canonical=70551 survivors=13 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=108680549 pruned=True
+2026-12-16T22:31:27Z unit 9,9 #164 done 30s canonical=70595 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=67515138 pruned=True
+2026-12-16T22:31:35Z unit 9,9 #166 done 30s canonical=70505 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=75729664 pruned=True
+2026-12-16T22:31:38Z unit 9,9 #165 done 36s canonical=70551 survivors=8 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=105027506 pruned=True
+2026-12-16T22:32:01Z unit 9,9 #167 done 42s canonical=70586 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=148956601 pruned=True
+2026-12-16T22:32:11Z unit 9,9 #168 done 43s canonical=70697 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=163430576 pruned=True
+2026-12-16T22:32:33Z unit 9,9 #170 done 56s canonical=70884 survivors=22 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=232999956 pruned=True
+2026-12-16T22:32:59Z unit 9,9 #172 done 48s canonical=70818 survivors=5 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=187418676 pruned=True
+2026-12-16T22:33:07Z unit 9,9 #171 done 66s canonical=71440 survivors=32 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=280908220 pruned=True
+2026-12-16T22:33:22Z unit 9,9 #173 done 48s canonical=70860 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=188012933 pruned=True
+2026-12-16T22:33:51Z unit 9,9 #174 done 52s canonical=70848 survivors=21 unions=39 k3=0 k4=0 hits=0 allowed=0 cuts=180966034 pruned=True
+2026-12-16T22:33:58Z unit 9,9 #175 done 51s canonical=70735 survivors=22 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=191522249 pruned=True
+2026-12-16T22:34:20Z unit 9,9 #176 done 59s canonical=71181 survivors=35 unions=51 k3=0 k4=0 hits=0 allowed=0 cuts=214762782 pruned=True
+2026-12-16T22:34:33Z unit 9,9 #177 done 42s canonical=70507 survivors=8 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=144868017 pruned=True
+2026-12-16T22:34:46Z unit 9,9 #178 done 48s canonical=70706 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=178478519 pruned=True
+2026-12-16T22:35:07Z unit 9,9 #179 done 47s canonical=70705 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=169316113 pruned=True
+2026-12-16T22:35:20Z unit 9,9 #180 done 47s canonical=70707 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=182224361 pruned=True
+2026-12-16T22:35:34Z unit 9,9 #181 done 48s canonical=70961 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=199844637 pruned=True
+2026-12-16T22:35:45Z unit 9,9 #169 done 250s canonical=71780 survivors=147 unions=292 k3=0 k4=0 hits=0 allowed=0 cuts=301470202 pruned=True
+2026-12-16T22:35:51Z unit 9,9 #182 done 45s canonical=70705 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=173400045 pruned=True
+2026-12-16T22:36:02Z unit 9,9 #183 done 42s canonical=70515 survivors=37 unions=72 k3=0 k4=0 hits=0 allowed=0 cuts=126255137 pruned=True
+2026-12-16T22:36:25Z unit 9,9 #184 done 51s canonical=70771 survivors=48 unions=60 k3=0 k4=0 hits=0 allowed=0 cuts=175254296 pruned=True
+2026-12-16T22:36:28Z unit 9,9 #185 done 43s canonical=70663 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=165127860 pruned=True
+2026-12-16T22:36:40Z unit 9,9 #186 done 49s canonical=70729 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=216734999 pruned=True
+2026-12-16T22:36:49Z unit 9,9 #187 done 47s canonical=70543 survivors=12 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=191540828 pruned=True
+2026-12-16T22:37:13Z unit 9,9 #188 done 48s canonical=70697 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=197709360 pruned=True
+2026-12-16T22:37:19Z unit 9,9 #189 done 51s canonical=70670 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=223849495 pruned=True
+2026-12-16T22:37:28Z unit 9,9 #190 done 48s canonical=70543 survivors=8 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=200182920 pruned=True
+2026-12-16T22:37:57Z unit 9,9 #191 done 68s canonical=70735 survivors=48 unions=60 k3=0 k4=0 hits=0 allowed=0 cuts=279655436 pruned=True
+2026-12-16T22:38:00Z unit 9,9 #192 done 47s canonical=70515 survivors=8 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=191727480 pruned=True
+2026-12-16T22:38:10Z unit 9,9 #194 done 41s canonical=70661 survivors=8 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=151291784 pruned=True
+2026-12-16T22:38:11Z unit 9,9 #193 done 52s canonical=70670 survivors=27 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=211425323 pruned=True
+2026-12-16T22:38:39Z unit 9,9 #195 done 42s canonical=70705 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=160894729 pruned=True
+2026-12-16T22:38:51Z unit 9,9 #198 done 40s canonical=70505 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=146323106 pruned=True
+2026-12-16T22:38:58Z unit 9,9 #197 done 48s canonical=70542 survivors=9 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=198973717 pruned=True
+2026-12-16T22:39:00Z unit 9,9 #196 done 60s canonical=70471 survivors=38 unions=51 k3=0 k4=15 hits=0 allowed=0 cuts=179309513 pruned=True
+2026-12-16T22:39:18Z unit 9,9 #199 done 39s canonical=70507 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=146413913 pruned=True
+2026-12-16T22:39:34Z unit 9,9 #200 done 43s canonical=70707 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=170805487 pruned=True
+2026-12-16T22:39:42Z unit 9,9 #201 done 44s canonical=70506 survivors=48 unions=72 k3=0 k4=0 hits=0 allowed=0 cuts=146932830 pruned=True
+2026-12-16T22:39:48Z unit 9,9 #202 done 49s canonical=70596 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=216864943 pruned=True
+2026-12-16T22:40:07Z unit 9,9 #203 done 48s canonical=70558 survivors=10 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=199498510 pruned=True
+2026-12-16T22:40:29Z unit 9,9 #204 done 55s canonical=70507 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=250166609 pruned=True
+2026-12-16T22:40:37Z unit 9,9 #206 done 48s canonical=70471 survivors=6 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=196745973 pruned=True
+2026-12-16T22:40:38Z unit 9,9 #205 done 56s canonical=70559 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=261014590 pruned=True
+2026-12-16T22:40:40Z unit 8,9 #0 done 34s canonical=68020 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=114491327 pruned=True
+2026-12-16T22:40:48Z unit 8,9 #1 done 18s canonical=63788 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=13660139 pruned=True
+2026-12-16T22:40:55Z unit 8,9 #2 done 19s canonical=63812 survivors=3 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=16631868 pruned=True
+2026-12-16T22:40:57Z unit 8,9 #4 done 16s canonical=61871 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=6357961 pruned=True
+2026-12-16T22:40:57Z unit 8,9 #3 done 20s canonical=64017 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=24349478 pruned=True
+2026-12-16T22:41:05Z unit 8,9 #5 done 17s canonical=61776 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=8570343 pruned=True
+2026-12-16T22:41:19Z unit 8,9 #8 done 21s canonical=60990 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=37803725 pruned=True
+2026-12-16T22:41:23Z unit 8,9 #7 done 26s canonical=61198 survivors=11 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=58283874 pruned=True
+2026-12-16T22:41:28Z unit 8,9 #9 done 23s canonical=60698 survivors=8 unions=8 k3=0 k4=0 hits=0 allowed=0 cuts=50389533 pruned=True
+2026-12-16T22:41:58Z unit 8,9 #10 done 39s canonical=60454 survivors=94 unions=270 k3=0 k4=0 hits=0 allowed=0 cuts=55401353 pruned=True
+2026-12-16T22:42:03Z unit 8,9 #11 done 40s canonical=60488 survivors=95 unions=307 k3=0 k4=0 hits=0 allowed=0 cuts=52265198 pruned=True
+2026-12-16T22:42:05Z unit 8,9 #12 done 37s canonical=60455 survivors=76 unions=167 k3=0 k4=0 hits=0 allowed=0 cuts=61448720 pruned=True
+2026-12-16T22:42:25Z unit 8,9 #13 done 28s canonical=61056 survivors=19 unions=48 k3=0 k4=0 hits=0 allowed=0 cuts=49425446 pruned=True
+2026-12-16T22:42:33Z unit 8,9 #15 done 28s canonical=61383 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=68478835 pruned=True
+2026-12-16T22:42:36Z unit 8,9 #14 done 33s canonical=61383 survivors=20 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=74812606 pruned=True
+2026-12-16T22:42:50Z unit 8,9 #16 done 25s canonical=60546 survivors=17 unions=24 k3=0 k4=0 hits=0 allowed=0 cuts=45850151 pruned=True
+2026-12-16T22:42:52Z unit 8,9 #17 done 19s canonical=59490 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=26406655 pruned=True
+2026-12-16T22:42:57Z unit 8,9 #18 done 21s canonical=59602 survivors=9 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=38053360 pruned=True
+2026-12-16T22:43:10Z unit 8,9 #20 done 19s canonical=59645 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=19480885 pruned=True
+2026-12-16T22:43:13Z unit 8,9 #19 done 23s canonical=60628 survivors=16 unions=56 k3=0 k4=0 hits=0 allowed=0 cuts=37772012 pruned=True
+2026-12-16T22:43:15Z unit 8,9 #21 done 18s canonical=59266 survivors=3 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=16819606 pruned=True
+2026-12-16T22:43:29Z unit 8,9 #22 done 19s canonical=59151 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=21250399 pruned=True
+2026-12-16T22:43:32Z unit 8,9 #24 done 17s canonical=59750 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=15965826 pruned=True
+2026-12-16T22:43:33Z unit 8,9 #23 done 20s canonical=59512 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=27799044 pruned=True
+2026-12-16T22:43:50Z unit 8,9 #25 done 21s canonical=59960 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=35083479 pruned=True
+2026-12-16T22:43:53Z unit 8,9 #27 done 20s canonical=60211 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=26356833 pruned=True
+2026-12-16T22:43:53Z unit 8,9 #26 done 20s canonical=60096 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=32651876 pruned=True
+2026-12-16T22:44:09Z unit 8,9 #28 done 19s canonical=59640 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=21149263 pruned=True
+2026-12-16T22:44:17Z unit 8,9 #30 done 24s canonical=59462 survivors=11 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=46295544 pruned=True
+2026-12-16T22:44:18Z unit 8,9 #29 done 25s canonical=60144 survivors=19 unions=44 k3=0 k4=0 hits=0 allowed=0 cuts=44364784 pruned=True
+2026-12-16T22:44:31Z unit 8,9 #31 done 22s canonical=59257 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=36701588 pruned=True
+2026-12-16T22:44:36Z unit 8,9 #32 done 19s canonical=59677 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=22260874 pruned=True
+2026-12-16T22:44:38Z unit 8,9 #33 done 20s canonical=59266 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=34901746 pruned=True
+2026-12-16T22:44:50Z unit 8,9 #34 done 20s canonical=59157 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=27557313 pruned=True
+2026-12-16T22:44:57Z unit 8,9 #35 done 21s canonical=59376 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=31120346 pruned=True
+2026-12-16T22:44:58Z unit 8,9 #36 done 21s canonical=59708 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=31987214 pruned=True
+2026-12-16T22:45:10Z unit 8,9 #37 done 19s canonical=59811 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=27969526 pruned=True
+2026-12-16T22:45:20Z unit 8,9 #38 done 23s canonical=59828 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=46109936 pruned=True
+2026-12-16T22:45:20Z unit 8,9 #39 done 22s canonical=59683 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=45122940 pruned=True
+2026-12-16T22:45:30Z unit 8,9 #40 done 20s canonical=59355 survivors=20 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=27837100 pruned=True
+2026-12-16T22:45:38Z unit 8,9 #41 done 18s canonical=59149 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=21940343 pruned=True
+2026-12-16T22:45:40Z unit 8,9 #42 done 19s canonical=59304 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=25875879 pruned=True
+2026-12-16T22:45:47Z unit 8,9 #43 done 17s canonical=59149 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=13811133 pruned=True
+2026-12-16T22:45:57Z unit 8,9 #45 done 18s canonical=59516 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=17708094 pruned=True
+2026-12-16T22:45:58Z unit 8,9 #44 done 20s canonical=59357 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=30425794 pruned=True
+2026-12-16T22:46:07Z unit 8,9 #46 done 20s canonical=59370 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=27803972 pruned=True
+2026-12-16T22:46:18Z unit 8,9 #47 done 20s canonical=59373 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=31560943 pruned=True
+2026-12-16T22:46:20Z unit 8,9 #48 done 21s canonical=59273 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=36744606 pruned=True
+2026-12-16T22:46:29Z unit 8,9 #49 done 22s canonical=59687 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=44742925 pruned=True
+2026-12-16T22:46:38Z unit 8,9 #50 done 21s canonical=59575 survivors=5 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=32150334 pruned=True
+2026-12-16T22:46:41Z unit 8,9 #51 done 21s canonical=59519 survivors=11 unions=16 k3=0 k4=0 hits=0 allowed=0 cuts=32890278 pruned=True
+2026-12-16T22:46:48Z unit 8,9 #52 done 18s canonical=59704 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=18050070 pruned=True
+2026-12-16T22:46:59Z unit 8,9 #53 done 20s canonical=59381 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=31751559 pruned=True
+2026-12-16T22:47:00Z unit 8,9 #54 done 19s canonical=59256 survivors=5 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=22789937 pruned=True
+2026-12-16T22:47:08Z unit 8,9 #55 done 20s canonical=59291 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=32963391 pruned=True
+2026-12-16T22:47:18Z unit 8,9 #57 done 18s canonical=59380 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=17925965 pruned=True
+2026-12-16T22:47:19Z unit 8,9 #56 done 20s canonical=59944 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=35748937 pruned=True
+2026-12-16T22:47:36Z unit 8,9 #58 done 28s canonical=60804 survivors=43 unions=164 k3=0 k4=0 hits=0 allowed=0 cuts=56649248 pruned=True
+2026-12-16T22:47:42Z unit 8,9 #59 done 24s canonical=60480 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=61284928 pruned=True
+2026-12-16T22:47:49Z unit 8,9 #60 done 30s canonical=61132 survivors=31 unions=152 k3=0 k4=0 hits=0 allowed=0 cuts=73555531 pruned=True
+2026-12-16T22:48:00Z unit 8,9 #61 done 24s canonical=60153 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=51760241 pruned=True
+2026-12-16T22:48:05Z unit 8,9 #63 done 17s canonical=58834 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=9572884 pruned=True
+2026-12-16T22:48:17Z unit 8,9 #62 done 35s canonical=61456 survivors=14 unions=16 k3=0 k4=0 hits=0 allowed=0 cuts=106476418 pruned=True
+2026-12-16T22:48:19Z unit 8,9 #64 done 19s canonical=59264 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=25446381 pruned=True
+2026-12-16T22:48:23Z unit 8,9 #65 done 18s canonical=58844 survivors=8 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=16242622 pruned=True
+2026-12-16T22:48:36Z unit 8,9 #66 done 19s canonical=58958 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=26910669 pruned=True
+2026-12-16T22:48:39Z unit 8,9 #67 done 20s canonical=58951 survivors=14 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=29080594 pruned=True
+2026-12-16T22:48:44Z unit 8,9 #68 done 20s canonical=59849 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=36930306 pruned=True
+2026-12-16T22:48:52Z unit 8,9 #69 done 17s canonical=59185 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=12980113 pruned=True
+2026-12-16T22:48:57Z unit 8,9 #70 done 18s canonical=58717 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=24703207 pruned=True
+2026-12-16T22:49:19Z unit 8,9 #71 done 36s canonical=62063 survivors=32 unions=60 k3=0 k4=0 hits=0 allowed=0 cuts=108906370 pruned=True
+2026-12-16T22:49:23Z unit 8,9 #73 done 26s canonical=59748 survivors=22 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=56773413 pruned=True
+2026-12-16T22:49:36Z unit 8,9 #72 done 43s canonical=60733 survivors=75 unions=224 k3=4 k4=0 hits=0 allowed=0 cuts=70070987 pruned=True
+2026-12-16T22:49:44Z unit 8,9 #6 done 528s canonical=62604 survivors=688 unions=4456 k3=0 k4=0 hits=0 allowed=0 cuts=187750434 pruned=True
+2026-12-16T22:49:46Z unit 8,9 #74 done 27s canonical=61070 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=69821657 pruned=True
+2026-12-16T22:49:47Z unit 8,9 #75 done 24s canonical=59767 survivors=10 unions=16 k3=0 k4=0 hits=0 allowed=0 cuts=50314342 pruned=True
+2026-12-16T22:50:05Z unit 8,9 #77 done 22s canonical=59697 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=40841032 pruned=True
+2026-12-16T22:50:09Z unit 8,9 #79 done 22s canonical=59684 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=39463023 pruned=True
+2026-12-16T22:50:14Z unit 8,9 #76 done 38s canonical=59548 survivors=118 unions=325 k3=8 k4=0 hits=0 allowed=0 cuts=54903236 pruned=True
+2026-12-16T22:50:28Z unit 8,9 #78 done 42s canonical=61120 survivors=70 unions=272 k3=0 k4=0 hits=0 allowed=0 cuts=78945843 pruned=True
+2026-12-16T22:50:36Z unit 8,9 #80 done 30s canonical=60032 survivors=19 unions=26 k3=0 k4=0 hits=0 allowed=0 cuts=81934742 pruned=True
+2026-12-16T22:50:37Z unit 8,9 #81 done 28s canonical=60024 survivors=12 unions=16 k3=0 k4=0 hits=0 allowed=0 cuts=74268321 pruned=True
+2026-12-16T22:50:39Z unit 8,9 #82 done 26s canonical=59592 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=61873176 pruned=True
+2026-12-16T22:50:55Z unit 8,9 #83 done 26s canonical=59970 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=59865249 pruned=True
+2026-12-16T22:51:01Z unit 8,9 #85 done 24s canonical=59148 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=43091295 pruned=True
+2026-12-16T22:51:02Z unit 8,9 #84 done 26s canonical=60495 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=60597612 pruned=True
+2026-12-16T22:51:02Z unit 8,9 #86 done 23s canonical=59162 survivors=2 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=39132579 pruned=True
+2026-12-16T22:51:21Z unit 8,9 #87 done 26s canonical=59725 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=58356759 pruned=True
+2026-12-16T22:51:26Z unit 8,9 #88 done 25s canonical=59369 survivors=6 unions=8 k3=0 k4=0 hits=0 allowed=0 cuts=50341433 pruned=True
+2026-12-16T22:52:00Z unit 8,9 #91 done 39s canonical=60312 survivors=60 unions=160 k3=0 k4=0 hits=0 allowed=0 cuts=80075724 pruned=True
+2026-12-16T22:52:00Z unit 8,9 #90 done 58s canonical=59214 survivors=163 unions=472 k3=28 k4=8 hits=0 allowed=0 cuts=70083181 pruned=True
+2026-12-16T22:52:17Z unit 8,9 #92 done 50s canonical=59210 survivors=166 unions=590 k3=56 k4=4 hits=0 allowed=0 cuts=46970152 pruned=True
+2026-12-16T22:52:22Z unit 8,9 #94 done 22s canonical=58991 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=31317997 pruned=True
+2026-12-16T22:52:27Z unit 8,9 #93 done 27s canonical=59734 survivors=12 unions=20 k3=0 k4=0 hits=0 allowed=0 cuts=51667158 pruned=True
+2026-12-16T22:52:48Z unit 8,9 #95 done 31s canonical=59768 survivors=17 unions=32 k3=0 k4=0 hits=0 allowed=0 cuts=79011936 pruned=True
+2026-12-16T22:52:53Z unit 8,9 #96 done 31s canonical=60172 survivors=19 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=63503639 pruned=True
+2026-12-16T22:52:53Z unit 8,9 #97 done 26s canonical=59108 survivors=4 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=49886775 pruned=True
+2026-12-16T22:53:12Z unit 8,9 #98 done 25s canonical=59382 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=50917760 pruned=True
+2026-12-16T22:53:13Z unit 8,9 #99 done 21s canonical=58839 survivors=10 unions=26 k3=0 k4=0 hits=0 allowed=0 cuts=29388509 pruned=True
+2026-12-16T22:53:17Z unit 8,9 #100 done 23s canonical=59378 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=47401491 pruned=True
+2026-12-16T22:53:37Z unit 8,9 #102 done 24s canonical=59383 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=50674051 pruned=True
+2026-12-16T22:53:42Z unit 8,9 #103 done 26s canonical=58839 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=62130064 pruned=True
+2026-12-16T22:53:46Z unit 8,9 #101 done 34s canonical=59449 survivors=44 unions=84 k3=0 k4=0 hits=0 allowed=0 cuts=96815594 pruned=True
+2026-12-16T22:54:00Z unit 8,9 #104 done 23s canonical=58948 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=42631955 pruned=True
+2026-12-16T22:54:09Z unit 8,9 #105 done 27s canonical=59399 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=71416961 pruned=True
+2026-12-16T22:54:22Z unit 8,9 #106 done 35s canonical=59224 survivors=72 unions=157 k3=0 k4=0 hits=0 allowed=0 cuts=69916969 pruned=True
+2026-12-16T22:54:28Z unit 8,9 #107 done 28s canonical=59106 survivors=50 unions=208 k3=12 k4=0 hits=0 allowed=0 cuts=47421132 pruned=True
+2026-12-16T22:54:32Z unit 8,9 #108 done 23s canonical=59165 survivors=5 unions=7 k3=0 k4=0 hits=0 allowed=0 cuts=48734695 pruned=True
+2026-12-16T22:54:44Z unit 8,9 #109 done 22s canonical=58838 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=52058013 pruned=True
+2026-12-16T22:54:51Z unit 8,9 #110 done 24s canonical=58843 survivors=6 unions=8 k3=0 k4=0 hits=0 allowed=0 cuts=56570233 pruned=True
+2026-12-16T22:54:55Z unit 8,9 #111 done 23s canonical=58993 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=60811495 pruned=True
+2026-12-16T22:55:08Z unit 8,9 #112 done 24s canonical=59264 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=63092909 pruned=True
+2026-12-16T22:55:13Z unit 8,9 #113 done 22s canonical=59157 survivors=2 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=47719777 pruned=True
+2026-12-16T22:55:19Z unit 8,9 #114 done 24s canonical=58833 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=62012750 pruned=True
+2026-12-16T22:55:26Z unit 8,8 #1 done 7s canonical=27382 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=2755998 pruned=True
+2026-12-16T22:55:33Z unit 8,8 #2 done 7s canonical=27451 survivors=1 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=3314768 pruned=True
+2026-12-16T22:55:38Z unit 8,9 #115 done 30s canonical=59314 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=108592092 pruned=True
+2026-12-16T22:55:41Z unit 8,8 #3 done 8s canonical=27646 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=5487613 pruned=True
+2026-12-16T22:55:44Z unit 8,8 #4 done 6s canonical=25834 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=1277578 pruned=True
+2026-12-16T22:55:47Z unit 8,8 #5 done 6s canonical=25711 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=1818398 pruned=True
+2026-12-16T22:56:32Z unit 8,8 #7 done 45s canonical=25016 survivors=113 unions=754 k3=0 k4=0 hits=0 allowed=0 cuts=16395917 pruned=True
+2026-12-16T22:57:07Z unit 8,8 #8 done 35s canonical=24776 survivors=98 unions=752 k3=0 k4=0 hits=0 allowed=0 cuts=10712452 pruned=True
+2026-12-16T22:57:10Z unit 8,9 #89 done 368s canonical=59472 survivors=285 unions=2332 k3=560 k4=320 hits=0 allowed=0 cuts=105141172 pruned=True
+2026-12-16T22:57:38Z unit 8,8 #9 done 31s canonical=24414 survivors=117 unions=924 k3=0 k4=0 hits=0 allowed=0 cuts=14083159 pruned=True
+2026-12-16T22:58:35Z unit 8,8 #10 done 86s canonical=24130 survivors=326 unions=5120 k3=4 k4=0 hits=0 allowed=0 cuts=15251406 pruned=True
+2026-12-16T22:58:36Z unit 8,8 #0 done 203s canonical=30910 survivors=85 unions=16840 k3=0 k4=0 hits=0 allowed=0 cuts=21758282 pruned=True
+2026-12-16T22:58:53Z unit 8,8 #11 done 75s canonical=24197 survivors=276 unions=2762 k3=1 k4=0 hits=0 allowed=0 cuts=14957211 pruned=True
+2026-12-16T22:59:27Z unit 8,8 #13 done 51s canonical=24827 survivors=104 unions=921 k3=0 k4=0 hits=0 allowed=0 cuts=14384378 pruned=True
+2026-12-16T22:59:53Z unit 8,8 #14 done 60s canonical=25265 survivors=111 unions=705 k3=0 k4=0 hits=0 allowed=0 cuts=21881399 pruned=True
+2026-12-16T22:59:57Z unit 8,8 #12 done 82s canonical=24134 survivors=342 unions=2741 k3=0 k4=0 hits=0 allowed=0 cuts=17072782 pruned=True
+2026-12-16T23:00:13Z unit 8,8 #17 done 15s canonical=23089 survivors=68 unions=354 k3=0 k4=0 hits=0 allowed=0 cuts=6298540 pruned=True
+2026-12-16T23:00:25Z unit 8,8 #16 done 31s canonical=24260 survivors=138 unions=1311 k3=0 k4=0 hits=0 allowed=0 cuts=12195650 pruned=True
+2026-12-16T23:00:30Z unit 8,8 #15 done 63s canonical=25265 survivors=102 unions=822 k3=0 k4=0 hits=0 allowed=0 cuts=20250225 pruned=True
+2026-12-16T23:00:32Z unit 8,8 #18 done 20s canonical=23266 survivors=101 unions=1286 k3=0 k4=0 hits=0 allowed=0 cuts=9166028 pruned=True
+2026-12-16T23:00:37Z unit 8,8 #20 done 6s canonical=23360 survivors=4 unions=10 k3=0 k4=0 hits=0 allowed=0 cuts=4593083 pruned=True
+2026-12-16T23:00:40Z unit 8,8 #21 done 7s canonical=22904 survivors=25 unions=82 k3=0 k4=0 hits=0 allowed=0 cuts=4085653 pruned=True
+2026-12-16T23:00:44Z unit 8,8 #22 done 8s canonical=22730 survivors=17 unions=39 k3=0 k4=0 hits=0 allowed=0 cuts=4985667 pruned=True
+2026-12-16T23:00:47Z unit 8,8 #23 done 7s canonical=23274 survivors=16 unions=46 k3=0 k4=0 hits=0 allowed=0 cuts=6928274 pruned=True
+2026-12-16T23:00:51Z unit 8,8 #24 done 6s canonical=23493 survivors=2 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=3669530 pruned=True
+2026-12-16T23:00:56Z unit 8,8 #19 done 31s canonical=24367 survivors=149 unions=4632 k3=2 k4=0 hits=0 allowed=0 cuts=10018511 pruned=True
+2026-12-16T23:01:00Z unit 8,8 #26 done 10s canonical=23949 survivors=13 unions=50 k3=0 k4=0 hits=0 allowed=0 cuts=8222953 pruned=True
+2026-12-16T23:01:01Z unit 8,8 #25 done 13s canonical=23743 survivors=55 unions=258 k3=0 k4=0 hits=0 allowed=0 cuts=9135699 pruned=True
+2026-12-16T23:01:04Z unit 8,8 #27 done 8s canonical=24125 survivors=7 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=6496426 pruned=True
+2026-12-16T23:01:07Z unit 8,8 #28 done 7s canonical=23329 survivors=3 unions=13 k3=0 k4=0 hits=0 allowed=0 cuts=5143718 pruned=True
+2026-12-16T23:01:17Z unit 8,8 #31 done 10s canonical=22874 survivors=38 unions=101 k3=0 k4=0 hits=0 allowed=0 cuts=9094452 pruned=True
+2026-12-16T23:01:24Z unit 8,8 #30 done 20s canonical=23034 survivors=94 unions=534 k3=0 k4=0 hits=0 allowed=0 cuts=11160912 pruned=True
+2026-12-16T23:01:24Z unit 8,8 #32 done 7s canonical=23414 survivors=7 unions=13 k3=0 k4=0 hits=0 allowed=0 cuts=5167442 pruned=True
+2026-12-16T23:01:32Z unit 8,8 #34 done 7s canonical=22744 survivors=17 unions=47 k3=0 k4=0 hits=0 allowed=0 cuts=6257961 pruned=True
+2026-12-16T23:01:32Z unit 8,8 #33 done 8s canonical=22904 survivors=19 unions=27 k3=0 k4=0 hits=0 allowed=0 cuts=8527922 pruned=True
+2026-12-16T23:01:33Z unit 8,8 #29 done 33s canonical=23731 survivors=170 unions=1414 k3=0 k4=0 hits=0 allowed=0 cuts=11872484 pruned=True
+2026-12-16T23:01:41Z unit 8,8 #35 done 9s canonical=23067 survivors=18 unions=51 k3=0 k4=0 hits=0 allowed=0 cuts=7754946 pruned=True
+2026-12-16T23:01:41Z unit 8,8 #37 done 7s canonical=23607 survivors=3 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=6636730 pruned=True
+2026-12-16T23:01:42Z unit 8,8 #36 done 9s canonical=23461 survivors=20 unions=69 k3=0 k4=0 hits=0 allowed=0 cuts=7702841 pruned=True
+2026-12-16T23:01:50Z unit 8,8 #40 done 9s canonical=22985 survivors=29 unions=211 k3=0 k4=0 hits=0 allowed=0 cuts=6527367 pruned=True
+2026-12-16T23:01:51Z unit 8,8 #39 done 10s canonical=23426 survivors=14 unions=22 k3=0 k4=0 hits=0 allowed=0 cuts=11752122 pruned=True
+2026-12-16T23:01:51Z unit 8,8 #38 done 11s canonical=23669 survivors=22 unions=48 k3=0 k4=0 hits=0 allowed=0 cuts=11669909 pruned=True
+2026-12-16T23:01:57Z unit 8,8 #43 done 6s canonical=22720 survivors=1 unions=1 k3=0 k4=0 hits=0 allowed=0 cuts=3235042 pruned=True
+2026-12-16T23:01:57Z unit 8,8 #41 done 7s canonical=22717 survivors=20 unions=51 k3=0 k4=0 hits=0 allowed=0 cuts=5116042 pruned=True
+2026-12-16T23:01:58Z unit 8,8 #42 done 7s canonical=22997 survivors=8 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=6349835 pruned=True
+2026-12-16T23:02:04Z unit 8,8 #45 done 7s canonical=23275 survivors=2 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=4209586 pruned=True
+2026-12-16T23:02:05Z unit 8,8 #44 done 8s canonical=23000 survivors=18 unions=24 k3=0 k4=0 hits=0 allowed=0 cuts=7454759 pruned=True
+2026-12-16T23:02:07Z unit 8,8 #46 done 9s canonical=23032 survivors=27 unions=78 k3=0 k4=0 hits=0 allowed=0 cuts=7033256 pruned=True
+2026-12-16T23:02:13Z unit 8,8 #47 done 9s canonical=23049 survivors=33 unions=75 k3=0 k4=0 hits=0 allowed=0 cuts=8013654 pruned=True
+2026-12-16T23:02:15Z unit 8,8 #48 done 10s canonical=22921 survivors=38 unions=211 k3=0 k4=0 hits=0 allowed=0 cuts=9173163 pruned=True
+2026-12-16T23:02:18Z unit 8,8 #49 done 11s canonical=23451 survivors=25 unions=77 k3=0 k4=0 hits=0 allowed=0 cuts=11423960 pruned=True
+2026-12-16T23:02:23Z unit 8,8 #50 done 10s canonical=23273 survivors=26 unions=59 k3=0 k4=0 hits=0 allowed=0 cuts=8123436 pruned=True
+2026-12-16T23:02:25Z unit 8,8 #51 done 9s canonical=23293 survivors=27 unions=89 k3=0 k4=0 hits=0 allowed=0 cuts=8183963 pruned=True
+2026-12-16T23:02:25Z unit 8,8 #52 done 7s canonical=23460 survivors=16 unions=135 k3=0 k4=0 hits=0 allowed=0 cuts=4230918 pruned=True
+2026-12-16T23:02:32Z unit 8,8 #54 done 7s canonical=22862 survivors=2 unions=5 k3=0 k4=0 hits=0 allowed=0 cuts=5336815 pruned=True
+2026-12-16T23:02:33Z unit 8,8 #53 done 10s canonical=23078 survivors=40 unions=144 k3=0 k4=0 hits=0 allowed=0 cuts=7933917 pruned=True
+2026-12-16T23:02:34Z unit 8,8 #55 done 8s canonical=22937 survivors=14 unions=68 k3=0 k4=0 hits=0 allowed=0 cuts=7981849 pruned=True
+2026-12-16T23:02:40Z unit 8,8 #56 done 8s canonical=23844 survivors=5 unions=11 k3=0 k4=0 hits=0 allowed=0 cuts=9375383 pruned=True
+2026-12-16T23:02:40Z unit 8,8 #57 done 7s canonical=23067 survivors=22 unions=70 k3=0 k4=0 hits=0 allowed=0 cuts=4214017 pruned=True
+2026-12-16T23:03:00Z unit 8,8 #59 done 20s canonical=24339 survivors=38 unions=146 k3=0 k4=0 hits=0 allowed=0 cuts=15600327 pruned=True
+2026-12-16T23:03:01Z unit 8,8 #58 done 27s canonical=24574 survivors=80 unions=597 k3=0 k4=0 hits=0 allowed=0 cuts=15018639 pruned=True
+2026-12-16T23:03:04Z unit 8,8 #60 done 24s canonical=25021 survivors=56 unions=329 k3=0 k4=0 hits=0 allowed=0 cuts=19386026 pruned=True
+2026-12-16T23:03:10Z unit 8,8 #63 done 6s canonical=22334 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=2077390 pruned=True
+2026-12-16T23:03:19Z unit 8,8 #64 done 10s canonical=22889 survivors=27 unions=66 k3=0 k4=0 hits=0 allowed=0 cuts=6552790 pruned=True
+2026-12-16T23:03:28Z unit 8,8 #65 done 8s canonical=22374 survivors=46 unions=85 k3=0 k4=0 hits=0 allowed=0 cuts=3755781 pruned=True
+2026-12-16T23:03:29Z unit 8,8 #61 done 28s canonical=23901 survivors=66 unions=280 k3=0 k4=0 hits=0 allowed=0 cuts=13229359 pruned=True
+2026-12-16T23:03:37Z unit 8,8 #66 done 9s canonical=22541 survivors=33 unions=100 k3=0 k4=0 hits=0 allowed=0 cuts=6509962 pruned=True
+2026-12-16T23:03:38Z unit 8,8 #67 done 9s canonical=22519 survivors=31 unions=120 k3=0 k4=0 hits=0 allowed=0 cuts=6864325 pruned=True
+2026-12-16T23:03:41Z unit 8,8 #62 done 41s canonical=25434 survivors=80 unions=368 k3=0 k4=0 hits=0 allowed=0 cuts=28768567 pruned=True
+2026-12-16T23:03:44Z unit 8,8 #69 done 6s canonical=22862 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=3032082 pruned=True
+2026-12-16T23:03:46Z unit 8,8 #68 done 9s canonical=23696 survivors=24 unions=116 k3=0 k4=0 hits=0 allowed=0 cuts=9129497 pruned=True
+2026-12-16T23:03:50Z unit 8,8 #70 done 8s canonical=22141 survivors=64 unions=352 k3=0 k4=0 hits=0 allowed=0 cuts=5966858 pruned=True
+2026-12-16T23:05:16Z unit 8,8 #73 done 87s canonical=23492 survivors=240 unions=3525 k3=0 k4=0 hits=0 allowed=0 cuts=16653015 pruned=True
+2026-12-16T23:05:56Z unit 8,8 #71 done 132s canonical=26015 survivors=232 unions=2472 k3=0 k4=0 hits=0 allowed=0 cuts=33290672 pruned=True
+2026-12-16T23:06:15Z unit 8,8 #74 done 59s canonical=24956 survivors=125 unions=1082 k3=0 k4=0 hits=0 allowed=0 cuts=20058315 pruned=True
+2026-12-16T23:06:31Z unit 8,8 #75 done 34s canonical=23513 survivors=75 unions=494 k3=0 k4=0 hits=0 allowed=0 cuts=14377085 pruned=True
+2026-12-16T23:06:44Z unit 8,8 #77 done 13s canonical=23467 survivors=46 unions=263 k3=0 k4=0 hits=0 allowed=0 cuts=11129724 pruned=True
+2026-12-16T23:07:01Z unit 8,8 #72 done 195s canonical=24514 survivors=565 unions=14286 k3=18 k4=0 hits=0 allowed=0 cuts=23354575 pruned=True
+2026-12-16T23:07:12Z unit 8,8 #79 done 11s canonical=23431 survivors=20 unions=45 k3=0 k4=0 hits=0 allowed=0 cuts=10131370 pruned=True
+2026-12-16T23:07:19Z unit 8,8 #76 done 63s canonical=23231 survivors=320 unions=3310 k3=11 k4=0 hits=0 allowed=0 cuts=14434365 pruned=True
+2026-12-16T23:08:06Z unit 8,8 #81 done 47s canonical=23802 survivors=109 unions=792 k3=0 k4=0 hits=0 allowed=0 cuts=20999294 pruned=True
+2026-12-16T23:08:23Z unit 8,8 #82 done 17s canonical=23332 survivors=60 unions=182 k3=0 k4=0 hits=0 allowed=0 cuts=16689023 pruned=True
+2026-12-16T23:08:40Z unit 8,8 #83 done 18s canonical=23779 survivors=57 unions=165 k3=0 k4=0 hits=0 allowed=0 cuts=15811572 pruned=True
+2026-12-16T23:08:45Z unit 8,8 #80 done 93s canonical=23827 survivors=242 unions=3004 k3=0 k4=0 hits=0 allowed=0 cuts=23534403 pruned=True
+2026-12-16T23:08:56Z unit 8,8 #78 done 132s canonical=25072 survivors=467 unions=4860 k3=8 k4=0 hits=0 allowed=0 cuts=24125141 pruned=True
+2026-12-16T23:09:00Z unit 8,8 #85 done 16s canonical=22712 survivors=106 unions=431 k3=0 k4=0 hits=0 allowed=0 cuts=11169050 pruned=True
+2026-12-16T23:09:11Z unit 8,8 #86 done 15s canonical=22751 survivors=69 unions=247 k3=0 k4=0 hits=0 allowed=0 cuts=9862212 pruned=True
+2026-12-16T23:09:17Z unit 8,8 #87 done 17s canonical=23517 survivors=49 unions=256 k3=0 k4=0 hits=0 allowed=0 cuts=16468603 pruned=True
+2026-12-16T23:09:26Z unit 8,8 #88 done 15s canonical=23048 survivors=32 unions=126 k3=0 k4=0 hits=0 allowed=0 cuts=12966581 pruned=True
+2026-12-16T23:09:30Z unit 8,8 #84 done 50s canonical=24269 survivors=88 unions=760 k3=0 k4=0 hits=0 allowed=0 cuts=17280688 pruned=True
+2026-12-16T23:11:01Z unit 8,8 #90 done 96s canonical=22778 survivors=414 unions=6110 k3=42 k4=2 hits=0 allowed=0 cuts=17449082 pruned=True
+2026-12-16T23:11:20Z unit 8,8 #91 done 110s canonical=24041 survivors=503 unions=4896 k3=6 k4=0 hits=0 allowed=0 cuts=23987709 pruned=True
+2026-12-16T23:11:21Z unit 8,8 #6 done 937s canonical=26220 survivors=812 unions=35432 k3=0 k4=0 hits=0 allowed=0 cuts=48225397 pruned=True
+2026-12-16T23:11:32Z unit 8,8 #94 done 11s canonical=22597 survivors=33 unions=86 k3=0 k4=0 hits=0 allowed=0 cuts=7992754 pruned=True
+2026-12-16T23:12:04Z unit 8,8 #93 done 44s canonical=23452 survivors=93 unions=683 k3=0 k4=0 hits=0 allowed=0 cuts=14569866 pruned=True
+2026-12-16T23:12:16Z unit 8,8 #92 done 75s canonical=22752 survivors=356 unions=7560 k3=78 k4=4 hits=0 allowed=0 cuts=12439304 pruned=True
+2026-12-16T23:12:22Z unit 8,8 #95 done 50s canonical=23520 survivors=102 unions=480 k3=0 k4=0 hits=0 allowed=0 cuts=22343098 pruned=True
+2026-12-16T23:12:30Z unit 8,8 #97 done 14s canonical=22783 survivors=50 unions=180 k3=0 k4=0 hits=0 allowed=0 cuts=13131126 pruned=True
+2026-12-16T23:12:33Z unit 8,8 #98 done 12s canonical=23081 survivors=28 unions=58 k3=0 k4=0 hits=0 allowed=0 cuts=13887899 pruned=True
+2026-12-16T23:12:41Z unit 8,8 #99 done 10s canonical=22342 survivors=46 unions=219 k3=0 k4=0 hits=0 allowed=0 cuts=7339619 pruned=True
+2026-12-16T23:12:47Z unit 8,8 #100 done 14s canonical=23056 survivors=60 unions=256 k3=0 k4=0 hits=0 allowed=0 cuts=12509667 pruned=True
+2026-12-16T23:12:51Z unit 8,8 #96 done 48s canonical=24062 survivors=151 unions=772 k3=0 k4=0 hits=0 allowed=0 cuts=18616416 pruned=True
+2026-12-16T23:12:58Z unit 8,8 #102 done 11s canonical=23091 survivors=23 unions=40 k3=0 k4=0 hits=0 allowed=0 cuts=13376345 pruned=True
+2026-12-16T23:13:04Z unit 8,8 #103 done 13s canonical=22342 survivors=40 unions=86 k3=0 k4=0 hits=0 allowed=0 cuts=16192718 pruned=True
+2026-12-16T23:13:09Z unit 8,8 #104 done 11s canonical=22499 survivors=27 unions=78 k3=0 k4=0 hits=0 allowed=0 cuts=10659224 pruned=True
+2026-12-16T23:13:21Z unit 8,8 #105 done 17s canonical=23093 survivors=38 unions=104 k3=0 k4=0 hits=0 allowed=0 cuts=19454450 pruned=True
+2026-12-16T23:13:33Z unit 8,8 #101 done 52s canonical=23111 survivors=135 unions=1544 k3=0 k4=0 hits=0 allowed=0 cuts=27396739 pruned=True
+2026-12-16T23:13:45Z unit 8,8 #108 done 12s canonical=22770 survivors=33 unions=85 k3=0 k4=0 hits=0 allowed=0 cuts=12577870 pruned=True
+2026-12-16T23:13:53Z unit 8,8 #89 done 276s canonical=23026 survivors=681 unions=18976 k3=736 k4=56 hits=0 allowed=0 cuts=26656857 pruned=True
+2026-12-16T23:13:56Z unit 8,8 #109 done 11s canonical=22337 survivors=35 unions=98 k3=0 k4=0 hits=0 allowed=0 cuts=13174440 pruned=True
+2026-12-16T23:14:06Z unit 8,8 #106 done 57s canonical=22815 survivors=220 unions=1816 k3=5 k4=0 hits=0 allowed=0 cuts=18536897 pruned=True
+2026-12-16T23:14:06Z unit 8,8 #110 done 13s canonical=22368 survivors=46 unions=136 k3=0 k4=0 hits=0 allowed=0 cuts=13596646 pruned=True
+2026-12-16T23:14:08Z unit 8,8 #111 done 12s canonical=22612 survivors=18 unions=38 k3=0 k4=0 hits=0 allowed=0 cuts=15443914 pruned=True
+2026-12-16T23:14:08Z unit 8,8 #107 done 47s canonical=22624 survivors=275 unions=2046 k3=2 k4=0 hits=0 allowed=0 cuts=12331880 pruned=True
+2026-12-16T23:14:21Z unit 8,8 #113 done 14s canonical=22743 survivors=64 unions=269 k3=0 k4=0 hits=0 allowed=0 cuts=12327431 pruned=True
+2026-12-16T23:14:21Z unit 8,8 #112 done 15s canonical=22888 survivors=64 unions=396 k3=0 k4=0 hits=0 allowed=0 cuts=16709732 pruned=True
+2026-12-16T23:14:25Z unit 8,8 #114 done 17s canonical=22329 survivors=104 unions=468 k3=0 k4=0 hits=0 allowed=0 cuts=15696393 pruned=True
+2026-12-16T23:14:30Z unit 8,8 #115 done 22s canonical=23006 survivors=86 unions=292 k3=0 k4=0 hits=0 allowed=0 cuts=29656412 pruned=True
+2026-12-16T23:14:30Z pool {"workers": 4, "start_method": "fork", "startup_seconds": 0.0, "mode": "parallel"}
+2026-12-16T23:14:30Z summary: units 439/916 unions 181442 hits 0 allowed 0 cuts 34910933064; not established by this run
+CHECK kakeya-r4-51h rc=4 units=439/916 files=439 partial=0 controls_ok=True hits=0 allowed=0 statement=not established by this run
+
+===== run-04-python: python run9.py --mode search --T 51 --tag bc --cells 3,9+3,10+3,11+3,12+4,7+4,8+4,9+4,10+4,11+4,12+5,5+5,6+5,7+5,8+5,9+5,10+5,11+5,12+6,6+6,7+6,8+6,9+6,10+6,11+6,12+7,7+7,8+7,9+7,10+7,11+7,12+8,10+8,1
+K82 SEARCH --route 4 --T 51 --tag bc --workers 4 --hours 4.5 --out-root /out --cells 3,9+3,10+3,11+3,12+4,7+4,8+4,9+4,10+4,11+4,12+5,5+5,6+5,7+5,8+5,9+5,10+5,11+5,12+6,6+6,7+6,8+6,9+6,10+6,11+6,12+7,7+7,8+7,9+7,10+7,11+7,12+8,10+8,11+8,12+9,10+9,11+9,12+10,10+10,11+10,12 --persist /data/kakeya-r4-51bc
+job kakeya-r4-51bc workdir /data/kakeya-r4-51bc
+2026-12-16T23:14:31Z k72 route 4 start T=51 KMAX=6 workers=4 hours=4.5 sample=0 cap=0 route4=f7f0dfe2c091 python=cpython 3.12.15
+2026-12-16T23:14:31Z thr=545 cells=28 [(3, 9), (3, 10), (3, 11), (3, 12), (4, 7), (4, 8), (4, 9), (4, 10), (4, 11), (5, 5), (5, 6), (5, 7), (5, 8), (5, 9), (5, 10), (5, 11), (6, 6), (6, 7), (6, 8), (6, 9), (6, 10), (7, 7), (7, 8), (7, 9), (7, 10), (8, 8), (8, 9), (9, 9)]
+2026-12-16T23:14:31Z profiles 3,9: [(9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T23:14:31Z profiles 3,10: [(10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T23:14:31Z profiles 3,11: [(11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T23:14:31Z profiles 3,12: [(12, 12, 12)]
+2026-12-16T23:14:31Z profiles 4,7: [(7, 8, 25), (7, 9, 24), (7, 10, 23), (7, 11, 22), (7, 12, 21), (7, 13, 20), (7, 14, 19), (7, 15, 18), (7, 16, 17), (8, 8, 24), (8, 9, 23), (8, 10, 22), (8, 11, 21), (8, 12, 20), (8, 13, 19), (8, 14, 18), (8, 15, 17), (8, 16, 16), (9, 9, 22), (9, 10, 21), (9, 11, 20), (9, 12, 19), (9, 13, 18), (9, 14, 17), (9, 15, 16), (10, 10, 20), (10, 11, 19), (10, 12, 18), (10, 13, 17), (10, 14, 16), (10, 15, 15), (11, 11, 18), (11, 12, 17), (11, 13, 16), (11, 14, 15), (12, 12, 16), (12, 13, 15), (12, 14, 14), (13, 13, 14)]
+2026-12-16T23:14:31Z profiles 4,8: [(8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T23:14:31Z profiles 4,9: [(9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T23:14:31Z profiles 4,10: [(10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T23:14:31Z profiles 4,11: [(11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T23:14:31Z profiles 5,5: [(5, 11, 25), (5, 12, 24), (5, 13, 23), (5, 14, 22), (5, 15, 21), (5, 16, 20), (5, 17, 19), (5, 18, 18), (6, 10, 25), (6, 11, 24), (6, 12, 23), (6, 13, 22), (6, 14, 21), (6, 15, 20), (6, 16, 19), (6, 17, 18), (7, 9, 25), (7, 10, 24), (7, 11, 23), (7, 12, 22), (7, 13, 21), (7, 14, 20), (7, 15, 19), (7, 16, 18), (7, 17, 17), (8, 8, 25), (8, 9, 24), (8, 10, 23), (8, 11, 22), (8, 12, 21), (8, 13, 20), (8, 14, 19), (8, 15, 18), (8, 16, 17), (9, 9, 23), (9, 10, 22), (9, 11, 21), (9, 12, 20), (9, 13, 19), (9, 14, 18), (9, 15, 17), (9, 16, 16), (10, 10, 21), (10, 11, 20), (10, 12, 19), (10, 13, 18), (10, 14, 17), (10, 15, 16), (11, 11, 19), (11, 12, 18), (11, 13, 17), (11, 14, 16), (11, 15, 15), (12, 12, 17), (12, 13, 16), (12, 14, 15), (13, 13, 15), (13, 14, 14)]
+2026-12-16T23:14:31Z profiles 5,6: [(6, 9, 25), (6, 10, 24), (6, 11, 23), (6, 12, 22), (6, 13, 21), (6, 14, 20), (6, 15, 19), (6, 16, 18), (6, 17, 17), (7, 8, 25), (7, 9, 24), (7, 10, 23), (7, 11, 22), (7, 12, 21), (7, 13, 20), (7, 14, 19), (7, 15, 18), (7, 16, 17), (8, 8, 24), (8, 9, 23), (8, 10, 22), (8, 11, 21), (8, 12, 20), (8, 13, 19), (8, 14, 18), (8, 15, 17), (8, 16, 16), (9, 9, 22), (9, 10, 21), (9, 11, 20), (9, 12, 19), (9, 13, 18), (9, 14, 17), (9, 15, 16), (10, 10, 20), (10, 11, 19), (10, 12, 18), (10, 13, 17), (10, 14, 16), (10, 15, 15), (11, 11, 18), (11, 12, 17), (11, 13, 16), (11, 14, 15), (12, 12, 16), (12, 13, 15), (12, 14, 14), (13, 13, 14)]
+2026-12-16T23:14:31Z profiles 5,7: [(7, 7, 25), (7, 8, 24), (7, 9, 23), (7, 10, 22), (7, 11, 21), (7, 12, 20), (7, 13, 19), (7, 14, 18), (7, 15, 17), (7, 16, 16), (8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T23:14:31Z profiles 5,8: [(8, 8, 22), (8, 9, 21), (8, 10, 20), (8, 11, 19), (8, 12, 18), (8, 13, 17), (8, 14, 16), (8, 15, 15), (9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T23:14:31Z profiles 5,9: [(9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T23:14:31Z profiles 5,10: [(10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T23:14:31Z profiles 5,11: [(11, 11, 13), (11, 12, 12)]
+2026-12-16T23:14:31Z profiles 6,6: [(6, 8, 25), (6, 9, 24), (6, 10, 23), (6, 11, 22), (6, 12, 21), (6, 13, 20), (6, 14, 19), (6, 15, 18), (6, 16, 17), (7, 7, 25), (7, 8, 24), (7, 9, 23), (7, 10, 22), (7, 11, 21), (7, 12, 20), (7, 13, 19), (7, 14, 18), (7, 15, 17), (7, 16, 16), (8, 8, 23), (8, 9, 22), (8, 10, 21), (8, 11, 20), (8, 12, 19), (8, 13, 18), (8, 14, 17), (8, 15, 16), (9, 9, 21), (9, 10, 20), (9, 11, 19), (9, 12, 18), (9, 13, 17), (9, 14, 16), (9, 15, 15), (10, 10, 19), (10, 11, 18), (10, 12, 17), (10, 13, 16), (10, 14, 15), (11, 11, 17), (11, 12, 16), (11, 13, 15), (11, 14, 14), (12, 12, 15), (12, 13, 14), (13, 13, 13)]
+2026-12-16T23:14:31Z profiles 6,7: [(7, 7, 24), (7, 8, 23), (7, 9, 22), (7, 10, 21), (7, 11, 20), (7, 12, 19), (7, 13, 18), (7, 14, 17), (7, 15, 16), (8, 8, 22), (8, 9, 21), (8, 10, 20), (8, 11, 19), (8, 12, 18), (8, 13, 17), (8, 14, 16), (8, 15, 15), (9, 9, 20), (9, 10, 19), (9, 11, 18), (9, 12, 17), (9, 13, 16), (9, 14, 15), (10, 10, 18), (10, 11, 17), (10, 12, 16), (10, 13, 15), (10, 14, 14), (11, 11, 16), (11, 12, 15), (11, 13, 14), (12, 12, 14), (12, 13, 13)]
+2026-12-16T23:14:31Z profiles 6,8: [(8, 8, 21), (8, 9, 20), (8, 10, 19), (8, 11, 18), (8, 12, 17), (8, 13, 16), (8, 14, 15), (9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T23:14:31Z profiles 6,9: [(9, 9, 18), (9, 10, 17), (9, 11, 16), (9, 12, 15), (9, 13, 14), (10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T23:14:31Z profiles 6,10: [(10, 10, 15), (10, 11, 14), (10, 12, 13), (11, 11, 13), (11, 12, 12)]
+2026-12-16T23:14:31Z profiles 7,7: [(7, 7, 23), (7, 8, 22), (7, 9, 21), (7, 10, 20), (7, 11, 19), (7, 12, 18), (7, 13, 17), (7, 14, 16), (7, 15, 15), (8, 8, 21), (8, 9, 20), (8, 10, 19), (8, 11, 18), (8, 12, 17), (8, 13, 16), (8, 14, 15), (9, 9, 19), (9, 10, 18), (9, 11, 17), (9, 12, 16), (9, 13, 15), (9, 14, 14), (10, 10, 17), (10, 11, 16), (10, 12, 15), (10, 13, 14), (11, 11, 15), (11, 12, 14), (11, 13, 13), (12, 12, 13)]
+2026-12-16T23:14:31Z profiles 7,8: [(8, 8, 20), (8, 9, 19), (8, 10, 18), (8, 11, 17), (8, 12, 16), (8, 13, 15), (8, 14, 14), (9, 9, 18), (9, 10, 17), (9, 11, 16), (9, 12, 15), (9, 13, 14), (10, 10, 16), (10, 11, 15), (10, 12, 14), (10, 13, 13), (11, 11, 14), (11, 12, 13), (12, 12, 12)]
+2026-12-16T23:14:31Z profiles 7,9: [(9, 9, 17), (9, 10, 16), (9, 11, 15), (9, 12, 14), (9, 13, 13), (10, 10, 15), (10, 11, 14)]
+2026-12-16T23:14:31Z profiles 7,10: [(10, 10, 14)]
+2026-12-16T23:14:31Z profiles 8,8: [(8, 8, 19), (8, 9, 18), (8, 10, 17), (8, 11, 16), (8, 12, 15), (8, 13, 14), (9, 9, 17), (9, 10, 16), (9, 11, 15), (9, 12, 14), (9, 13, 13), (10, 10, 15), (10, 11, 14)]
+2026-12-16T23:14:31Z profiles 8,9: [(9, 9, 16), (9, 10, 15)]
+2026-12-16T23:14:31Z profiles 9,9: [(9, 9, 15)]
+2026-12-16T23:14:34Z control F3_2_T6 ok=True hits=0 allowed=0 k3=0 k4=0 brute=0 closure_eq=None cuts=0 pruned=True s=0.0
+2026-12-16T23:14:34Z control F3_2_T7 ok=True hits=1 allowed=1 k3=0 k4=0 brute=36 closure_eq=True cuts=0 pruned=True s=0.01
+2026-12-16T23:14:34Z control F3_2_T8 ok=True hits=1 allowed=1 k3=0 k4=0 brute=9 closure_eq=True cuts=0 pruned=True s=0.01
+2026-12-16T23:14:34Z control F5_2_T16 ok=True hits=0 allowed=0 k3=0 k4=0 brute=0 closure_eq=None cuts=1 pruned=True s=0.01
+2026-12-16T23:14:34Z control F5_2_T17 ok=True hits=4 allowed=4 k3=0 k4=0 brute=3000 closure_eq=True cuts=0 pruned=True s=0.08
+2026-12-16T23:14:34Z control F3_3_T12 ok=True hits=0 allowed=0 k3=0 k4=0 brute=None closure_eq=None cuts=0 pruned=True s=0.0
+2026-12-16T23:14:34Z control F3_3_T13 ok=True hits=2 allowed=2 k3=0 k4=0 brute=None closure_eq=None cuts=0 pruned=True s=0.0
+2026-12-16T23:14:34Z control F3_2_T9 ok=True hits=1 allowed=1 k3=0 k4=0 brute=1 closure_eq=True cuts=0 pruned=True s=0.0
+2026-12-16T23:14:34Z control F5_2_T18 ok=True hits=11 allowed=11 k3=0 k4=0 brute=22000 closure_eq=True cuts=0 pruned=True s=0.14
+2026-12-16T23:14:34Z control F3_3_T15 ok=True hits=810 allowed=810 k3=46 k4=0 brute=None closure_eq=None cuts=0 pruned=True s=0.93
+2026-12-16T23:14:34Z control F5_2_T19 ok=True hits=116 allowed=51 k3=6 k4=2 brute=47000 closure_eq=True cuts=0 pruned=True s=0.27
+2026-12-16T23:14:34Z control F3_3_T16 ok=True hits=1332 allowed=1332 k3=316 k4=46 brute=None closure_eq=None cuts=0 pruned=True s=2.65
+2026-12-16T23:14:34Z controls ok
+2026-12-16T23:14:34Z reps a=3: 2 (0s)
+2026-12-16T23:14:34Z reps a=4: 5 (0s)
+2026-12-16T23:14:34Z reps a=5: 11 (0s)
+2026-12-16T23:14:34Z reps a=6: 27 (0s)
+2026-12-16T23:14:35Z reps a=7: 58 (1s)
+2026-12-16T23:14:38Z reps a=8: 116 (3s)
+2026-12-16T23:14:45Z reps a=9: 207 (7s)
+2026-12-16T23:14:45Z units to run: 477
+2026-12-16T23:15:11Z unit 7,10 #2 done 26s canonical=101683 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=13949544 pruned=True
+2026-12-16T23:15:12Z unit 7,10 #1 done 26s canonical=101565 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=11376768 pruned=True
+2026-12-16T23:15:18Z unit 7,10 #0 done 33s canonical=106113 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=46597565 pruned=True
+2026-12-16T23:15:40Z unit 7,10 #4 done 29s canonical=92939 survivors=10 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=39832137 pruned=True
+2026-12-16T23:15:45Z unit 7,10 #5 done 34s canonical=92612 survivors=13 unions=24 k3=0 k4=0 hits=0 allowed=0 cuts=65236293 pruned=True
+2026-12-16T23:15:46Z unit 7,10 #6 done 28s canonical=92201 survivors=6 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=36919882 pruned=True
+2026-12-16T23:16:15Z unit 7,10 #7 done 35s canonical=92130 survivors=38 unions=54 k3=0 k4=0 hits=0 allowed=0 cuts=61594530 pruned=True
+2026-12-16T23:16:16Z unit 7,10 #8 done 31s canonical=92277 survivors=10 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=48178129 pruned=True
+2026-12-16T23:16:23Z unit 7,10 #9 done 37s canonical=92282 survivors=72 unions=141 k3=0 k4=0 hits=0 allowed=0 cuts=51229663 pruned=True
+2026-12-16T23:16:48Z unit 7,10 #10 done 34s canonical=93210 survivors=28 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=57627433 pruned=True
+2026-12-16T23:16:50Z unit 7,10 #11 done 34s canonical=93210 survivors=28 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=60724002 pruned=True
+2026-12-16T23:17:04Z unit 7,10 #12 done 40s canonical=93700 survivors=30 unions=48 k3=0 k4=0 hits=0 allowed=0 cuts=85108277 pruned=True
+2026-12-16T23:17:14Z unit 7,10 #13 done 26s canonical=91757 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=19197747 pruned=True
+2026-12-16T23:17:16Z unit 7,10 #14 done 26s canonical=90688 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=21902963 pruned=True
+2026-12-16T23:17:33Z unit 7,10 #15 done 29s canonical=90841 survivors=19 unions=27 k3=0 k4=0 hits=0 allowed=0 cuts=38576031 pruned=True
+2026-12-16T23:17:42Z unit 7,10 #17 done 26s canonical=91303 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=26288292 pruned=True
+2026-12-16T23:17:43Z unit 7,10 #16 done 29s canonical=91459 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=39046439 pruned=True
+2026-12-16T23:18:02Z unit 7,10 #18 done 29s canonical=91154 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=42556505 pruned=True
+2026-12-16T23:18:14Z unit 7,10 #19 done 31s canonical=90714 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=54126193 pruned=True
+2026-12-16T23:19:12Z unit 7,10 #22 done 59s canonical=92900 survivors=168 unions=345 k3=0 k4=0 hits=0 allowed=0 cuts=93141398 pruned=True
+2026-12-16T23:19:49Z unit 7,10 #21 done 107s canonical=94671 survivors=267 unions=764 k3=0 k4=0 hits=0 allowed=0 cuts=176023738 pruned=True
+2026-12-16T23:19:50Z unit 7,10 #20 done 127s canonical=94360 survivors=304 unions=859 k3=0 k4=0 hits=0 allowed=0 cuts=117154516 pruned=True
+2026-12-16T23:21:45Z unit 7,10 #25 done 115s canonical=92480 survivors=529 unions=1800 k3=0 k4=0 hits=0 allowed=0 cuts=112854145 pruned=True
+2026-12-16T23:21:57Z unit 7,10 #24 done 128s canonical=92545 survivors=632 unions=2844 k3=0 k4=0 hits=0 allowed=0 cuts=95979713 pruned=True
+2026-12-16T23:22:17Z unit 7,10 #26 done 32s canonical=91750 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=60615575 pruned=True
+2026-12-16T23:22:26Z unit 7,10 #23 done 194s canonical=92275 survivors=780 unions=4978 k3=64 k4=4 hits=0 allowed=0 cuts=129958495 pruned=True
+2026-12-16T23:22:40Z unit 7,10 #27 done 43s canonical=92195 survivors=44 unions=99 k3=0 k4=0 hits=0 allowed=0 cuts=102784931 pruned=True
+2026-12-16T23:23:04Z unit 7,10 #28 done 47s canonical=91714 survivors=37 unions=60 k3=0 k4=0 hits=0 allowed=0 cuts=130493649 pruned=True
+2026-12-16T23:23:33Z unit 7,10 #29 done 67s canonical=90781 survivors=210 unions=522 k3=0 k4=0 hits=0 allowed=0 cuts=90593113 pruned=True
+2026-12-16T23:23:37Z unit 7,10 #30 done 57s canonical=90620 survivors=112 unions=240 k3=0 k4=0 hits=0 allowed=0 cuts=126048806 pruned=True
+2026-12-16T23:24:03Z unit 7,10 #32 done 30s canonical=91109 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=27911802 pruned=True
+2026-12-16T23:24:12Z unit 7,10 #31 done 68s canonical=91107 survivors=185 unions=1082 k3=72 k4=8 hits=0 allowed=0 cuts=65654349 pruned=True
+2026-12-16T23:24:44Z unit 7,10 #33 done 67s canonical=92838 survivors=95 unions=177 k3=0 k4=0 hits=0 allowed=0 cuts=133087242 pruned=True
+2026-12-16T23:24:53Z unit 7,10 #34 done 50s canonical=90688 survivors=72 unions=370 k3=33 k4=4 hits=0 allowed=0 cuts=93405508 pruned=True
+2026-12-16T23:25:11Z unit 7,10 #35 done 59s canonical=91263 survivors=132 unions=570 k3=0 k4=0 hits=0 allowed=0 cuts=106664281 pruned=True
+2026-12-16T23:25:27Z unit 7,10 #37 done 34s canonical=90697 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=53116694 pruned=True
+2026-12-16T23:25:28Z unit 7,10 #36 done 44s canonical=91241 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=107301472 pruned=True
+2026-12-16T23:25:49Z unit 7,10 #38 done 38s canonical=90842 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=71178116 pruned=True
+2026-12-16T23:26:06Z unit 7,10 #40 done 38s canonical=91127 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=73830891 pruned=True
+2026-12-16T23:26:14Z unit 7,10 #39 done 47s canonical=92957 survivors=32 unions=72 k3=0 k4=0 hits=0 allowed=0 cuts=95344809 pruned=True
+2026-12-16T23:26:42Z unit 7,10 #41 done 52s canonical=92026 survivors=59 unions=84 k3=0 k4=0 hits=0 allowed=0 cuts=113837684 pruned=True
+2026-12-16T23:26:51Z unit 7,10 #42 done 45s canonical=90831 survivors=60 unions=99 k3=0 k4=0 hits=0 allowed=0 cuts=74650606 pruned=True
+2026-12-16T23:26:58Z unit 7,10 #43 done 43s canonical=91714 survivors=14 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=89568977 pruned=True
+2026-12-16T23:27:27Z unit 7,10 #45 done 37s canonical=90227 survivors=19 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=62874579 pruned=True
+2026-12-16T23:27:51Z unit 7,10 #44 done 69s canonical=90629 survivors=152 unions=372 k3=30 k4=4 hits=0 allowed=0 cuts=101095909 pruned=True
+2026-12-16T23:28:30Z unit 7,10 #48 done 39s canonical=90841 survivors=13 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=71923617 pruned=True
+2026-12-16T23:28:37Z unit 7,10 #46 done 99s canonical=91110 survivors=475 unions=1782 k3=5 k4=0 hits=0 allowed=0 cuts=81410309 pruned=True
+2026-12-16T23:28:40Z unit 7,10 #3 done 835s canonical=96559 survivors=2497 unions=23798 k3=0 k4=0 hits=0 allowed=0 cuts=196631774 pruned=True
+2026-12-16T23:28:51Z unit 7,10 #47 done 83s canonical=90771 survivors=345 unions=1170 k3=0 k4=0 hits=0 allowed=0 cuts=152303938 pruned=True
+2026-12-16T23:29:06Z unit 7,10 #49 done 36s canonical=90352 survivors=20 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=53409258 pruned=True
+2026-12-16T23:29:18Z unit 7,10 #51 done 38s canonical=90227 survivors=22 unions=24 k3=0 k4=0 hits=0 allowed=0 cuts=67758627 pruned=True
+2026-12-16T23:29:28Z unit 7,10 #50 done 52s canonical=91391 survivors=84 unions=142 k3=0 k4=0 hits=0 allowed=0 cuts=101935661 pruned=True
+2026-12-16T23:29:50Z unit 7,10 #53 done 44s canonical=89758 survivors=36 unions=45 k3=0 k4=0 hits=0 allowed=0 cuts=97264056 pruned=True
+2026-12-16T23:30:15Z unit 7,10 #55 done 47s canonical=90387 survivors=11 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=114459102 pruned=True
+2026-12-16T23:30:22Z unit 7,10 #54 done 65s canonical=91387 survivors=53 unions=78 k3=0 k4=0 hits=0 allowed=0 cuts=183059467 pruned=True
+2026-12-16T23:30:25Z unit 7,10 #56 done 35s canonical=89917 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=56806344 pruned=True
+2026-12-16T23:30:38Z unit 7,9 #1 done 13s canonical=53365 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=1283855 pruned=True
+2026-12-16T23:30:44Z unit 7,10 #57 done 29s canonical=89758 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=30343834 pruned=True
+2026-12-16T23:30:49Z unit 7,9 #0 done 27s canonical=57085 survivors=60 unions=640 k3=0 k4=0 hits=0 allowed=0 cuts=6496670 pruned=True
+2026-12-16T23:30:51Z unit 7,9 #2 done 13s canonical=53460 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=1652790 pruned=True
+2026-12-16T23:31:00Z unit 7,10 #52 done 129s canonical=95952 survivors=393 unions=900 k3=0 k4=0 hits=0 allowed=0 cuts=187899966 pruned=True
+2026-12-16T23:31:02Z unit 7,9 #4 done 12s canonical=43976 survivors=10 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=5967027 pruned=True
+2026-12-16T23:31:05Z unit 7,9 #5 done 14s canonical=43537 survivors=18 unions=44 k3=0 k4=0 hits=0 allowed=0 cuts=10100723 pruned=True
+2026-12-16T23:31:12Z unit 7,9 #6 done 12s canonical=42976 survivors=18 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=5600374 pruned=True
+2026-12-16T23:31:20Z unit 7,9 #7 done 18s canonical=42929 survivors=81 unions=266 k3=0 k4=0 hits=0 allowed=0 cuts=9670096 pruned=True
+2026-12-16T23:31:23Z unit 7,9 #8 done 18s canonical=43181 survivors=60 unions=180 k3=0 k4=0 hits=0 allowed=0 cuts=7324435 pruned=True
+2026-12-16T23:31:30Z unit 7,9 #9 done 17s canonical=43188 survivors=55 unions=217 k3=0 k4=0 hits=0 allowed=0 cuts=7985859 pruned=True
+2026-12-16T23:31:35Z unit 7,9 #10 done 15s canonical=44294 survivors=16 unions=40 k3=0 k4=0 hits=0 allowed=0 cuts=9641126 pruned=True
+2026-12-16T23:31:44Z unit 7,9 #11 done 20s canonical=44295 survivors=48 unions=92 k3=0 k4=0 hits=0 allowed=0 cuts=10814080 pruned=True
+2026-12-16T23:31:46Z unit 7,9 #13 done 11s canonical=42790 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=2482637 pruned=True
+2026-12-16T23:31:53Z unit 7,9 #12 done 23s canonical=45043 survivors=37 unions=84 k3=0 k4=0 hits=0 allowed=0 cuts=15466271 pruned=True
+2026-12-16T23:31:55Z unit 7,9 #14 done 11s canonical=41271 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=2995320 pruned=True
+2026-12-16T23:31:58Z unit 7,9 #15 done 13s canonical=41536 survivors=11 unions=19 k3=0 k4=0 hits=0 allowed=0 cuts=5476381 pruned=True
+2026-12-16T23:32:06Z unit 7,9 #16 done 13s canonical=42465 survivors=5 unions=8 k3=0 k4=0 hits=0 allowed=0 cuts=5935539 pruned=True
+2026-12-16T23:32:07Z unit 7,9 #17 done 12s canonical=42175 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=3759888 pruned=True
+2026-12-16T23:32:11Z unit 7,9 #18 done 13s canonical=41934 survivors=7 unions=25 k3=0 k4=0 hits=0 allowed=0 cuts=6252210 pruned=True
+2026-12-16T23:32:19Z unit 7,9 #19 done 13s canonical=41366 survivors=26 unions=38 k3=0 k4=0 hits=0 allowed=0 cuts=8009252 pruned=True
+2026-12-16T23:32:58Z unit 7,9 #22 done 39s canonical=44006 survivors=193 unions=1475 k3=0 k4=0 hits=0 allowed=0 cuts=17025505 pruned=True
+2026-12-16T23:33:35Z unit 7,9 #21 done 83s canonical=46120 survivors=300 unions=2192 k3=0 k4=0 hits=0 allowed=0 cuts=35046137 pruned=True
+2026-12-16T23:33:39Z unit 7,9 #20 done 92s canonical=45734 survivors=324 unions=3273 k3=0 k4=0 hits=0 allowed=0 cuts=22490504 pruned=True
+2026-12-16T23:34:52Z unit 7,9 #23 done 114s canonical=43173 survivors=800 unions=10446 k3=34 k4=2 hits=0 allowed=0 cuts=24097886 pruned=True
+2026-12-16T23:34:54Z unit 7,9 #25 done 75s canonical=43565 survivors=547 unions=5160 k3=0 k4=0 hits=0 allowed=0 cuts=21714960 pruned=True
+2026-12-16T23:34:59Z unit 7,9 #24 done 84s canonical=43577 survivors=568 unions=5488 k3=0 k4=0 hits=0 allowed=0 cuts=19832114 pruned=True
+2026-12-16T23:35:06Z unit 7,9 #26 done 14s canonical=42671 survivors=18 unions=52 k3=0 k4=0 hits=0 allowed=0 cuts=9981709 pruned=True
+2026-12-16T23:35:16Z unit 7,9 #27 done 21s canonical=43302 survivors=57 unions=169 k3=0 k4=0 hits=0 allowed=0 cuts=18815725 pruned=True
+2026-12-16T23:35:21Z unit 7,9 #28 done 23s canonical=42590 survivors=62 unions=150 k3=0 k4=0 hits=0 allowed=0 cuts=23709512 pruned=True
+2026-12-16T23:35:50Z unit 7,9 #29 done 44s canonical=41429 survivors=211 unions=1167 k3=0 k4=0 hits=0 allowed=0 cuts=15589240 pruned=True
+2026-12-16T23:35:52Z unit 7,9 #30 done 36s canonical=41137 survivors=156 unions=660 k3=0 k4=0 hits=0 allowed=0 cuts=22325128 pruned=True
+2026-12-16T23:36:02Z unit 7,9 #32 done 12s canonical=41824 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=4260753 pruned=True
+2026-12-16T23:36:03Z unit 7,9 #31 done 41s canonical=41821 survivors=247 unions=1194 k3=4 k4=0 hits=0 allowed=0 cuts=11234313 pruned=True
+2026-12-16T23:36:25Z unit 7,9 #34 done 24s canonical=41278 survivors=100 unions=445 k3=1 k4=0 hits=0 allowed=0 cuts=15741273 pruned=True
+2026-12-16T23:36:30Z unit 7,9 #35 done 27s canonical=42103 survivors=94 unions=496 k3=0 k4=0 hits=0 allowed=0 cuts=18744218 pruned=True
+2026-12-16T23:36:35Z unit 7,9 #33 done 43s canonical=43953 survivors=134 unions=548 k3=0 k4=0 hits=0 allowed=0 cuts=25643320 pruned=True
+2026-12-16T23:36:42Z unit 7,9 #37 done 13s canonical=41305 survivors=3 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=8672242 pruned=True
+2026-12-16T23:36:42Z unit 7,9 #36 done 17s canonical=42016 survivors=21 unions=34 k3=0 k4=0 hits=0 allowed=0 cuts=18809796 pruned=True
+2026-12-16T23:36:49Z unit 7,9 #38 done 14s canonical=41543 survivors=8 unions=10 k3=0 k4=0 hits=0 allowed=0 cuts=11787464 pruned=True
+2026-12-16T23:36:57Z unit 7,9 #40 done 15s canonical=41888 survivors=10 unions=15 k3=0 k4=0 hits=0 allowed=0 cuts=12433200 pruned=True
+2026-12-16T23:37:04Z unit 7,9 #39 done 21s canonical=44172 survivors=42 unions=116 k3=0 k4=0 hits=0 allowed=0 cuts=17485097 pruned=True
+2026-12-16T23:37:17Z unit 7,9 #42 done 20s canonical=41504 survivors=77 unions=259 k3=0 k4=0 hits=0 allowed=0 cuts=12141345 pruned=True
+2026-12-16T23:37:25Z unit 7,9 #43 done 21s canonical=42699 survivors=49 unions=105 k3=0 k4=0 hits=0 allowed=0 cuts=15978612 pruned=True
+2026-12-16T23:37:25Z unit 7,9 #41 done 36s canonical=42907 survivors=150 unions=540 k3=0 k4=0 hits=0 allowed=0 cuts=21426885 pruned=True
+2026-12-16T23:37:38Z unit 7,9 #45 done 14s canonical=40641 survivors=21 unions=56 k3=0 k4=0 hits=0 allowed=0 cuts=10052319 pruned=True
+2026-12-16T23:37:53Z unit 7,9 #44 done 36s canonical=41124 survivors=191 unions=843 k3=2 k4=0 hits=0 allowed=0 cuts=17294051 pruned=True
+2026-12-16T23:38:07Z unit 7,9 #46 done 42s canonical=41834 survivors=294 unions=2393 k3=4 k4=0 hits=0 allowed=0 cuts=14093086 pruned=True
+2026-12-16T23:38:08Z unit 7,9 #48 done 15s canonical=41535 survivors=26 unions=47 k3=0 k4=0 hits=0 allowed=0 cuts=12129708 pruned=True
+2026-12-16T23:38:21Z unit 7,9 #47 done 43s canonical=41351 survivors=248 unions=1670 k3=0 k4=0 hits=0 allowed=0 cuts=26564939 pruned=True
+2026-12-16T23:38:24Z unit 7,9 #49 done 17s canonical=40806 survivors=36 unions=76 k3=0 k4=0 hits=0 allowed=0 cuts=8500130 pruned=True
+2026-12-16T23:38:31Z unit 7,9 #50 done 23s canonical=42288 survivors=82 unions=258 k3=0 k4=0 hits=0 allowed=0 cuts=18965087 pruned=True
+2026-12-16T23:38:39Z unit 7,9 #51 done 18s canonical=40643 survivors=110 unions=209 k3=0 k4=0 hits=0 allowed=0 cuts=11104815 pruned=True
+2026-12-16T23:38:48Z unit 7,9 #53 done 17s canonical=39985 survivors=37 unions=69 k3=0 k4=0 hits=0 allowed=0 cuts=15703081 pruned=True
+2026-12-16T23:39:08Z unit 7,9 #55 done 19s canonical=40924 survivors=30 unions=63 k3=0 k4=0 hits=0 allowed=0 cuts=19926999 pruned=True
+2026-12-16T23:39:19Z unit 7,9 #52 done 56s canonical=47722 survivors=156 unions=1116 k3=0 k4=0 hits=0 allowed=0 cuts=39300947 pruned=True
+2026-12-16T23:39:21Z unit 7,9 #56 done 14s canonical=40262 survivors=28 unions=68 k3=0 k4=0 hits=0 allowed=0 cuts=8575185 pruned=True
+2026-12-16T23:39:23Z unit 7,9 #54 done 44s canonical=42259 survivors=129 unions=446 k3=0 k4=0 hits=0 allowed=0 cuts=35969880 pruned=True
+2026-12-16T23:39:27Z unit 7,8 #0 done 6s canonical=23750 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:28Z unit 7,8 #1 done 5s canonical=21645 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:32Z unit 7,8 #2 done 5s canonical=21687 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:32Z unit 7,9 #57 done 12s canonical=39984 survivors=39 unions=46 k3=0 k4=0 hits=0 allowed=0 cuts=4165612 pruned=True
+2026-12-16T23:39:35Z unit 7,8 #4 done 3s canonical=14526 survivors=1 unions=5 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:36Z unit 7,8 #5 done 4s canonical=14140 survivors=4 unions=7 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:39Z unit 7,8 #6 done 4s canonical=13649 survivors=8 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:48Z unit 7,8 #7 done 12s canonical=13674 survivors=294 unions=1319 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:49Z unit 7,8 #8 done 10s canonical=13935 survivors=204 unions=1138 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:52Z unit 7,8 #9 done 5s canonical=13927 survivors=14 unions=46 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:53Z unit 7,8 #10 done 4s canonical=14679 survivors=4 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:39:58Z unit 7,8 #11 done 5s canonical=14683 survivors=15 unions=51 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:00Z unit 7,8 #12 done 7s canonical=15445 survivors=21 unions=61 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:01Z unit 7,8 #13 done 3s canonical=13782 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:03Z unit 7,8 #14 done 3s canonical=12471 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:05Z unit 7,8 #15 done 4s canonical=12737 survivors=3 unions=5 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:07Z unit 7,8 #16 done 4s canonical=13622 survivors=2 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:09Z unit 7,8 #17 done 4s canonical=13273 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:11Z unit 7,8 #18 done 4s canonical=13058 survivors=2 unions=10 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:13Z unit 7,8 #19 done 4s canonical=12644 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:39Z unit 7,8 #21 done 26s canonical=16228 survivors=93 unions=1740 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:39Z unit 7,8 #20 done 28s canonical=15927 survivors=133 unions=2396 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:40:51Z unit 7,8 #22 done 12s canonical=14578 survivors=69 unions=1049 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:17Z unit 7,9 #3 done 633s canonical=47699 survivors=1498 unions=56646 k3=0 k4=0 hits=0 allowed=0 cuts=41544000 pruned=True
+2026-12-16T23:41:29Z unit 7,8 #23 done 50s canonical=13911 survivors=733 unions=12682 k3=2 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:33Z unit 7,8 #26 done 4s canonical=13573 survivors=8 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:36Z unit 7,8 #24 done 45s canonical=14235 survivors=232 unions=5904 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:39Z unit 7,8 #27 done 6s canonical=14142 survivors=18 unions=58 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:43Z unit 7,8 #28 done 7s canonical=13462 survivors=30 unions=84 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:44Z unit 7,8 #25 done 26s canonical=14357 survivors=216 unions=3428 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:41:58Z unit 7,8 #3 done 150s canonical=17030 survivors=567 unions=39082 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:01Z unit 7,8 #32 done 3s canonical=12912 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:02Z unit 7,8 #30 done 18s canonical=12312 survivors=398 unions=3256 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:06Z unit 7,8 #31 done 22s canonical=12908 survivors=318 unions=6169 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:11Z unit 7,8 #29 done 32s canonical=12629 survivors=448 unions=3987 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:15Z unit 7,8 #35 done 10s canonical=13222 survivors=113 unions=640 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:16Z unit 7,8 #34 done 15s canonical=12489 survivors=293 unions=1432 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:19Z unit 7,8 #37 done 4s canonical=12530 survivors=2 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:20Z unit 7,8 #38 done 4s canonical=12754 survivors=2 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:24Z unit 7,8 #40 done 4s canonical=13022 survivors=4 unions=9 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:26Z unit 7,8 #39 done 6s canonical=14852 survivors=15 unions=114 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:31Z unit 7,8 #36 done 20s canonical=13067 survivors=267 unions=1676 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:31Z unit 7,8 #42 done 6s canonical=12682 survivors=30 unions=209 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:32Z unit 7,8 #33 done 31s canonical=14578 survivors=275 unions=2661 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:36Z unit 7,8 #45 done 4s canonical=11956 survivors=11 unions=27 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:36Z unit 7,8 #41 done 12s canonical=13747 survivors=77 unions=466 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:43Z unit 7,8 #43 done 12s canonical=13687 survivors=73 unions=830 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:47Z unit 7,8 #46 done 11s canonical=12929 survivors=115 unions=1312 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:48Z unit 7,8 #48 done 4s canonical=12728 survivors=18 unions=32 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:51Z unit 7,8 #44 done 19s canonical=12264 survivors=345 unions=2522 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:51Z unit 7,8 #49 done 4s canonical=12042 survivors=12 unions=30 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:42:59Z unit 7,8 #47 done 23s canonical=12473 survivors=309 unions=2246 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:03Z unit 7,8 #53 done 4s canonical=11406 survivors=9 unions=42 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:05Z unit 7,8 #51 done 15s canonical=11968 survivors=390 unions=3352 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:07Z unit 7,8 #50 done 20s canonical=13372 survivors=108 unions=1850 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:10Z unit 7,8 #55 done 4s canonical=12240 survivors=11 unions=57 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:11Z unit 7,8 #52 done 20s canonical=17634 survivors=57 unions=804 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:12Z unit 7,7 #0 done 1s canonical=7150 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:14Z unit 7,7 #1 done 1s canonical=6405 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:15Z unit 7,8 #56 done 7s canonical=11673 survivors=205 unions=894 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:15Z unit 7,7 #2 done 1s canonical=6415 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:16Z unit 7,7 #4 done 1s canonical=2915 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:16Z unit 7,7 #5 done 1s canonical=2714 survivors=1 unions=1 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:17Z unit 7,7 #6 done 1s canonical=2476 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:18Z unit 7,7 #7 done 1s canonical=2519 survivors=36 unions=388 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:18Z unit 7,8 #57 done 8s canonical=11395 survivors=348 unions=2962 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:18Z unit 7,7 #9 done 1s canonical=2636 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:18Z unit 7,7 #8 done 1s canonical=2673 survivors=12 unions=160 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:19Z unit 7,7 #10 done 1s canonical=2875 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:19Z unit 7,7 #11 done 1s canonical=2879 survivors=1 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:20Z unit 7,7 #13 done 1s canonical=2628 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:20Z unit 7,7 #12 done 1s canonical=3353 survivors=1 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:20Z unit 7,7 #3 done 6s canonical=3865 survivors=76 unions=2796 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:20Z unit 7,7 #14 done 0s canonical=2047 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:20Z unit 7,7 #15 done 0s canonical=2179 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:21Z unit 7,7 #16 done 1s canonical=2650 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:21Z unit 7,7 #17 done 0s canonical=2401 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:21Z unit 7,7 #18 done 0s canonical=2319 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:21Z unit 7,7 #19 done 0s canonical=2194 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:22Z unit 7,7 #22 done 1s canonical=2911 survivors=2 unions=7 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:22Z unit 7,7 #21 done 1s canonical=3676 survivors=6 unions=32 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:22Z unit 7,7 #20 done 1s canonical=3534 survivors=10 unions=25 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:23Z unit 7,7 #25 done 1s canonical=2898 survivors=30 unions=118 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:23Z unit 7,7 #23 done 2s canonical=2622 survivors=68 unions=996 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:24Z unit 7,7 #26 done 1s canonical=2502 survivors=2 unions=6 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:24Z unit 7,7 #24 done 2s canonical=2730 survivors=20 unions=840 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:24Z unit 7,7 #27 done 1s canonical=2778 survivors=1 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:24Z unit 7,7 #28 done 1s canonical=2412 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:25Z unit 7,7 #30 done 1s canonical=1931 survivors=46 unions=445 k3=2 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:25Z unit 7,7 #29 done 1s canonical=2114 survivors=45 unions=868 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:25Z unit 7,7 #32 done 1s canonical=2232 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:26Z unit 7,7 #31 done 1s canonical=2217 survivors=26 unions=1138 k3=1 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:26Z unit 7,7 #35 done 1s canonical=2408 survivors=12 unions=50 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:26Z unit 7,7 #34 done 1s canonical=2060 survivors=33 unions=354 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:27Z unit 7,7 #33 done 1s canonical=2945 survivors=23 unions=586 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:27Z unit 7,7 #37 done 1s canonical=2085 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:27Z unit 7,7 #38 done 1s canonical=2194 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:27Z unit 7,7 #36 done 1s canonical=2288 survivors=23 unions=440 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:28Z unit 7,7 #39 done 1s canonical=3151 survivors=2 unions=8 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:28Z unit 7,7 #40 done 1s canonical=2309 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:28Z unit 7,7 #42 done 1s canonical=2130 survivors=1 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:28Z unit 7,7 #41 done 1s canonical=2575 survivors=14 unions=26 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:29Z unit 7,7 #45 done 0s canonical=1832 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:29Z unit 7,7 #43 done 1s canonical=2592 survivors=8 unions=243 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:29Z unit 7,7 #44 done 1s canonical=1895 survivors=34 unions=287 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:29Z unit 7,7 #46 done 1s canonical=2225 survivors=10 unions=26 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:30Z unit 7,7 #48 done 1s canonical=2153 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:30Z unit 7,7 #47 done 1s canonical=2000 survivors=20 unions=246 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:30Z unit 7,7 #49 done 0s canonical=1817 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:31Z unit 7,7 #51 done 1s canonical=1861 survivors=48 unions=846 k3=1 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:31Z unit 7,7 #50 done 1s canonical=2474 survivors=12 unions=534 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:31Z unit 7,7 #53 done 0s canonical=1613 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:32Z unit 7,7 #52 done 2s canonical=4496 survivors=24 unions=36 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:32Z unit 7,7 #55 done 0s canonical=1963 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:32Z unit 7,7 #56 done 0s canonical=1715 survivors=14 unions=170 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:32Z unit 7,7 #57 done 1s canonical=1581 survivors=46 unions=566 k3=2 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:33Z unit 7,7 #54 done 2s canonical=2389 survivors=20 unions=660 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:33Z unit 7,8 #54 done 30s canonical=13295 survivors=138 unions=2308 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:50Z unit 6,10 #2 done 17s canonical=61227 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:50Z unit 6,10 #3 done 17s canonical=60372 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:43:55Z unit 6,10 #0 done 23s canonical=95458 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:07Z unit 6,10 #4 done 18s canonical=62251 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:10Z unit 6,10 #5 done 19s canonical=63481 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:31Z unit 6,10 #8 done 21s canonical=63167 survivors=18 unions=84 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:33Z unit 6,10 #1 done 60s canonical=65734 survivors=424 unions=7946 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:55Z unit 6,10 #9 done 25s canonical=61904 survivors=35 unions=131 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:44:58Z unit 6,10 #10 done 26s canonical=59476 survivors=64 unions=223 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:45:20Z unit 6,10 #12 done 22s canonical=60283 survivors=24 unions=67 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:45:23Z unit 6,10 #11 done 27s canonical=59460 survivors=74 unions=192 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:45:31Z unit 6,10 #7 done 84s canonical=61762 survivors=306 unions=7424 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:45:50Z unit 6,10 #15 done 18s canonical=60200 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:46:17Z unit 6,10 #14 done 55s canonical=64738 survivors=197 unions=908 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:46:23Z unit 6,10 #16 done 34s canonical=56982 survivors=145 unions=750 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:46:34Z unit 6,10 #17 done 17s canonical=57051 survivors=15 unions=44 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:46:44Z unit 6,10 #13 done 84s canonical=58746 survivors=1263 unions=3321 k3=2 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:47:08Z unit 6,10 #19 done 34s canonical=57375 survivors=154 unions=816 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:47:12Z unit 6,10 #20 done 28s canonical=56361 survivors=106 unions=453 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:47:34Z unit 6,10 #22 done 22s canonical=57884 survivors=24 unions=70 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:47:49Z unit 6,10 #23 done 15s canonical=56418 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:01Z unit 6,10 #18 done 98s canonical=56225 survivors=1364 unions=6854 k3=10 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:04Z unit 6,10 #21 done 55s canonical=60142 survivors=124 unions=592 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:11Z unit 6,10 #24 done 22s canonical=56505 survivors=64 unions=310 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:17Z unit 6,10 #25 done 16s canonical=55358 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:23Z unit 6,9 #0 done 11s canonical=50275 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:27Z unit 6,9 #1 done 11s canonical=26172 survivors=47 unions=960 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:29Z unit 6,9 #2 done 6s canonical=23207 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:32Z unit 6,9 #3 done 5s canonical=22381 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:34Z unit 6,9 #4 done 5s canonical=23825 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:38Z unit 6,9 #5 done 6s canonical=25303 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:47Z unit 6,10 #26 done 44s canonical=58267 survivors=90 unions=264 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:53Z unit 6,9 #8 done 6s canonical=24610 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:48:59Z unit 6,9 #9 done 6s canonical=23673 survivors=4 unions=23 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:00Z unit 6,9 #7 done 22s canonical=23226 survivors=122 unions=2268 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:05Z unit 6,9 #10 done 6s canonical=21790 survivors=23 unions=53 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:06Z unit 6,9 #11 done 6s canonical=21788 survivors=25 unions=76 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:11Z unit 6,9 #12 done 6s canonical=22473 survivors=6 unions=23 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:21Z unit 6,9 #14 done 10s canonical=26100 survivors=45 unions=256 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:26Z unit 6,9 #13 done 20s canonical=21160 survivors=778 unions=2861 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:27Z unit 6,9 #15 done 5s canonical=22411 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:31Z unit 6,9 #17 done 5s canonical=19664 survivors=6 unions=19 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:33Z unit 6,9 #16 done 6s canonical=19533 survivors=29 unions=118 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:40Z unit 6,9 #19 done 7s canonical=20144 survivors=39 unions=168 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:45Z unit 6,9 #6 done 71s canonical=29257 survivors=687 unions=37612 k3=4 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:46Z unit 6,9 #20 done 6s canonical=19161 survivors=35 unions=158 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:50Z unit 6,9 #18 done 18s canonical=18963 survivors=812 unions=3543 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:51Z unit 6,9 #22 done 6s canonical=20383 survivors=8 unions=21 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:54Z unit 6,9 #23 done 4s canonical=19236 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:55Z unit 6,9 #21 done 10s canonical=22252 survivors=40 unions=206 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:57Z unit 6,9 #24 done 5s canonical=19395 survivors=17 unions=34 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:49:59Z unit 6,9 #25 done 4s canonical=18229 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:00Z unit 6,8 #1 done 1s canonical=6700 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:01Z unit 6,8 #0 done 4s canonical=20650 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:01Z unit 6,8 #2 done 1s canonical=5631 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:01Z unit 6,9 #26 done 6s canonical=20959 survivors=12 unions=24 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:02Z unit 6,8 #3 done 1s canonical=5161 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:02Z unit 6,8 #4 done 1s canonical=5726 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:03Z unit 6,8 #5 done 1s canonical=6875 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:04Z unit 6,8 #8 done 1s canonical=6135 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:04Z unit 6,8 #7 done 2s canonical=5305 survivors=16 unions=120 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:05Z unit 6,8 #9 done 1s canonical=5744 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:06Z unit 6,8 #10 done 1s canonical=4893 survivors=3 unions=11 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:06Z unit 6,8 #11 done 1s canonical=4932 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:07Z unit 6,8 #12 done 1s canonical=5224 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:08Z unit 6,8 #6 done 6s canonical=8588 survivors=92 unions=4832 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:08Z unit 6,8 #14 done 2s canonical=6997 survivors=10 unions=18 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:08Z unit 6,8 #13 done 2s canonical=4575 survivors=132 unions=1532 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:09Z unit 6,8 #15 done 1s canonical=5216 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:09Z unit 6,8 #17 done 1s canonical=3803 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:09Z unit 6,8 #16 done 1s canonical=3677 survivors=3 unions=14 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:10Z unit 6,8 #19 done 1s canonical=4160 survivors=1 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:10Z unit 6,8 #20 done 1s canonical=3617 survivors=3 unions=17 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:11Z unit 6,8 #18 done 2s canonical=3474 survivors=120 unions=1449 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:11Z unit 6,8 #22 done 1s canonical=4140 survivors=2 unions=3 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:11Z unit 6,8 #23 done 1s canonical=3690 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:12Z unit 6,8 #21 done 2s canonical=5022 survivors=18 unions=38 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:12Z unit 6,8 #25 done 1s canonical=3180 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:12Z unit 6,8 #24 done 1s canonical=3828 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:12Z unit 6,7 #1 done 0s canonical=912 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #2 done 0s canonical=752 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #3 done 0s canonical=625 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #4 done 0s canonical=690 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #5 done 0s canonical=1175 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #0 done 1s canonical=6250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #7 done 0s canonical=559 survivors=4 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:13Z unit 6,7 #6 done 0s canonical=1534 survivors=7 unions=120 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #8 done 0s canonical=783 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #9 done 0s canonical=727 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,8 #26 done 2s canonical=4581 survivors=72 unions=216 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #10 done 0s canonical=536 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #11 done 0s canonical=571 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #12 done 0s canonical=619 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #13 done 0s canonical=455 survivors=7 unions=210 k3=1 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #16 done 0s canonical=237 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #15 done 0s canonical=629 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #14 done 0s canonical=1046 survivors=2 unions=2 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #17 done 0s canonical=288 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #18 done 0s canonical=220 survivors=7 unions=167 k3=1 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #20 done 0s canonical=252 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #19 done 0s canonical=394 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #23 done 0s canonical=289 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #21 done 0s canonical=521 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #22 done 0s canonical=354 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #25 done 0s canonical=192 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #24 done 0s canonical=323 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #1 done 0s canonical=56 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #2 done 0s canonical=41 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,7 #26 done 0s canonical=497 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #3 done 0s canonical=34 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #4 done 0s canonical=28 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #5 done 0s canonical=111 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #6 done 0s canonical=125 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #7 done 0s canonical=15 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #8 done 0s canonical=31 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #9 done 0s canonical=34 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #10 done 0s canonical=20 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #11 done 0s canonical=25 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #12 done 0s canonical=28 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #13 done 0s canonical=12 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #14 done 0s canonical=57 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #15 done 0s canonical=29 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #16 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #17 done 0s canonical=5 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #18 done 0s canonical=6 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #19 done 0s canonical=12 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #20 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:14Z unit 6,6 #22 done 0s canonical=9 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #21 done 0s canonical=9 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #23 done 0s canonical=7 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #24 done 0s canonical=4 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #25 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #26 done 0s canonical=26 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:15Z unit 6,6 #0 done 0s canonical=1250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:30Z unit 5,11 #1 done 16s canonical=70640 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:31Z unit 5,11 #2 done 17s canonical=69502 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:45Z unit 5,11 #4 done 13s canonical=58929 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:45Z unit 5,11 #3 done 15s canonical=59241 survivors=21 unions=92 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:50:47Z unit 5,11 #0 done 33s canonical=145250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:00Z unit 5,11 #5 done 15s canonical=56029 survivors=1 unions=1 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:00Z unit 5,11 #6 done 15s canonical=58114 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:03Z unit 5,11 #7 done 16s canonical=61120 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:15Z unit 5,11 #9 done 15s canonical=59150 survivors=4 unions=4 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:15Z unit 5,11 #8 done 16s canonical=64428 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:17Z unit 5,11 #10 done 14s canonical=53066 survivors=40 unions=320 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:22Z unit 5,10 #1 done 6s canonical=31058 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:24Z unit 5,10 #2 done 7s canonical=30684 survivors=6 unions=62 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:28Z unit 5,10 #3 done 6s canonical=22091 survivors=44 unions=302 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:29Z unit 5,10 #4 done 5s canonical=22636 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:32Z unit 5,10 #5 done 5s canonical=20252 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:34Z unit 5,10 #6 done 5s canonical=21500 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:34Z unit 5,10 #0 done 19s canonical=95008 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:38Z unit 5,10 #7 done 5s canonical=24130 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:39Z unit 5,10 #9 done 5s canonical=22762 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:40Z unit 5,10 #8 done 6s canonical=27114 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:42Z unit 5,9 #1 done 2s canonical=9065 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:42Z unit 5,10 #10 done 5s canonical=18040 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:43Z unit 5,9 #3 done 1s canonical=4591 survivors=17 unions=102 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:44Z unit 5,9 #2 done 2s canonical=9092 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:44Z unit 5,9 #4 done 1s canonical=5347 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:45Z unit 5,9 #5 done 1s canonical=4196 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:45Z unit 5,9 #6 done 1s canonical=4454 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:46Z unit 5,9 #7 done 1s canonical=5823 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:47Z unit 5,9 #8 done 1s canonical=7548 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:47Z unit 5,9 #9 done 1s canonical=5301 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:48Z unit 5,9 #10 done 1s canonical=3349 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:48Z unit 5,8 #1 done 0s canonical=1544 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:48Z unit 5,8 #2 done 0s canonical=1587 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #3 done 0s canonical=358 survivors=3 unions=12 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #4 done 0s canonical=690 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #5 done 0s canonical=398 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #6 done 0s canonical=343 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,9 #0 done 10s canonical=50125 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #7 done 0s canonical=677 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #8 done 0s canonical=1261 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #9 done 0s canonical=590 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,8 #10 done 0s canonical=288 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #1 done 0s canonical=126 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #2 done 0s canonical=131 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #3 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #4 done 0s canonical=57 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #5 done 0s canonical=14 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #6 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #7 done 0s canonical=17 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #8 done 0s canonical=122 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #9 done 0s canonical=16 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:49Z unit 5,7 #10 done 0s canonical=38 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #0 done 0s canonical=1250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #1 done 0s canonical=4 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #2 done 0s canonical=5 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #3 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #4 done 0s canonical=4 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #5 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #6 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #7 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #8 done 0s canonical=8 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #9 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,6 #10 done 0s canonical=4 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #0 done 0s canonical=129 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #1 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #2 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #3 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #4 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #5 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #6 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #7 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #8 done 0s canonical=2 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #9 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,5 #10 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:50Z unit 5,7 #0 done 1s canonical=6250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:51Z unit 5,8 #0 done 4s canonical=20625 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:53Z unit 4,11 #1 done 3s canonical=13604 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:54Z unit 4,11 #0 done 5s canonical=20000 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:55Z unit 4,11 #2 done 5s canonical=19724 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:56Z unit 4,11 #3 done 2s canonical=9882 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:56Z unit 4,10 #0 done 1s canonical=4008 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,10 #1 done 1s canonical=2677 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,10 #3 done 0s canonical=1518 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,11 #4 done 3s canonical=11328 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,9 #0 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,9 #1 done 0s canonical=176 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,9 #2 done 0s canonical=711 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,9 #3 done 0s canonical=64 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,9 #4 done 0s canonical=252 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,8 #0 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,8 #1 done 0s canonical=2 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,8 #2 done 0s canonical=16 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,8 #3 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,8 #4 done 0s canonical=18 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,7 #0 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,7 #1 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,7 #2 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,7 #3 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,7 #4 done 0s canonical=1 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,10 #4 done 0s canonical=2288 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:57Z unit 4,10 #2 done 1s canonical=5326 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,11 #0 done 0s canonical=1250 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,11 #1 done 0s canonical=123 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,10 #0 done 0s canonical=129 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,10 #1 done 0s canonical=3 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,9 #0 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,9 #1 done 0s canonical=0 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,12 #1 done 0s canonical=1320 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:51:58Z unit 3,12 #0 done 1s canonical=5625 survivors=0 unions=0 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:52:30Z unit 6,10 #6 done 514s canonical=68963 survivors=2110 unions=80848 k3=0 k4=0 hits=0 allowed=0 cuts=0 pruned=True
+2026-12-16T23:52:30Z pool {"workers": 4, "start_method": "fork", "startup_seconds": 0.0, "mode": "parallel"}
+2026-12-16T23:52:30Z summary: units 477/916 unions 434805 hits 0 allowed 0 cuts 5556236654; not established by this run
+CHECK kakeya-r4-51bc rc=4 units=477/916 files=477 partial=0 controls_ok=True hits=0 allowed=0 statement=not established by this run

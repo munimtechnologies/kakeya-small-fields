@@ -1,0 +1,25 @@
+{
+ "base": "https://raw.githubusercontent.com/munimtechnologies/kakeya-small-fields/main/",
+ "sha256": {
+  "k82/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+  "k82/kak82.c": "b4014a90bfbc127179eec7116c88eaca30b93cdc820bfbcfbc21dc6d8be2d14d",
+  "k82/kern82.py": "0273eb611855ae14c65cab076d293013cdfa8573497d30b135c540509060f359",
+  "k82/route4c.py": "b7c911a895b90682f034569eda8e918185527b6d99f3230beffdee110476a7f0",
+  "k82/test_kern82.py": "455d49c15074a8eee1b1b5879f4b8b4b36b6649354c6cdd177d0fbbfc560ff7b",
+  "k82/container/run9.py": "03c890da919ab24c6fef092c0f00900a2015399e5b213afb262818836d799e23",
+  "k82/container/tests9.py": "a46b56689af0742dedc80666f124134d0b1f3e2c4dbc62d9c21923cc60430415"
+ },
+ "failed": [],
+ "boot_rc": 0,
+ "kernel": {
+  "available": true,
+  "error": null,
+  "compiler": "/usr/bin/gcc",
+  "built_now": true,
+  "library": "libkak82.so",
+  "kak82_c_sha256": "b4014a90bfbc127179eec7116c88eaca30b93cdc820bfbcfbc21dc6d8be2d14d",
+  "python": "3.12.15",
+  "implementation": "cpython"
+ },
+ "kernel_ok": true
+}

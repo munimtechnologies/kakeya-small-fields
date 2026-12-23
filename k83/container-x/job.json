@@ -1,0 +1,16 @@
+{
+ "name": "kakeya-k83-cross-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261223T230545Z-mathematics/k83x",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python run_cross.py"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "kakeya-k83-cross",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 240
+}

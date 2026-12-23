@@ -1,0 +1,20 @@
+{
+ "name": "kakeya-r7c-52-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261223T230545Z-mathematics/k52a",
+ "image": "python:3.12",
+ "setup": [
+  "python boot10.py"
+ ],
+ "run": [
+  "python tests8.py",
+  "python run8.py --T 52 --tag a --workers 6 --hours 6.3 --persist /data/kakeya-r7c-52a"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "kakeya-r7c-52",
+ "cpu": 6,
+ "memory_gb": 1.5,
+ "timeout_minutes": 420,
+ "host": "blade"
+}

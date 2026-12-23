@@ -1,0 +1,21 @@
+{
+ "name": "kakeya-r4c-52-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261223T230545Z-mathematics/k52b",
+ "image": "python:3.12",
+ "setup": [
+  "python boot11.py"
+ ],
+ "run": [
+  "python tests9.py /out",
+  "python run9.py --mode check --T 51 --units 9,9,0+9,9,45+9,9,46+7,10,0 --pair-units 9,9,1+8,8,0+7,10,1 --pair-count 2000 --pair-cap 900 --pair-min 1000 --unit-hours 2 --workers 6",
+  "python run9.py --mode search --T 52 --tag b --workers 6 --hours 6.0 --persist /data/kakeya-r4-52b"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "kakeya-r4c-52",
+ "cpu": 6,
+ "memory_gb": 1.5,
+ "timeout_minutes": 420,
+ "host": "blade"
+}
